@@ -8,6 +8,7 @@ These subfolders are:
 - basic
 - countdown
 - sand
+
 Inside each of these folders one further folder called `textures` exists.
 
 E.g.: `switchBlocksMod\levers\basic\textures`
