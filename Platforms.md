@@ -27,7 +27,7 @@ A non-sand type `Platform` tag then requires three more tags
 - `Position`
 - `StartState`
 
-Sand requires a fourth tag called `Size`
+Sand requires a fourth tag called `Size`. This is the size of the in-game platform.
 
 The `Position` and `Size` tag then contain `X` and `Y`
 
