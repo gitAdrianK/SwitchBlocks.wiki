@@ -79,6 +79,6 @@ An example file may look like this:
 This would set the colors used for the auto on platform to 208, 124, 124 and the auto on platform to 124, 124, 208.
 
 ### Be aware of
-- The game may crash if a tag is incorrectly used
+- The game may crash if a tag is used incorrectly 
 - For a type of block to be added to the game it must be functional. E.g.: Including basic platforms w/o at least one lever or each of the lever on/off is not functional
 - If the duration is not specified the default duration will be three seconds
