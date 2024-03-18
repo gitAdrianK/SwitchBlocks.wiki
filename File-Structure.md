@@ -1,3 +1,4 @@
+
 The mod searches for files in these folders:
 
 \<YOUR MAPS FOLDER\>
