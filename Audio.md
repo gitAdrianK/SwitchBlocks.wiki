@@ -1,9 +1,11 @@
 
+### Description
 The mod can play audio when switching the state or as auditorial feedback for blocks with timed gimmicks.
 
 Including sound files is optional and not including one will just result in no sound playing.  
 
-### The possible sound files are to be placed inside the audio folder and are called:
+### Location 
+The possible sound files are to be placed inside the audio folder and are called:
 
 - autoBlink.xnb
 - autoFlip.xnb
