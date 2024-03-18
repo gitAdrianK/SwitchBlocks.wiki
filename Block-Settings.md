@@ -13,6 +13,7 @@ You may then add any of the following tags to create a section for that type of 
 - `Basic`
 - `Countdown`
 - `Sand`
+
 Please be aware that not all types have the same blocks available.
 
 Following that is a tag telling us what block of that type is being defined.
