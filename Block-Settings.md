@@ -3,7 +3,7 @@
 Blocks can be customized on what color they use on the level.png. This is done via a blocks.xml file.
 
 ### Location
-This file is located in the switchBlocksMod folder.
+This file is located in the switchBlocksMod folder with the name `blocks.xml`
 
 ### File structure
 The file may begin with an xml header, but it is not needed. The `Blocks` tag however has to be the last element in the xml file.
