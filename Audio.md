@@ -1,4 +1,3 @@
-## Audio
 
 The mod can play audio when switching the state or as auditorial feedback for blocks with timed gimmicks.
 
