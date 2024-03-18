@@ -5,7 +5,7 @@ The mod can play audio when switching the state or as auditorial feedback for bl
 Including sound files is optional and not including one will just result in no sound playing.  
 
 ### Location 
-The possible sound files are to be placed inside the audio folder and are called:
+The possible sound files are to be placed inside the `audio` folder and are called:
 
 - autoBlink.xnb
 - autoFlip.xnb
