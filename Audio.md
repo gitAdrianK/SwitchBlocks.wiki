@@ -18,16 +18,16 @@ The possible sound files are to be placed inside the `audio` folder and are call
 Plays when one third and two thirds of the time before switching of the state of the auto block have passed.
 
 ### autoFlip
-Plays when the state of the auto blocks are flipped.
+Plays when the state of the auto blocks is flipped.
 
 ### basicFlip
-Plays when the state of the basic blocks are flipped.
+Plays when the state of the basic blocks is flipped.
 
 ### countdownBlink
 Plays when one third and two thirds of the time before switching of the state of the countdown block have passed.
 
 ### countdownFlip
-Plays when the state of the countdown blocks are flipped.
+Plays when the state of the countdown blocks is flipped.
 
 ### sandFlip
-Plays when the state of the sand blocks are flipped.
+Plays when the state of the sand blocks is flipped.
