@@ -69,3 +69,8 @@ File
 ```
 
 This would define two platforms for the sand type on screen two at respective positions and sizes with textures found in the `textures` folder
+
+### Be aware of
+Make sure you are not creating softlocks
+
+Placing a platform on the ground and standing inside of it as it becomes solid will make you glitch into solid platforms, therefore it is recommended to keep a players height worth of free space around platforms that could cause the player to be inside while state switching. (Unless its wanted behaviour)
