@@ -74,3 +74,5 @@ This would define two platforms for the sand type on screen two at respective po
 Make sure you are not creating softlocks
 
 Placing a platform on the ground and standing inside of it as it becomes solid will make you glitch into solid platforms, therefore it is recommended to keep a players height worth of free space around platforms that could cause the player to be inside while state switching. (Unless its wanted behaviour)
+
+Certain blocks do not function unless a platform is created
