@@ -1,6 +1,9 @@
 ## Description
 These are common errors that can occur while playing with the mod.
 
+### Nothing is showing up in-game
+Try deleting the save file inside the mod folder.
+
 ### "Block Type" is not showing up in-game
 Check for the xml of that block type to be correct.
 
