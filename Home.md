@@ -3,6 +3,7 @@
 This wiki contains information for map makers how to use this mod.
 
 # Content
+## [Animations](https://github.com/gitAdrianK/SwitchBlocksMod/wiki/Animations)
 ## [Audio](https://github.com/gitAdrianK/SwitchBlocksMod/wiki/Audio)
 ## [Block settings](https://github.com/gitAdrianK/SwitchBlocksMod/wiki/Block-Settings)
 ## [Errors](https://github.com/gitAdrianK/SwitchBlocksMod/wiki/Errors)
