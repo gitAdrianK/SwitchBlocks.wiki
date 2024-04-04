@@ -2,6 +2,8 @@
 
 This wiki contains information for map makers how to use this mod.
 
+For the mod to functions you need to at least define blocks inside a blocks.xml. Read what you need to do on the block settings page!
+
 # Content
 ## [Animations](https://github.com/gitAdrianK/SwitchBlocksMod/wiki/Animations)
 ## [Audio](https://github.com/gitAdrianK/SwitchBlocksMod/wiki/Audio)
