@@ -8,6 +8,7 @@ These subfolders are:
 - auto
 - basic
 - countdown
+- jump
 - sand
 
 Inside each of these folders one further folder called `textures` exists.
