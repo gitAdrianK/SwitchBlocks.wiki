@@ -12,6 +12,7 @@ You may then add any of the following tags to create a section for that type of 
 - `Auto`
 - `Basic`
 - `Countdown`
+- `Jump`
 - `Sand`
 
 Please be aware that not all types have the same blocks available.
@@ -44,6 +45,11 @@ Available tags are:
 - `Lever` - A non-solid lever that can switch the state both ways
 - `LeverSolid` - A solid lever that can switch the state both ways
 - `Duration` - How long a state is maintained for before switching
+
+### Jump
+Available tags are:
+- `On` - The "On" Platform
+- `Off` - The "Off" Platform
 
 ### Sand
 Available tags are:
