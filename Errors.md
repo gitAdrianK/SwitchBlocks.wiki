@@ -8,7 +8,7 @@ Try deleting the save file inside the mod folder.
 Check for the xml of that block type to be correct.
 
 ### "Block Type" is not functioning while testing it
-Certain block types have its function tied to their render, and since the render does not get registered as long as there is nothing to be rendered (both lever and platform), if you are testing the block with only having a color on the level.png try adding a rudimentary texture too.
+Certain block types have its function tied to their render, and since the render does not get registered as long as there is nothing to be rendered (both lever and platform), if you are testing the block with only having a color on the level.png try adding a rudimentary texture too. (Though the function of a block is mostly detached from their render)
 
 ### The game crashes with another mod enabled
 First check the ModLoadLog and crashlog inside the Jump King folder and make sure it is not this mods fault.
