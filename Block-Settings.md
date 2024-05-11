@@ -31,7 +31,7 @@ An example file may look like this:
 </Blocks>
 
 ```
-This would set the colors used for the auto on platform to 208, 124, 124 and the auto on platform to 124, 124, 208.
+This would set the duration of the auto block to 10 seconds and the countdown block to 5 seconds.
 
 ### Be aware of
 - The game may crash if a tag is used incorrectly 
