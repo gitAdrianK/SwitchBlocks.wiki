@@ -1,3 +1,5 @@
+# This does seem to work reliably with a similar problem as the blocks. For now assume you cannot modify the duration
+
 ### Description
 Certain blocks have a duration modifier that can be modified. This is done via a blocks.xml file.
 
