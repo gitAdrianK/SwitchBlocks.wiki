@@ -8,6 +8,7 @@ With the version 1.3 of the mod colours can no longer be modified, this restrict
 ## [Animations](https://github.com/gitAdrianK/SwitchBlocksMod/wiki/Animations)
 ## [Audio](https://github.com/gitAdrianK/SwitchBlocksMod/wiki/Audio)
 ## [Block settings](https://github.com/gitAdrianK/SwitchBlocksMod/wiki/Block-Settings)
+## [Blocks](https://github.com/gitAdrianK/SwitchBlocksMod/wiki/Blocks)
 ## [Errors](https://github.com/gitAdrianK/SwitchBlocksMod/wiki/Errors)
 ## [File Structure](https://github.com/gitAdrianK/SwitchBlocksMod/wiki/File-Structure)
 ## [Levers](https://github.com/gitAdrianK/SwitchBlocksMod/wiki/Levers)
