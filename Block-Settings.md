@@ -11,7 +11,7 @@ You may then add any of the following tags to create a section for that type of 
 - `Auto`
 - `Countdown`
 
-Following that is a tag telling us the duration.
+Following that is a tag telling us the `Duration`.
 
 ### Example
 An example file may look like this:
