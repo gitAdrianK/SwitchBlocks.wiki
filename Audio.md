@@ -12,6 +12,7 @@ The possible sound files are to be placed inside the `audio` folder and are call
 - basicFlip.xnb
 - countdownBlink.xnb
 - countdownFlip.xnb
+- jumpFlip.xnb
 - sandFlip.xnb
 
 ### autoBlink
@@ -28,6 +29,9 @@ Plays when one third and two thirds of the time before switching of the state of
 
 ### countdownFlip
 Plays when the state of the countdown blocks is flipped.
+
+### jumpFlip
+Plays when the state of the jump blocks is flipped. (Please be aware that this can get very overwhelming as it will potentially play very often)
 
 ### sandFlip
 Plays when the state of the sand blocks is flipped.
