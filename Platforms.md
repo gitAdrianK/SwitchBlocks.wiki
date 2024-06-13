@@ -27,12 +27,67 @@ A non-sand type `Platform` tag then requires three more tags
 - `Texture`
 - `Position`
 - `StartState`
-
-Sand requires a fourth tag called `Size`. This is the size of the in-game platform.
-
 The `Position` and `Size` tag then contain `X` and `Y`
 
+For the sand block the `Texture` tag is split up into three different ones:
+- `Background`
+- `Scrolling`
+- `Foreground` 
+`Background` and `Scrolling` are required, `Foreground` is optional.
+
+
 ### Example
+Path to file
+`switchBlocksMod\platforms\basic`
+
+File
+`platforms3.xml`
+
+```
+<?xml version="1.0"?>
+<Platforms xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <Platform>
+        <Texture>platform_blue_square</Texture>
+        <Position>
+            <X>312</X>
+            <Y>192</Y>
+        </Position>
+        <Animation>
+            <Style>top</Style>
+            <Curve>linear</Curve>
+        </Animation>
+        <StartState>on</StartState>
+    </Platform>
+    <Platform>
+        <Texture>platform_blue_square</Texture>
+        <Position>
+            <X>416</X>
+            <Y>192</Y>
+        </Position>
+        <StartState>on</StartState>
+    </Platform>
+    <Platform>
+        <Texture>platform_blue_square</Texture>
+        <Position>
+            <X>312</X>
+            <Y>296</Y>
+        </Position>
+        <StartState>on</StartState>
+    </Platform>
+    <Platform>
+        <Texture>platform_blue_square</Texture>
+        <Position>
+            <X>416</X>
+            <Y>296</Y>
+        </Position>
+        <StartState>on</StartState>
+    </Platform>
+</Platforms>
+```
+
+This would define four basic platforms in screen 3 at those positions with platform_blue_square textures.
+
+### Example Sand
 Path to file
 `switchBlocksMod\platforms\sand`
 
@@ -43,33 +98,29 @@ File
 <?xml version="1.0"?>
 <Platforms xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
     <Platform>
-        <Texture>platform_sand</Texture>
+        <Background>background</Background>
+        <Scrolling>scrolling</Scrolling>
+        <Foreground>foreground</Foreground>
         <Position>
             <X>368</X>
-            <Y>120</Y>
+            <Y>104</Y>
         </Position>
-        <Size>
-            <X>32</X>
-            <Y>8</Y>
-        </Size>
-        <StartState>on</StartState>
+        <StartState>off</StartState>
     </Platform>
     <Platform>
-        <Texture>platform_sand</Texture>
+        <Background>background</Background>
+        <Scrolling>scrolling</Scrolling>
+        <Foreground>foreground</Foreground>
         <Position>
             <X>432</X>
-            <Y>120</Y>
+            <Y>104</Y>
         </Position>
-        <Size>
-            <X>32</X>
-            <Y>8</Y>
-        </Size>
-        <StartState>off</StartState>
+        <StartState>on</StartState>
     </Platform>
 </Platforms>
 ```
 
-This would define two platforms for the sand type on screen two at respective positions and sizes with textures found in the `textures` folder
+This would define two sand platforms at those positions with background, scrolling, and foreground textures.
 
 ### Be aware of
 Make sure you are not creating softlocks
