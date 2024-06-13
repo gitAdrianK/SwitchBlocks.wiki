@@ -11,11 +11,7 @@ For all lever types the texture as to be twice the width of the in-game lever, t
 
 `auto`, `basic`, and `countdown` platforms textures are exactly the size of the in-game platform, should the current state if the type not be equal to the defined start state the texture simply fades out and vice versa.
 
-The texture for the `sand` type platform is build with a scrolling texture in mind, as such a sand platform texture is twice the width of the in-game platform and may have any height equal or larger its platforms in-game height.
-
-The left half is a non scrolling overlay starting from the top left with the on and off state positioned right below each other. As this does not scroll the sections are equal to the in-game size.
-
-The right half is the scrolling texture. To create a smooth scrolling effect begin making the texture by creating a top part, duplicating it and positioning it at the bottom, cutting off the last line of pixels, fill the middle part with any fitting texture design.
+`sand` is being changed, please wait warmly.
 
 ### Example
 A lever texture twice the width of the in-game lever with its states to the left and right
