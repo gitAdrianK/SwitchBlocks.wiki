@@ -7,11 +7,12 @@ This files are located in the respective types `textures folder`
 E.g.: `switchBlocksMod\platforms\sand\textures\platform_sand.xnb`
 
 ### Texture structure
-For all lever types the texture as to be twice the width of the in-game lever, the left and right half are rendered based on state with the on state on the left side and the off state on the right.
+For all lever types the texture has to be twice the width of the in-game lever, the left and right half are rendered based on state with the on state on the left side and the off state on the right.
 
-`auto`, `basic`, and `countdown` platforms textures are exactly the size of the in-game platform, should the current state if the type not be equal to the defined start state the texture simply fades out and vice versa.
+`auto`, `basic`, and `countdown` platform textures are exactly the size of the in-game platform.
 
-`sand` is being changed, please wait warmly.
+`sand` platforms textures follow the same rules as the textures for levers, twice as wide, etc. .
+The  scrolling texture should be at least twice the height - 1 of the background texture, where the texture begins and ends with the same picture except that the lower half has one row of pixels removed.
 
 ### Example
 A lever texture twice the width of the in-game lever with its states to the left and right
@@ -22,6 +23,13 @@ A platform texture with the size of the in-game platform
 
 ![platform_blue](https://github.com/gitAdrianK/SwitchBlocksMod/assets/14051526/f5691368-de83-4281-93be-ddca0cc39e92)
 
-A sand platform texture twice the width of the in-game lever and variable height. The left contains the overlays for on and off state and the right a smooth scrolling texture
+A sand platform background and a foreground texture twice the width of the in-game platform and as high as the in-game platform.
 
-![platform_sand](https://github.com/gitAdrianK/SwitchBlocksMod/assets/14051526/bba05038-93b9-44ff-ad1f-e3677897084a)
+![background](https://github.com/gitAdrianK/SwitchBlocksMod/assets/14051526/e37ee9f3-fa0f-4e07-9ffc-31dc5bdba9d4)
+
+![foreground](https://github.com/gitAdrianK/SwitchBlocksMod/assets/14051526/8187416c-2bad-4465-9698-b6a2491b7a47)
+
+As mentioned the scrolling image is at least 2x height - 1 tall, the reason is how the image is being looped, for example, in-game you would see the blue pixel move up but eventually turn into the red pixel as the image was looped.
+
+
+![scrolling](https://github.com/gitAdrianK/SwitchBlocksMod/assets/14051526/3ead8490-2468-40b3-baa5-7d040f5450a0)
