@@ -31,5 +31,6 @@ A sand platform background and a foreground texture twice the width of the in-ga
 
 As mentioned the scrolling image is at least 2x height - 1 tall, the reason is how the image is being looped, for example, in-game you would see the blue pixel move up but eventually turn into the red pixel as the image was looped.
 
+![scrolling](https://github.com/gitAdrianK/SwitchBlocksMod/assets/14051526/36ae9920-a4d1-4d03-bc0d-b3f26b92af69)
 
-![scrolling](https://github.com/gitAdrianK/SwitchBlocksMod/assets/14051526/3ead8490-2468-40b3-baa5-7d040f5450a0)
+(I know the pictures are very smol, sorry, nothing I can do (I can do something but shhh))
