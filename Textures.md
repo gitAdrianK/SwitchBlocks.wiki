@@ -2,7 +2,7 @@
 Textures are used to display the levers and platforms with. The way these are build can differ based on it being a platform or lever as well as the type.
 
 ### Location
-This files are located in the respective types `textures folder`
+This files are located in the respective types `textures` folder
 
 E.g.: `switchBlocksMod\platforms\sand\textures\platform_sand.xnb`
 
