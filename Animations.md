@@ -1,7 +1,6 @@
 ### Description
 Platforms support animations to make them make sense in the level you are creating.
 You can specify the animation to be used inside an `Animation` xml tag.
-The speed of an animation cannot be changed (as of now).
 
 ### Style
 `Style` refers to the played animations overall movement.
