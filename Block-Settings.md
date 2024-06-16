@@ -14,6 +14,7 @@ All block types can have the ``Multiplier` tag that modifies the speed the anima
 The block types:
 - `Auto`
 - `Countdown`
+
 are blocks associated with a timed gimmick, these can additionally have the tag `Duration`.
 The `Duration` tag contains a float number. I am not preventing you from hurting yourself, so please insert a sensible number.
 
@@ -21,6 +22,7 @@ The block types:
 - `Basic`
 - `Countdown`
 - `Sand`
+
 are blocks associated with a lever controlled gimmick, these can additionally have the tag `LeverSideDisable`.
 The `LeverSideDisable` tag contains a comma separated list of directions you want to disable the lever from. This feature only works with solid levers, non-solid levers cannot have their side disabled.
 
