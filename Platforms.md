@@ -29,6 +29,8 @@ A non-sand type `Platform` tag then requires three more tags
 - `StartState`
 The `Position` and `Size` tag then contain `X` and `Y`
 
+Not required but you may also add an `Animation` tag, read about animations [here](https://github.com/gitAdrianK/SwitchBlocksMod/wiki/Animations)
+
 For the sand block the `Texture` tag is split up into three different ones:
 - `Background`
 - `Scrolling`
