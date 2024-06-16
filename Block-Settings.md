@@ -52,7 +52,9 @@ An example file may look like this:
 
 ```
 This would set the duration of the auto block to 10 seconds and the countdown block to 5 seconds.
+
 The animation speed multiplier of the auto block to 2 (animation takes 0.25 seconds to complete), and the basic block multiplier to 0.5. (animation takes 1 second to complete)
+
 Disable the solid lever of the basic block from working if approached from down or right.
 
 ### Be aware of
