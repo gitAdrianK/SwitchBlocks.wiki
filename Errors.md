@@ -4,6 +4,9 @@ These are common errors that can occur while playing with the mod.
 ### Nothing is showing up in-game
 (This was fixed and other bugs that cause this currently not known)
 
+### What is showing up in-game is misplaced/broken
+It seems that very large textures do not work correctly. try breaking up the texture into smaller ones.
+
 ### "Block Type" is not showing up in-game
 Check for the xml of that block type to be correct.
 
