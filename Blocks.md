@@ -1,5 +1,7 @@
 Blocks added and their associated colours (in RGB) are:
 
+Slopes do not work with the on off gimmick, they will always exist when used next to any solid, or potentially solid block. In other words slopes do not connect to non-solid lever blocks, but do for every other type
+
 ### Auto
 - On: 238 124 10
 - Off: 10 124 238
