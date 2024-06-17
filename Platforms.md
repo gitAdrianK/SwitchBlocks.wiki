@@ -4,6 +4,7 @@ Platforms are used to either stand on or in the case of sand invert the behavior
 
 ### Location
 Platforms are located inside the `platforms` folder which contains additional folders to further differentiate the type of platform that is being defined
+
 These subfolders are:
 - auto
 - basic
