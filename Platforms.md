@@ -37,6 +37,7 @@ For the sand block the `Texture` tag is split up into three different ones:
 - `Background`
 - `Scrolling`
 - `Foreground` 
+
 `Background` and `Scrolling` are required, `Foreground` is optional.
 
 
