@@ -33,4 +33,6 @@ As mentioned the scrolling image is at least 2x height - 1 tall, the reason is h
 
 ![scrolling](https://github.com/gitAdrianK/SwitchBlocksMod/assets/14051526/36ae9920-a4d1-4d03-bc0d-b3f26b92af69)
 
+Well, really as long as the image is taller than the background it should work but I haven't tested it.
+
 (I know the pictures are very smol, sorry, nothing I can do (I can do something but shhh))
