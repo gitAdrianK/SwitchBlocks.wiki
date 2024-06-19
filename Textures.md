@@ -23,6 +23,8 @@ A platform texture with the size of the in-game platform
 
 ![platform_blue](https://github.com/gitAdrianK/SwitchBlocksMod/assets/14051526/f5691368-de83-4281-93be-ddca0cc39e92)
 
+## I am working on the sand platform, and with the texture too large bug this WILL change, did it this way because it's easy, but now I really should avoid doing it that way.
+
 A sand platform background and a foreground texture twice the width of the in-game platform and as high as the in-game platform.
 
 ![background](https://github.com/gitAdrianK/SwitchBlocksMod/assets/14051526/e37ee9f3-fa0f-4e07-9ffc-31dc5bdba9d4)
