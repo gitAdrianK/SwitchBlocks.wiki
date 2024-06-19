@@ -1,5 +1,7 @@
 ## Sand is yank and does not really work, I know, I'm working on it
 
+## deltaTime is yank but that's not my fault, that one's one Jump King itself!
+
 # Welcome to the SwitchBlocksMod wiki!
 
 This wiki contains information for map makers how to use this mod.
