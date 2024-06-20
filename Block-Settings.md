@@ -1,5 +1,5 @@
 ### Description
-Certain blocks have a duration modifier that can be modified, deltaTime is jank but that's not my fault, that one's on Jump King itself!, certain blocks have a solid lever that can have its sides turned off. This is done via a blocks.xml file.
+Certain blocks have a duration modifier that can be modified, deltaTime is jank but that's not my fault, that one's on Jump King itself! Because the game takes 17ms per frame, realtime durations will be 2% larger than your chosen value. Certain blocks have a solid lever that can have its sides turned off. This is done via a blocks.xml file.
 
 ### Location
 This file is located in the switchBlocksMod folder with the name `blocks.xml`
