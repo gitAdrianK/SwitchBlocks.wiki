@@ -15,6 +15,9 @@ The block types:
 - `Auto`
 - `Countdown`
 
+are blocks associated with a timed gimmick, these can additionally have the tag `Duration`.
+The `Duration` tag contains a float number. I am not preventing you from hurting yourself, so please insert a sensible number. Because the game takes 17ms per frame, realtime durations will be exactly 2% larger than the values you set. However you are limited by the 17ms update interval, durations will clamp to it. Keep this in mind if you want to sync anything.
+
 ### Big Brians Syncing Wisdom
 1. Select music that has one solid tempo throughout
 2. Figure out the bpm (technically optional, but this lets you skip counting bars manually)
@@ -27,9 +30,6 @@ The block types:
 9. Sync up the start of the song with the auto timer in-game using a forcibly synced screen transition
 
 Note that the audio quality will degrade if you shifted the tempo without the pitch in step 8, or it will be slightly out of tune if you adjust both (this only matters if for some reason you want to harmonize with other sounds)
-
-are blocks associated with a timed gimmick, these can additionally have the tag `Duration`.
-The `Duration` tag contains a float number. I am not preventing you from hurting yourself, so please insert a sensible number. Because the game takes 17ms per frame, realtime durations will be exactly 2% larger than the values you set. However you are limited by the 17ms update interval, durations will clamp to it. Keep this in mind if you want to sync anything.
 
 The block types:
 - `Basic`
