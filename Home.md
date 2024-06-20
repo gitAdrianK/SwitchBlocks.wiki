@@ -1,6 +1,6 @@
-## Sand is yank and does not really work, I know, I'm working on it
+## Sand is jank and does not really work, I know, I'm working on it
 
-## deltaTime is yank but that's not my fault, that one's on Jump King itself!
+## deltaTime is jank but that's not my fault, that one's on Jump King itself!
 
 # Welcome to the SwitchBlocksMod wiki!
 
