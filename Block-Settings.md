@@ -1,5 +1,5 @@
 ### Description
-Certain blocks have a duration modifier that can be modified. This is done via a blocks.xml file.
+Certain blocks have a duration modifier that can be modified, deltaTime is jank but that's not my fault, that one's on Jump King itself!, certain blocks have a solid lever that can have its sides turned off. This is done via a blocks.xml file.
 
 ### Location
 This file is located in the switchBlocksMod folder with the name `blocks.xml`
@@ -9,7 +9,7 @@ The file may begin with an xml header, but it is not needed. The `Blocks` tag ho
 
 You may then add any of the available block types as tag.
 
-All block types can have the ``Multiplier` tag that modifies the speed the animation associated with that type of block are played. The default multiplier is 1.0 making the animation take half a second to complete.
+All block types can have the `Multiplier` tag that modifies the speed the animation associated with that type of block are played. The default multiplier is 1.0 making the animation take half a second to complete.
 
 The block types:
 - `Auto`
