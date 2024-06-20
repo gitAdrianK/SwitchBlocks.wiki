@@ -16,7 +16,7 @@ The block types:
 - `Countdown`
 
 are blocks associated with a timed gimmick, these can additionally have the tag `Duration`.
-The `Duration` tag contains a float number. I am not preventing you from hurting yourself, so please insert a sensible number. Because the game takes 17ms per frame, realtime durations will be exactly 2% larger than the values you set. However a small error does accumulate after a long time, be it because of general imprecision or float point numbers in PCs not being perfect. Keep this in mind if you want to sync anything.
+The `Duration` tag contains a float number. I am not preventing you from hurting yourself, so please insert a sensible number. Because the game takes 17ms per frame, realtime durations will be exactly 2% larger than the values you set. However you are limited by the 17ms update interval, durations will clamp to it. Keep this in mind if you want to sync anything.
 
 The block types:
 - `Basic`
