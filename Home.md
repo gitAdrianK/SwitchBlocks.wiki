@@ -1,5 +1,3 @@
-## Sand is jank and does not really work, I know, I'm working on it
-
 # Welcome to the SwitchBlocksMod wiki!
 
 This wiki contains information for map makers how to use this mod.
