@@ -32,7 +32,3 @@ A sand platform background and a foreground texture twice the width of the in-ga
 As mentioned before the texture should connect smoothly, the red and blue line were added to clarify that these two parts will be next to each other. 
 
 ![scrolling](https://github.com/gitAdrianK/SwitchBlocksMod/assets/14051526/6c701236-ed39-40cd-957d-76908958433d)
-
-Well, really as long as the image is taller than the background it should work but I haven't tested it.
-
-(I know the pictures are very smol, sorry, nothing I can do (I can do something but shhh))
