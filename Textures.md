@@ -29,7 +29,7 @@ A sand platform background and a foreground texture twice the width of the in-ga
 
 ![foreground](https://github.com/gitAdrianK/SwitchBlocksMod/assets/14051526/8187416c-2bad-4465-9698-b6a2491b7a47)
 
-As mentioned before the texture should connect smoothly, the red and blue line where added to clarify that these two parts will be next to each other. 
+As mentioned before the texture should connect smoothly, the red and blue line were added to clarify that these two parts will be next to each other. 
 
 ![scrolling](https://github.com/gitAdrianK/SwitchBlocksMod/assets/14051526/6c701236-ed39-40cd-957d-76908958433d)
 
