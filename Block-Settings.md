@@ -32,6 +32,8 @@ The `Duration` tag contains a float number. I am not preventing you from hurting
 
 Lastly, the audio quality will degrade if you shifted the tempo without the pitch in step 8, or it will be slightly out of tune if you adjust both (this only matters if for some reason you want to harmonize with other sounds)
 
+[Try his map!](https://steamcommunity.com/sharedfiles/filedetails/?id=3260377126)
+
 The block types:
 - `Basic`
 - `Countdown`
