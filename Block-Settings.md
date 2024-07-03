@@ -26,10 +26,11 @@ The `Duration` tag contains a float number. I am not preventing you from hurting
 5. Divide loop length by #bars to get a duration
 6. Multiply duration by 100/102, then round duration to the nearest 17ms, set this value in blocks.xml
 7. Multiply new duration by 102/100 and #bars to get a new loop length
-8. Speed up/down song to match loop length as closely as possible (Audacity)
+8. Speed up/down song to match the new loop length as closely as possible (Audacity)
 9. Sync up the start of the song with the auto timer in-game using a forcibly synced screen transition
+10. This may be good enough for your purposes, but will likely still be off. If you want to improve it further, then record footage in-game and figure out the exact length you need the music loop to be, and adjust the song length accordingly. This will take some trial and error to perfect and is a very tedious process. Bear in mind when you edit .mp3 files there will be about 40-45ms of silence added at the start each time.
 
-Note that the audio quality will degrade if you shifted the tempo without the pitch in step 8, or it will be slightly out of tune if you adjust both (this only matters if for some reason you want to harmonize with other sounds)
+Lastly, the audio quality will degrade if you shifted the tempo without the pitch in step 8, or it will be slightly out of tune if you adjust both (this only matters if for some reason you want to harmonize with other sounds)
 
 The block types:
 - `Basic`
