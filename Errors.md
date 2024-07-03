@@ -18,7 +18,7 @@ First check the ModLoadLog and crashlog inside the Jump King folder and make sur
 
 XML: Crashes related to xml should only arise from incorrect xml file usage, e.g. putting letters inside fields expecting numbers.
 
-Harmony: I don't know either man, I just went and stole the Harmony dll from one of phoenixs' mods, and now it works, but I've got no clue what's going on, I just go and blame that shits developed for .net45.
+Harmony: I don't know either man, I just went and stole the Harmony dll from one of phoenixs' mods, and now it works, but I've got no clue what's going on, I just go and blame that shits developed for .net4 5.
 
 If all of those are correct and you are sure it is related to this mod make an issue detailing steps to recreate the problem and include both the ModLoadLog and crashlog.
 
