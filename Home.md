@@ -2,6 +2,8 @@
 
 This wiki contains information for map makers how to use this mod.
 
+For the blocks to work at least the folder of that type has to exist, I'm inclined to change it BUT whatever I choose it is not supposed to break stuff that already exists
+
 # Content
 ## [Animations](https://github.com/gitAdrianK/SwitchBlocksMod/wiki/Animations)
 ## [Audio](https://github.com/gitAdrianK/SwitchBlocksMod/wiki/Audio)
