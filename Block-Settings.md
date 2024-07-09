@@ -51,7 +51,7 @@ The sides are:
 - `Right`
 
 ### Example Enable
-An example file may look like this:
+An example file enabling blocks may look like this:
 ```
 <?xml version="1.0"?>
 <Blocks xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
@@ -63,7 +63,7 @@ An example file may look like this:
 This would enable the auto and basic blocks behaviours in-game, other blocks like countdown, jump and sand would not function correctly.
 
 ### Example Settings
-An example file may look like this:
+An example file changing settings of the block may look like this:
 ```
 <?xml version="1.0"?>
 <Blocks xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
