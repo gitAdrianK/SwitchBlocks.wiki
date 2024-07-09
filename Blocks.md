@@ -7,6 +7,7 @@ When a block becomes solid, while the player is inside, the player will continue
 ### Auto
 - On: 238 124 10
 - Off: 10 124 238
+- Reset: 238 11 124
 
 ### Basic
 - On: 238 124 20
