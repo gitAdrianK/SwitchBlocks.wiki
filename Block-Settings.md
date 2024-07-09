@@ -1,4 +1,6 @@
 ### Description
+For the mod to determine which type of blocks are actually used in-game they have to appear inside the `blocks.xml`! This can be as small as a `<Sand />` mention!
+
 Certain blocks have a duration modifier that can be modified, certain blocks have a solid lever that can have its sides turned off. This is done via a blocks.xml file.
 
 ### Location
@@ -48,7 +50,19 @@ The sides are:
 - `Left`
 - `Right`
 
-### Example
+### Example Enable
+An example file may look like this:
+```
+<?xml version="1.0"?>
+<Blocks xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <Auto />
+    <Basic />
+</Blocks>
+
+```
+This would enable the auto and basic blocks behaviours in-game, other blocks like countdown, jump and sand would not function correctly.
+
+### Example Settings
 An example file may look like this:
 ```
 <?xml version="1.0"?>
