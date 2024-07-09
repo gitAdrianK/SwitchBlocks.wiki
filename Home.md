@@ -2,9 +2,7 @@
 
 This wiki contains information for map makers how to use this mod.
 
-For the blocks to work at least the folder of that type has to exist, I'm inclined to change it BUT whatever I choose it is not supposed to break stuff that already exists
-
-Currently making it so the block counts as enabled if it appears inside the blocks.xml, hopefully doesn't break anything and I can go through with it.
+# With the last update the method to determine if blocks entities and behaviour are added changed! The previous method, detecting if folder were present was a leftover from entities being tied to something to render, the new method requires the block to be mentioned inside the blocks.xml, this can be as small as a `<Sand / >` tag!
 
 # Content
 ## [Animations](https://github.com/gitAdrianK/SwitchBlocksMod/wiki/Animations)
