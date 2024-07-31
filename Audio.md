@@ -7,16 +7,12 @@ Including sound files is optional and not including one will just result in no s
 ### Location 
 The possible sound files are to be placed inside the `audio` folder and are called:
 
-- autoBlink.xnb
 - autoFlip.xnb
 - basicFlip.xnb
-- countdownBlink.xnb
 - countdownFlip.xnb
 - jumpFlip.xnb
 - sandFlip.xnb
 
-### autoBlink
-Plays when one third and two thirds of the time before switching of the state of the auto block have passed.
 
 ### autoFlip
 Plays when the state of the auto blocks is flipped.
@@ -24,8 +20,6 @@ Plays when the state of the auto blocks is flipped.
 ### basicFlip
 Plays when the state of the basic blocks is flipped.
 
-### countdownBlink
-Plays when one third and two thirds of the time before switching of the state of the countdown block have passed.
 
 ### countdownFlip
 Plays when the state of the countdown blocks is flipped.
@@ -35,3 +29,6 @@ Plays when the state of the jump blocks is flipped. (Please be aware that this c
 
 ### sandFlip
 Plays when the state of the sand blocks is flipped.
+
+
+The blink sounds referenced in code are unused as their implementation was unsatisfactory.
