@@ -31,4 +31,4 @@ Plays when the state of the jump blocks is flipped. (Please be aware that this c
 Plays when the state of the sand blocks is flipped.
 
 
-The blink sounds referenced in code are unused as their implementation was unsatisfactory.
+### The blink sounds referenced in code are unused as their implementation was unsatisfactory.
