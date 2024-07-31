@@ -3,6 +3,7 @@ Blocks added and their associated colours (in RGB) are:
 Slopes do not work with the on off gimmick, they will always exist when used next to any solid, or potentially solid block. In other words slopes do not connect to non-solid lever blocks, but do for every other type.
 
 When a block becomes solid, while the player is inside, the player will continue moving with the current velocity until the block has been exited. If moving downwards it may happen that Y velocity will not be preserved, as the game can consider you standing on solid ground, and instead only the X velocity remains.
+However a block should no longer become solid as long as a player is inside it. For the countdown block this is without problem, for the auto block the duration DOES progress the entire time and as such the behaviour may end up strange if the player is able to stay inside the block for a long duration.
 
 ### Auto
 - On: 238 124 10
