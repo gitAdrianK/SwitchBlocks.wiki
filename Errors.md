@@ -1,6 +1,9 @@
 ## Description
 These are common errors that can occur while playing with the mod.
 
+### The game becomes laggy when a screen with switch blocks is entered
+Apparently reloading (save, exit, enter) works, never had it happen to me so I can't figure out what's going wrong.
+
 ### Nothing is showing up in-game
 (This was fixed and other bugs that cause this currently not known)
 
