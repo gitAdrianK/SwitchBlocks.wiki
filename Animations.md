@@ -24,7 +24,6 @@ When not specified the default curve will be `linear`.
 
 The supported curves are:
 
-- `stepped`
 - `linear`
 - `easeIn`
 - `easeOut`
