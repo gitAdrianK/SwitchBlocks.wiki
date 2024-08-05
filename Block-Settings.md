@@ -1,5 +1,5 @@
 ### Description
-For the mod to determine which type of blocks are actually used in-game they have to appear inside the `blocks.xml`! This can be as small as a `<Sand />` mention! This is to prevent unneeded behaviours and function calls from being added to the game. If the blocks are "there" but they do not functions chances are they are not enabled.
+For the mod to determine which type of blocks are actually used in-game they have to appear inside the `blocks.xml`! This can be as small as a `<Sand />` mention! This is to prevent unneeded behaviours and function calls from being added to the game. If the blocks are "there" but they do not function chances are they are not enabled.
 
 Certain blocks have a duration modifier that can be modified, certain blocks have a solid lever that can have its sides turned off. This is done via a blocks.xml file.
 
