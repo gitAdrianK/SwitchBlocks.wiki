@@ -21,7 +21,7 @@ are blocks associated with a timed gimmick, these can additionally have the tags
 
 The `Duration` tag contains a float number. I am not preventing you from hurting yourself, so please insert a sensible number. Because the game takes 17ms per frame, realtime durations will be exactly 2% larger than the values you set. However you are limited by the 17ms update interval, durations will clamp to it. Keep this in mind if you want to sync anything.
 
-As for the `WarnCount` tag it is used to specify how of the, if present, warn sound for the type of block is supposed to play, the default amount if not specified is 2.
+As for the `WarnCount` tag it is used to specify how often the, if present, warn sound for the type of block is supposed to play, the default amount if not specified is 2.
 
 Under normal circumstances these blocks, as they are prone to certain weird behaviours will not switch until the player is not inside them making it safe to switch, if it is desired for the player to be able to abuse those weird behaviours you may add `ForceStateSwitch` as a tag. You can use the shorthand `<ForceStateSwitch />` as the tag doesn't need anything inside it.
 
