@@ -75,6 +75,7 @@ An example file changing settings of the block may look like this:
     <Auto>
         <Duration>10</Duration>
         <Multiplier>2</Multiplier>
+        <WarnCount>1</WarnCount>
     </Auto>
     <Basic>
         <Multiplier>0.5</Multiplier>
@@ -89,6 +90,8 @@ An example file changing settings of the block may look like this:
 This would set the duration of the auto block to 10 seconds and the countdown block to 5 seconds.
 
 The animation speed multiplier of the auto block to 2 (animation takes 0.25 seconds to complete), and the basic block multiplier to 0.5. (animation takes 1 second to complete)
+
+The amount of times the warn sound for the auto block is played to 1 (and as a consequence 1 second before the switch)
 
 Disable the solid lever of the basic block from working if approached from down or right.
 
