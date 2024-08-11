@@ -39,5 +39,5 @@ Plays when the state of the sand blocks is flipped.
 
 
 ### blink sounds replaced with warn sounds.
-These sounds will play every second before the state switches, depending on how often the sounds is supposed to be played will start playing n seconds before the switch. I.e. If the sound is supposed to be played is 3 times it will start 3 seconds before the actual switch, playing at 3 seconds before the switch, 2 seconds before the switch and 1 second before the switch for a total of the desired 3 plays.
+Will start playing n seconds before the switch where n is the amount of times the sounds is supposed to be played. I.e. If the sound is supposed to be played is 3 times it will start 3 seconds before the actual switch, playing at 3 seconds before the switch, 2 seconds before the switch and 1 second before the switch for a total of the desired 3 plays.
 The default amount the sounds is played is 2.
