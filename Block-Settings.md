@@ -105,4 +105,6 @@ Disable the solid lever of the basic block from working if approached from down 
 ### Be aware of
 - The game may crash if a tag is used incorrectly 
 - If the duration is not specified the default duration will be three seconds
+- The warn count default is 2
+- The warn duration default is 1
 - While in code just deltaTime is added and one would assume the animations take one second to complete, deltaTime in Jump King is twice as large.
