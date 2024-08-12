@@ -17,11 +17,11 @@ The block types:
 - `Auto`
 - `Countdown`
 
-are blocks associated with a timed gimmick, these can additionally have the tags `Duration` and `WarnCount`.
+are blocks associated with a timed gimmick, these can additionally have the tags `Duration` and `Warn`.
 
 The `Duration` tag contains a float number. I am not preventing you from hurting yourself, so please insert a sensible number. Because the game takes 17ms per frame, realtime durations will be exactly 2% larger than the values you set. However you are limited by the 17ms update interval, durations will clamp to it. Keep this in mind if you want to sync anything.
 
-As for the `WarnCount` tag it is used to specify how often the, if present, warn sound for the type of block is supposed to play, the default amount if not specified is 2.
+As for the `Warn` tag it is used to specify properties related to the warn sound. The two properties that can be changed are `Count` and `Duration`. The `Count` being the setting for how often the sound plays and `Duration` the time between plays.
 
 Under normal circumstances these blocks, as they are prone to certain weird behaviours will not switch until the player is not inside them making it safe to switch, if it is desired for the player to be able to abuse those weird behaviours you may add `ForceStateSwitch` as a tag. You can use the shorthand `<ForceStateSwitch />` as the tag doesn't need anything inside it.
 
@@ -75,7 +75,10 @@ An example file changing settings of the block may look like this:
     <Auto>
         <Duration>10</Duration>
         <Multiplier>2</Multiplier>
-        <WarnCount>1</WarnCount>
+        <Warn>
+            <Count>3</Count>
+            <Duration>0.5</Duration>
+        </Warn>
     </Auto>
     <Basic>
         <Multiplier>0.5</Multiplier>
@@ -91,7 +94,7 @@ This would set the duration of the auto block to 10 seconds and the countdown bl
 
 The animation speed multiplier of the auto block to 2 (animation takes 0.25 seconds to complete), and the basic block multiplier to 0.5. (animation takes 1 second to complete)
 
-The amount of times the warn sound for the auto block is played to 1 (and as a consequence 1 second before the switch)
+The amount of times the warn sound for the auto block is played to 3 as well as the duration before the sound is played to 0.5 seconds. The sound will play at 1.5, 1 and 0.5 seconds.
 
 Disable the solid lever of the basic block from working if approached from down or right.
 
