@@ -24,6 +24,7 @@ The `Duration` tag contains a float number. I am not preventing you from hurting
 As for the `Warn` tag it is used to specify properties related to the warn sound. The two properties that can be changed are 
 - `Count`
 - `Duration`
+
 The `Count` being the setting for how often the sound plays and `Duration` the time between plays.
 
 Under normal circumstances these blocks, as they are prone to certain weird behaviours will not switch until the player is not inside them making it safe to switch, if it is desired for the player to be able to abuse those weird behaviours you may add `ForceStateSwitch` as a tag. You can use the shorthand `<ForceStateSwitch />` as the tag doesn't need anything inside it.
