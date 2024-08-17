@@ -1,5 +1,3 @@
-## The warn sounds are for now on another branch and will be added to the mod soon™️
-
 # Welcome to the SwitchBlocksMod wiki!
 
 This wiki contains information for map makers how to use this mod.
