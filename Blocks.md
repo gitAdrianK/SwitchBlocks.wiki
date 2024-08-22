@@ -1,5 +1,3 @@
-# Ice blocks are currently not on steam
-
 Blocks added and their associated colours (in RGB) are:
 
 Slopes do not work with the on off gimmick, they will always exist when used next to any solid, or potentially solid block. In other words slopes do not connect to non-solid lever blocks, but do for every other type.
