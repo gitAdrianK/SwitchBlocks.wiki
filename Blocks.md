@@ -10,7 +10,8 @@ However a block should no longer become solid as long as a player is inside it. 
 - On Ice: 238 124 11
 - Off: 10 124 238
 - Off Ice: 11 124 238
-- Reset: 238 11 124
+- Reset (Time): 238 11 124
+- Reset (Time + State): 238 12 124
 
 ### Basic
 - On: 238 124 20
