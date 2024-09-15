@@ -1,3 +1,5 @@
+I know ice doesn't work with safeswitching, I'm gonna fix it with snow blocks.
+
 # Welcome to the SwitchBlocksMod wiki!
 
 This wiki contains information for map makers how to use this mod.
