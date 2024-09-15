@@ -1,4 +1,4 @@
-I know ice doesn't work with safeswitching, I'm gonna fix it with snow blocks.
+## I know ice doesn't work with safeswitching, I'm gonna fix it with snow blocks.
 
 # Welcome to the SwitchBlocksMod wiki!
 
