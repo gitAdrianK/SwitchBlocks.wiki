@@ -1,3 +1,5 @@
+# Snow not yet on steam!
+
 Blocks added and their associated colours (in RGB) are:
 
 Slopes do not work with the on off gimmick, they will always exist when used next to any solid, or potentially solid block. In other words slopes do not connect to non-solid lever blocks, but do for every other type.
@@ -8,16 +10,20 @@ However a block should no longer become solid as long as a player is inside it. 
 ### Auto
 - On: 238 124 10
 - On Ice: 238 124 11
+- On Snow: 238 124 12
 - Off: 10 124 238
 - Off Ice: 11 124 238
+- Off Snow: 12 124 238
 - Reset (Time): 238 11 124
 - Reset (Time + State): 238 12 124
 
 ### Basic
 - On: 238 124 20
 - On Ice: 238 124 21
+- On Snow: 238 124 22
 - Off: 20 124 238
 - Off Ice: 21 124 238
+- Off Snow: 22 124 238
 - Lever: 238 21 124
 - Lever On: 238 22 124
 - Lever Off: 238 23 124
@@ -28,16 +34,20 @@ However a block should no longer become solid as long as a player is inside it. 
 ### Countdown
 - On: 238 124 30
 - On Ice: 238 124 31
+- On Snow: 238 124 32
 - Off: 30 124 238
 - Off Ice: 31 124 238
+- Off Snow: 32 124 238
 - Lever: 238 31 124
 - Lever Solid: 238 34 124
 
 ### Jump (They break the pattern, I know)
 - On: 31 31 31
 - On Ice: 31 32 31
+- On Snow: 31 33 31
 - Off: 95 95 95
 - Off Ice: 95 96 95
+- Off Snow: 95 97 95
 
 ### Sand
 - On: 238 124 40
