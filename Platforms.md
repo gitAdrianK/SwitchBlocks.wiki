@@ -40,7 +40,7 @@ For the sand block the `Texture` tag is split up into three different ones:
 
 `Background` or `Foreground` is required, `Scrolling` is optional.
 
-For the group block the `StartState` is no longer relevant. However a new tag exists, `Link`. This tag helps with linking a texture to a block, that is normally a texture, that is perfectly aligning with a platforms to left corner it will be automatically figure out the group it belongs to. Should the texture be disconnected this tag contains the position of a block (in screen coordinates, not in hitbox coordinates). The `Link` tag then contains `X`, `Y` and `Screen`.
+For the group block the `StartState` is no longer relevant (if someone complains i can change that). However a new tag exists, `Link`. This tag helps with linking a texture to a block. That is, normally, a texture that is perfectly aligning with a platforms top left corner will be automatically figure out the group it belongs to. Should the texture be disconnected this tag contains the position of a block (in screen coordinates, not in hitbox coordinates). The `Link` tag then contains `X`, `Y` and `Screen`.
 
 ### Example
 Path to file
