@@ -18,5 +18,9 @@ The mod searches for files in these folders:
         - textures
       - countdown
         - textures
+      - group      
+        - textures
+      - jump
+        - textures
       - sand
         - textures
