@@ -39,6 +39,22 @@ However a block should no longer become solid as long as a player is inside it. 
 - Lever: 238 31 124
 - Lever Solid: 238 34 124
 
+### Group
+- A: 238 124 50
+- A Ice: 238 124 51
+- A Snow: 238 124 52
+- B: 50 124 238
+- B Ice: 51 124 238
+- B Snow: 52 124 238
+- C: 124 238 50
+- C Ice: 124 238 51
+- C Snow: 124 238 52
+- D: 50 238 124
+- D: 51 238 124
+- D: 52 238 124
+- Reset: 238 51 124
+- Reset Solid: 238 54 124
+
 ### Jump (They break the pattern, I know)
 - On: 31 31 31
 - On Ice: 31 32 31
