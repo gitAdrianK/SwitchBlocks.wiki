@@ -19,6 +19,8 @@ The block types:
 
 are blocks associated with a timed gimmick, these can additionally have the tags `Duration` and `Warn`.
 
+[WIP] Joining the timed blocks soon™️: `Group`
+
 The `Duration` tag contains a float number. I am not preventing you from hurting yourself, so please insert a sensible number. Because the game takes 17ms per frame, realtime durations will be exactly 2% larger than the values you set. However you are limited by the 17ms update interval, durations will clamp to it. Keep this in mind if you want to sync anything.
 
 As for the `Warn` tag it is used to specify properties related to the warn sound. The two properties that can be changed are 
@@ -48,9 +50,10 @@ Lastly, the audio quality will degrade if you shifted the tempo without the pitc
 The block types:
 - `Basic`
 - `Countdown`
+- `Group`
 - `Sand`
 
-are blocks associated with a lever controlled gimmick, these can additionally have the tag `LeverSideDisable`.
+are blocks associated with a lever (or reset "lever") controlled gimmick, these can additionally have the tag `LeverSideDisable`.
 The `LeverSideDisable` tag contains a comma separated list of directions you want to disable the lever from. This feature only works with solid levers, non-solid levers cannot have their side disabled.
 
 The sides are:
