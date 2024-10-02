@@ -12,6 +12,7 @@ The possible sound files are to be placed inside the `audio` folder and are call
 - basicFlip.xnb
 - countdownFlip.xnb
 - countdownWarn.xnb
+- groupFlip.xnb
 - jumpFlip.xnb
 - sandFlip.xnb
 
@@ -30,6 +31,9 @@ Plays when the state of the countdown blocks is flipped.
 
 ### countdownWarn
 Plays before the countdown block switches state to warn the player.
+
+### groupFlip
+Plays when the state of a group of blocks is flipped.
 
 ### jumpFlip
 Plays when the state of the jump blocks is flipped. (Please be aware that this can get very overwhelming as it will potentially play very often)
