@@ -8,3 +8,6 @@ The `group` block saves one position of a group, in hitbox coordinates, and its 
 
 ### Location 
 Inside the `switchBlocksMod\saves` folder
+
+### Notes
+Opening the map using Worldsmith can prevent it from writing the save and cache files, it might be necessary to upload the map to Steam (it can be private/unlisted/hidden) and openit in Jump King.
