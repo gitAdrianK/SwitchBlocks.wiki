@@ -5,3 +5,6 @@ As the game Jump King only allows a single "run" to be active at a time so will 
 
 ### Location 
 Inside the `switchBlocksMod\saves` folder
+
+### Cache
+The `group` block saves one position of a group, in hitbox coordinates, and its assigned to ID, while the format is `.sav` it can be opened like any xml file. This file is written automatically. Should changes to the hitbox occur the saved data might not line up anymore, in that case you can make sure it does by manually changing the position to one that is part of the group you want it assigned to. Furthermore should it be wanted that groups share an ID the ID can be set to the same value effectively syncing them.
