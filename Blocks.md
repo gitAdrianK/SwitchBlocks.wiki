@@ -72,3 +72,19 @@ However a block should no longer become solid as long as a player is inside it. 
 - Lever Solid: 238 44 124
 - Lever Solid On: 238 45 124
 - Lever Solid Off: 238 46 124
+
+### Sequence
+- A: 238 124 60
+- A Ice: 238 124 61
+- A Snow: 238 124 62
+- B: 60 124 238
+- B Ice: 61 124 238
+- B Snow: 62 124 238
+- C: 124 238 60
+- C Ice: 124 238 61
+- C Snow: 124 238 62
+- D: 60 238 124
+- D: 61 238 124
+- D: 62 238 124
+- Reset: 238 61 124
+- Reset Solid: 238 64 124
