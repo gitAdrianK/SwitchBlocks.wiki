@@ -51,6 +51,7 @@ The block types:
 - `Countdown`
 - `Group`
 - `Sand`
+- `Sequence`
 
 are blocks associated with a lever (or reset "lever") controlled gimmick, these can additionally have the tag `LeverSideDisable`.
 The `LeverSideDisable` tag contains a comma separated list of directions you want to disable the lever from. This feature only works with solid levers, non-solid levers cannot have their side disabled.
