@@ -55,6 +55,7 @@ The block types:
 
 are blocks associated with a lever (or reset "lever") controlled gimmick, these can additionally have the tag `LeverSideDisable`.
 The `LeverSideDisable` tag contains a comma separated list of directions you want to disable the lever from. This feature only works with solid levers, non-solid levers cannot have their side disabled.
+Blocks like the `group` and `sequence` type have functionality tied to the platform, these similarly can have side disabled. The tag `PlatformSideDisable` should be used in this case.
 
 The sides are:
 - `Up`
