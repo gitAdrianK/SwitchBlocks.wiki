@@ -19,8 +19,6 @@ The basic block type is, as the name implies, the most basic type of switch bloc
 # Settings
 ## File Location
 `<YOUR_MAP>/switchBlocksMod/blocks.xml`
-
-The folder nor the file is automatically created. You have to add them yourself.
 ## Enable
 To avoid adding behaviours, entities and rendering when the block type is not used it has to be enabled inside a file called `blocks.xml`, this file is located inside the `switchBlocksMod` folder, which is located inside your maps folder.
 ### Enabling the block type
@@ -62,8 +60,6 @@ As a normal prop does not interact with states custom rendering is required. The
 `<YOUR_MAP>/switchBlocksMod/levers/basic`
 
 `<YOUR_MAP>/switchBlocksMod/levers/basic/textures`
-
-The folders nor the files are automatically created. You have to add them yourself. 
 ## Creating levers
 Levers are created by making a file called `levers1.xml`, the number in the filename responds to the screen the levers are supposed to appear on. As such a file for levers that were to appear on screen 8 should be called `levers8.xml`. Inside this file are the single levers defined. To define a lever the information required are `Texture` and `Position`. The `Texture` has the name of an .xnb file inside the textures folder. The `Position` has the `X` and `Y` of where the lever is supposed to be rendered, both values can be floats and are not required to line up with the position of a lever inside the level's hitbox containing file.
 ### Creating a lever
@@ -87,7 +83,6 @@ As mentioned, a normal prop does not interact with the state in an way. To conve
 
 `<YOUR_MAP>/switchBlocksMod/platforms/basic/textures`
 
-The folders nor the files are automatically created. You have to add them yourself. 
 ## Creating platforms
 Platforms are created by making a file called `platforms1.xml`, the number in the filename responds to the screen the platforms are supposed to appear on. As such a file for platforms that were to appear on screen 8 should be called `platforms8.xml`. Inside this file are the single platforms defined. To define a platforms the information required are `Texture`, `Position`, and `StartState`. The `Texture` has the name of an .xnb file inside the textures folder. The `Position` has the `X` and `Y` of where the platform is supposed to be rendered, both values can be floats and are not required to line up with the position of a lever inside the level's hitbox containing file. The `StartState` is either `on` or `off`, this will ensure the platform renders should the state of the block type be equal to the start state. Optionally platforms may define the `Animation` tag. This tag can contain `Style` and `Curve` used for the platforms animation. Styles are `fade`, `top`, `bottom`, `left`, and `right`. By default the fade will be used fading the platform in and out. `top` has the platform grow to its full size from the top, `bottom` from the bottom, etc.
 Curves are `linear`, `easeIn`, `easeOut`, and `easeInOut`. By default the linear will be used. Please look up animation curves for more information, as they will not be described here.
