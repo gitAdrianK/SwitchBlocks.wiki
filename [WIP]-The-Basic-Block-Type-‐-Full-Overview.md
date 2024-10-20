@@ -41,7 +41,7 @@ The multiplier can be any integer or float number, with values above 1 speeding 
 </Blocks>
 ```
 ## LeverSideDisable
-Normally a lever works from all sides. To disable a side define a `LeverSideDisable` tag.
+Normally a lever works from all sides. To disable a side define a `LeverSideDisable` tag. This feature is limited to the solid lever type.
 The tag contains a comma separated list of sides the lever is supposed to be disabled for. These sides are `Up`, `Down`, `Left`, and `Right`.
 ### Disabling the lever if touched from the bottom, left, and right with a `LeverSideDisable` tag
 ```
