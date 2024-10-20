@@ -115,6 +115,6 @@ The block can convey information by playing a sound when a certain event occurs.
 When the state switches the sound `basicFlip` is played.
 
 # Save
-The state, whether a lever has been touched, and animation progress are saved to have them persist across sessions.
+The state, whether a lever has been touched, and animation progress are saved to have them persist across sessions. This file is created automatically and should not be included in your steam upload.
 ### File Location
 `<YOUR_MAP>/switchBlocksMod/saves/save_basic.sav`
