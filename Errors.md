@@ -1,3 +1,6 @@
+## Notice
+You should always look into the ModLoadLog.txt and crashlog.log first, you can find these files inside your JK installation folder.
+
 ## Description
 These are common errors that can occur while playing with the mod.
 
