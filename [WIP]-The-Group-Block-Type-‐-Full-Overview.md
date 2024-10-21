@@ -38,9 +38,9 @@ The multiplier can be any integer or float number, with values above 1 speeding 
 ```
 <?xml version="1.0"?>
 <Blocks xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
-    <Basic>
+    <Group>
         <Multiplier>2</Multiplier>
-    </Basic>
+    </Group>
 </Blocks>
 ```
 ## Duration
@@ -49,9 +49,9 @@ To change how long the state is supposed to last define a `Duration` tag contain
 ```
 <?xml version="1.0"?>
 <Blocks xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
-    <Auto>
+    <Group>
         <Duration>5</Duration>
-    </Auto>
+    </Group>
 </Blocks>
 ```
 ## LeverSideDisable
@@ -61,9 +61,9 @@ The tag contains a comma separated list of sides the lever is supposed to be dis
 ```
 <?xml version="1.0"?>
 <Blocks xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
-    <Basic>
+    <Group>
         <LeverSideDisable>Down, Left, Right</LeverSideDisable>
-    </Basic>
+    </Group>
 </Blocks>
 ```
 ## PlatformSideDisable
@@ -73,9 +73,9 @@ The tag contains a comma separated list of sides the platform is supposed to be 
 ```
 <?xml version="1.0"?>
 <Blocks xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
-    <Basic>
+    <Group>
         <PlatformSideDisable>Down, Left, Right</PlatformSideDisable>
-    </Basic>
+    </Group>
 </Blocks>
 ```
 
@@ -83,9 +83,9 @@ The tag contains a comma separated list of sides the platform is supposed to be 
 As a normal prop does not interact with states custom rendering is required. The switch blocks mod provides its own way to render platforms and levers. 
 ## Platforms
 ### File Locations
-`<YOUR_MAP>/switchBlocksMod/platforms/basic`
+`<YOUR_MAP>/switchBlocksMod/platforms/group`
 
-`<YOUR_MAP>/switchBlocksMod/platforms/basic/textures`
+`<YOUR_MAP>/switchBlocksMod/platforms/group/textures`
 
 ## Creating platforms
 Platforms are created by making a file called `platforms1.xml`, the number in the filename responds to the screen the platforms are supposed to appear on. As such a file for platforms that were to appear on screen 8 should be called `platforms8.xml`. Inside this file are the single platforms defined. To define a platforms the information required are `Texture` and `Position`. The `Texture` has the name of an .xnb file inside the textures folder. The `Position` has the `X` and `Y` of where the platform is supposed to be rendered, both values can be floats and are not required to line up with the position of a lever inside the level's hitbox containing file. Should the position of the platform line up with a hitbox position it will be linked to the group, however as mentioned it is not required for the position of a platform to line up with the hitbox file position, in this case the platform will not know to what group it belongs, a `Link` tag is required containing hitbox position of a group block. The `Link` has the `X`, `Y` and `Screen` of where the platform is supposed to be linked to in screen coordinates (This is the hitbox position times 8). Optionally platforms may define the `Animation` tag. This tag can contain `Style` and `Curve` used for the platforms animation. Styles are `fade`, `top`, `bottom`, `left`, and `right`. By default the fade will be used fading the platform in and out. `top` has the platform grow to its full size from the top, `bottom` from the bottom, etc.
