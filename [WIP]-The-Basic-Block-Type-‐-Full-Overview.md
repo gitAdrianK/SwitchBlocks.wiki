@@ -30,8 +30,8 @@ To avoid adding behaviours, entities and rendering when the block type is not us
 ```
 ## Multiplier
 When the state switches, platforms rendered play their animation. To change the speed animations are played at define a `Multiplier` tag.
-The multiplier can be any integer or float number, with values above 1 speeding up the animation and values below 1 slowing the animation down.
-### Doubling the speed of animations with a `Multiplier` tag. The default multiplier is 1.
+The multiplier can be any integer or float number, with values above 1 speeding up the animation and values below 1 slowing the animation down. The default multiplier is 1.
+### Doubling the speed of animations with a `Multiplier` tag.
 ```
 <?xml version="1.0"?>
 <Blocks xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
