@@ -123,7 +123,7 @@ The block can convey information by playing a sound when a certain event occurs.
 When the state switches the sound `groupFlip` is played.
 
 # Save
-The groups, each with its own state, animation progress, and tick actived as well as whether a reset has been touched, are saved to have them persist across sessions. This file is created automatically and should not be included in your steam upload.
+The groups, each with its own state, animation progress, and tick activated as well as whether a reset has been touched, are saved to have them persist across sessions. This file is created automatically and should not be included in your steam upload.
 ### File Location
 `<YOUR_MAP>/switchBlocksMod/saves/save_group.sav`
 
