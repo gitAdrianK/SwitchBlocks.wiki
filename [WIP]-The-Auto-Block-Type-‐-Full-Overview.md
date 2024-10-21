@@ -47,6 +47,21 @@ To change how long the state is supposed to last define a `Duration` tag contain
     </Auto>
 </Blocks>
 ```
+### Big Brians Syncing Wisdom
+1. Select music that has one solid tempo throughout
+2. Figure out the bpm (technically optional, but this lets you skip counting bars manually)
+3. Determine the amount of bars (#bars) either through math or counting. It's probably a multiple of 4
+4. Cut audio to loop perfectly (Audacity)
+5. Divide loop length by #bars to get a duration
+6. Multiply duration by 100/102, then round duration to the nearest 17ms, set this value in blocks.xml
+7. Multiply new duration by 102/100 and #bars to get a new loop length
+8. Speed up/down song to match the new loop length as closely as possible (Audacity)
+9. Sync up the start of the song with the auto timer in-game using a forcibly synced screen transition
+10. This may be good enough for your purposes, but will likely still be off. If you want to improve it further, then record footage in-game and figure out the exact length you need the music loop to be, and adjust the song length accordingly. This will take some trial and error to perfect and is a very tedious process. Bear in mind when you edit .mp3 files there will be about 40-45ms of silence added at the start each time.
+
+Lastly, the audio quality will degrade if you shifted the tempo without the pitch in step 8, or it will be slightly out of tune if you adjust both (this only matters if for some reason you want to harmonize with other sounds)
+
+[Try his map!](https://steamcommunity.com/sharedfiles/filedetails/?id=3260377126)
 ## Warn
 To provide feedback and a warning of an incoming switch before it happens a warn sound can be played. The amount of times this sound is played as well as the duration between warnings can be modified. The specified duration is the time between warnings, therefore should the duration be 1 second and the amount 4 times the warnings sounds will play the first time 5 seconds before the switch, and then 3 more times 1 second apart from each other so that the fourth warning will be played 1 second before the switch. The count is an integer number but the duration can be an integer or float. The default amount is 2 and the default duration is 1 second.
 ### Changing the warning to occur once 1.5 seconds before the switch
