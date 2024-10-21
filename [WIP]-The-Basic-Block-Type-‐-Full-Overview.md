@@ -108,7 +108,7 @@ Curves are `linear`, `easeIn`, `easeOut`, and `easeInOut`. By default the linear
 As mentioned, a normal prop does not interact with the state in an way. To convey information about the state the platform texture will only be rendered should its start state match the current state. It should be noted that the state of the blocks switches instantly and as such the animation "lags" behind. This should be considered when the animation is slowed down using the `Multiplier` setting, as slowing the animation down could lead to unpleasant gameplay.
 
 # Audio
-The block can convey information by playing a sound when a certain event occurs.
+The block can convey information by playing a sound when a certain event occurs. It is optional to provide such an audiofile.
 ### File Location
 `<YOUR_MAP>/switchBlocksMod/audio`
 ### Audio played when the state switches
