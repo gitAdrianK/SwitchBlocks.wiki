@@ -108,6 +108,9 @@ Curves are `linear`, `easeIn`, `easeOut`, and `easeInOut`. By default the linear
             <Style>bottom</Style>
             <Curve>easeInOut</Curve>
         </Animation>
+        <AnimationOut>
+            <Style>left</Style>
+        </AnimationOut>
     </Platform>
 </Platforms>
 ```
