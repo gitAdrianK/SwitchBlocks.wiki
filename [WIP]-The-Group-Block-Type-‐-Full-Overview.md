@@ -1,7 +1,7 @@
 The group block type is an advanced block that creates a group depending on same colour neighbours inside the hitbox file. Those groups are solid until a player touches them and leaves, or a duration passes. 
 
 # Colours
-The mod provides four different colours that create a group if placed next to each other on the hitbox file. This is according to the [four colour theorem](https://en.wikipedia.org/wiki/Four_color_theorem) and allows for any combination of groups. If you however find an example that requires five you may report your findings to the nearest academy near you.
+The mod provides four different colours that create a group if placed next to each other on the hitbox file. This is according to the [four colour theorem](https://en.wikipedia.org/wiki/Four_color_theorem) and allows for any combination of groups. If you however find an example that requires five you may report your findings to the nearest academy.
 | Type            | Red | Green | Blue | Description                                               |
 | :-------------: | :-: | :---: | :--: |  :------------------------------------------------------: |    
 | A               | 238 | 124   | 50   | BASIC version, groups with all neighbouring A type blocks |
