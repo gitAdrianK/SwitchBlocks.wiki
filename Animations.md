@@ -1,6 +1,7 @@
 ### Description
 Platforms support animations to make them make sense in the level you are creating.
 You can specify the animation to be used inside an `Animation` xml tag.
+You may also define an `AnimationOut` tag that will change the animation played when a platform goes away. If not defined `Animation` will be used for both.
 
 ### Style
 `Style` refers to the played animations overall movement.
