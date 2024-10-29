@@ -37,7 +37,7 @@ The multiplier can be any integer or float number, with values above 1 speeding 
 </Blocks>
 ```
 ## Duration
-To change how long the state is supposed to last define a `Duration` tag containing an integer or float number. It should be noted that the game only updates every 17ms and as such the duration is limited to a multiple of this value (you can still enter a non-multiple value, the duration will be rounded up to the next 17ms multiple). The default duration is 3 seconds.
+To change how long the state is supposed to last define a `Duration` tag containing an integer or float number. Optionally a `DurationOff` tag can be defined, giving the off state its own duration. If `Duration` has been defined but `DurationOff` has not, `Duration` will be used for both. It should be noted that the game only updates every 17ms and as such the duration is limited to a multiple of this value (you can still enter a non-multiple value, the duration will be rounded up to the next 17ms multiple). The default duration is 3 seconds.
 ### Making the state last 5 seconds with a `Duration` tag
 ```
 <?xml version="1.0"?>
