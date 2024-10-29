@@ -1,6 +1,6 @@
-## Wiki
+# Wiki
 [Home](https://github.com/gitAdrianK/SwitchBlocks/wiki)
-## Type Overviews
+# Type Overviews
 [Auto](https://github.com/gitAdrianK/SwitchBlocks/wiki/%5BWIP%5D-The-Auto-Block-Type-%E2%80%90-Full-Overview)
 
 [Basic](https://github.com/gitAdrianK/SwitchBlocks/wiki/%5BWIP%5D-The-Basic-Block-Type-%E2%80%90-Full-Overview)
