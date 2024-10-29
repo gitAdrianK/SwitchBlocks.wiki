@@ -4,6 +4,8 @@ This wiki contains information for map makers how to use this mod.
 
 # Type Overviews
 
+Group and sequence are experimental as of now, while they are listed usage is not recommended
+
 ## [Auto](https://github.com/gitAdrianK/SwitchBlocks/wiki/The-Auto-Block-Type-%E2%80%90-Full-Overview)
 ## [Basic](https://github.com/gitAdrianK/SwitchBlocks/wiki/The-Basic-Block-Type-%E2%80%90-Full-Overview)
 ## [Countdown](https://github.com/gitAdrianK/SwitchBlocks/wiki/The-Countdown-Block-Type-%E2%80%90-Full-Overview)
