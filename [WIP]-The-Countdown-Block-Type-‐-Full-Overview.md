@@ -48,7 +48,7 @@ To change how long the state is supposed to last define a `Duration` tag contain
 </Blocks>
 ```
 ## Warn
-To provide feedback and a warning of an incoming switch before it happens a warn sound can be played. The amount of times this sound is played as well as the duration between warnings can be modified using the `Count` and `Duration` tags placed inside a `Warn` Tag. The specified duration is the time between warnings, therefore should the duration be 1 second and the amount 4 times the warnings sounds will play the first time 5 seconds before the switch, and then 3 more times 1 second apart from each other so that the fourth warning will be played 1 second before the switch. The count is an integer number but the duration can be an integer or float. The default amount is 2 and the default duration is 1 second. Should it be wanted that the sound does not play for a certain state use `DisableOn` to disable the sound played when the state is on, and `DisableOff` for the off state.
+To provide feedback and a warning of an incoming switch before it happens a warn sound can be played. The amount of times this sound is played as well as the duration between warnings can be modified using the `Count` and `Duration` tags placed inside a `Warn` Tag. The specified duration is the time between warnings, therefore should the duration be 1 second and the amount 4 times the warnings sounds will play the first time 5 seconds before the switch, and then 3 more times 1 second apart from each other so that the fourth warning will be played 1 second before the switch. The count is an integer number but the duration can be an integer or float. The default amount is 2 and the default duration is 1 second.
 ### Changing the warning to occur once 1.5 seconds before the switch when the state is on
 ```
 <?xml version="1.0"?>
@@ -57,7 +57,6 @@ To provide feedback and a warning of an incoming switch before it happens a warn
         <Warn>
             <Count>1</Count>
             <Duration>1.5</Duration>
-            <DisableOff />
         </Warn>
     </Countdown>
 </Blocks>
