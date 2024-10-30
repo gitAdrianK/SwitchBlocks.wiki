@@ -1,4 +1,4 @@
-# This blocks is experimental and you might/will encounter problems
+# This block type significantly increases system requirements
 
 The group block type is an advanced block that creates a group depending on same colour neighbours inside the hitbox file. Those groups are solid until a player touches them and leaves, or a duration passes. 
 
