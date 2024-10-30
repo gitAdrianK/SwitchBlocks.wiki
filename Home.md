@@ -4,7 +4,7 @@ This wiki contains information for map makers how to use this mod.
 
 # Type Overviews
 
-Group and sequence are experimental as of now, while they are listed usage is not recommended
+Group and Sequence block types seem to significantly increase load times, they potentially raise the system requirement significantly, I say potentially because even in a stress test I cannot quite replicate this.
 
 ## [Auto](https://github.com/gitAdrianK/SwitchBlocks/wiki/The-Auto-Block-Type-%E2%80%90-Full-Overview)
 ## [Basic](https://github.com/gitAdrianK/SwitchBlocks/wiki/The-Basic-Block-Type-%E2%80%90-Full-Overview)
