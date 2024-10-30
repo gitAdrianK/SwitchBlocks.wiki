@@ -1,4 +1,4 @@
-# This blocks is experimental and you might/will encounter problems
+# This block type significantly increases system requirements
 
 The sequence block type is an advanced block that creates a group depending on same colour neighbours inside the hitbox file. Unlike the group type only one group will be active until this one is touched activating the next one and deactivating the previous one, unless a duration is specified in which case it will only activate the next one as the others will disable after the duration has passed.
 # Colours
