@@ -115,7 +115,7 @@ The block can convey information by playing a sound when a certain event occurs.
 ### File Location
 `<YOUR_MAP>/switchBlocksMod/audio`
 ### Audio played when the state switches
-When the state switches the sound `basicFlip` is played.
+When the state switches the sound `basicFlip` is played. Requires a platform to be on the screen. (visible or not does not matter)
 
 # Save
 The state, whether a lever has been touched, and animation progress are saved to have them persist across sessions. This file is created automatically and should not be included in your steam upload.
