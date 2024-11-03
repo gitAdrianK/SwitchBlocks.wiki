@@ -130,7 +130,8 @@ The block can convey information by playing a sound when a certain event occurs.
 ### Audio played when the state switches
 When the state switches the sound `autoFlip` is played. The sound is played even when a player is inside a block and safe switching is delaying the actual switch. Requires a platform to be on the screen. (visible or not does not matter)
 
-When a warning is supposed to occur the sound `autoWarn` is played.
+When a warning is supposed to occur the sound `autoWarn` is played. Requires a platform to be on the screen. (visible or not does not matter)
+
 # Save
 The state, whether a switch can occur safely, should a switch occur as soon as it is safe to do so, animation progress, the amount a warning has played, and the last tick a reset block has been touched are saved to have them persist across sessions. This file is created automatically and should not be included in your steam upload.
 ### File Location
