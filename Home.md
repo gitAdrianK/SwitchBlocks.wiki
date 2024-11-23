@@ -5,6 +5,7 @@ This wiki contains information for map makers how to use this mod.
 # Type Overviews
 
 Group and Sequence block types increase the system requirements and load times significantly depending on use.
+They are also unoptimized while the gam is running. All in all need some work. Please wait warmly.
 
 ## [Auto](https://github.com/gitAdrianK/SwitchBlocks/wiki/The-Auto-Block-Type-%E2%80%90-Full-Overview)
 ## [Basic](https://github.com/gitAdrianK/SwitchBlocks/wiki/The-Basic-Block-Type-%E2%80%90-Full-Overview)
