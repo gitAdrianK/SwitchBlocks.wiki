@@ -4,7 +4,7 @@ This wiki contains information for map makers how to use this mod.
 
 # Type Overviews
 
-Group and Sequence block types seem to significantly increase load times, they raise the system requirement significantly depending on use.
+Group and Sequence block types increase the system requirements and load times significantly depending on use.
 
 ## [Auto](https://github.com/gitAdrianK/SwitchBlocks/wiki/The-Auto-Block-Type-%E2%80%90-Full-Overview)
 ## [Basic](https://github.com/gitAdrianK/SwitchBlocks/wiki/The-Basic-Block-Type-%E2%80%90-Full-Overview)
