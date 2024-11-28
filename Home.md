@@ -4,10 +4,9 @@ This wiki contains information for map makers on how to use this mod.
 
 # Type Overviews
 
-## With the recent improvement to load times, should you have already generated a cache file, you will need to delete the old one and generate it again.
+### With the recent improvement to load times, should you have already generated a cache file, you will need to delete the old one and generate it again.
 
-Group and Sequence block types increase the system requirements and load times significantly depending on use.
-They are also unoptimized while the game is running. All in all need some work. Please wait warmly.
+### Group and Sequence block types increase the system requirements and load times significantly depending on use.
 
 ## [Auto](https://github.com/gitAdrianK/SwitchBlocks/wiki/The-Auto-Block-Type-%E2%80%90-Full-Overview)
 ## [Basic](https://github.com/gitAdrianK/SwitchBlocks/wiki/The-Basic-Block-Type-%E2%80%90-Full-Overview)
