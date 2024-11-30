@@ -68,13 +68,13 @@ To provide feedback and a warning of an incoming switch before it happens a warn
 ```
 <?xml version="1.0"?>
 <Blocks xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
-    <Countdown>
+    <Auto>
         <Warn>
             <Count>1</Count>
             <Duration>1.5</Duration>
             <DisableOff />
         </Warn>
-    </Countdown>
+    </Auto>
 </Blocks>
 ```
 ## ForceStateSwitch
