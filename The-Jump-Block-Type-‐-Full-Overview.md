@@ -31,9 +31,9 @@ The multiplier can be any integer or float number, with values above 1 speeding 
 ```
 <?xml version="1.0"?>
 <Blocks xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
-    <Auto>
+    <Jump>
         <Multiplier>2</Multiplier>
-    </Auto>
+    </Jump>
 </Blocks>
 ```
 # Rendering
