@@ -31,9 +31,9 @@ The multiplier can be any integer or float number, with values above 1 speeding 
 ```
 <?xml version="1.0"?>
 <Blocks xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
-    <Basic>
+    <Sand>
         <Multiplier>2</Multiplier>
-    </Basic>
+    </Sand>
 </Blocks>
 ```
 ## LeverSideDisable
@@ -43,9 +43,9 @@ The tag contains a comma separated list of sides the lever is supposed to be dis
 ```
 <?xml version="1.0"?>
 <Blocks xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
-    <Basic>
+    <Sand>
         <LeverSideDisable>Down, Left, Right</LeverSideDisable>
-    </Basic>
+    </Sand>
 </Blocks>
 ```
 
