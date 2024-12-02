@@ -37,7 +37,7 @@ The multiplier can be any integer or float number, with values above 1 speeding 
 </Blocks>
 ```
 ## ForceStateSwitch (safe switching and disabling it not yet on steam)
-Under normal circumstances it is never wanted for the player to be inside a block as it turns solid, this creates problems for the game as behaviours do not work as intended. Should the player find themselves inside a solid block they will move with their current velocity until they reach a point where they are no longer in an invalid position. To prevent this the platforms will not switch to solid should a player currently occupy a position that would result in this problem. The switch will be delayed until the player has left and switching is safe to do, this behaviour however can be disabled. (This is NOT recommended and should only be considered if this is actively intended)
+Under normal circumstances it is never wanted for the player to be inside a block as it turns solid, this creates problems for the game as behaviours do not work as intended. Should the player find themselves inside a solid block they will move with their current velocity until they reach a point where they are no longer in an invalid position. To prevent this the platforms will not switch to solid should a player currently occupy a position that would result in this problem. The switch will be delayed until the player has left and switching is safe to do, this behaviour however can be disabled. (This is NOT recommended and should only be considered if this is actively intended). The switch does not queue, i.e. should the player jump and during the jump never reach a safe position, the planned switch will be discarded.
 ### Disabling the safe switching
 ```
 <?xml version="1.0"?>
