@@ -42,10 +42,11 @@ Under normal circumstances it is never wanted for the player to be inside a bloc
 ```
 <?xml version="1.0"?>
 <Blocks xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
-    <Countdown>
+    <Jump>
         <ForceStateSwitch />
-    </Countdown>
+    </Jump>
 </Blocks>
+```
 # Rendering
 As a normal prop does not interact with states custom rendering is required. The switch blocks mod provides its own way to render platforms and levers. 
 ## Platforms
