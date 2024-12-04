@@ -87,7 +87,7 @@ The block can convey information by playing a sound when a certain event occurs.
 ### File Location
 `<YOUR_MAP>/switchBlocksMod/audio`
 ### Audio played when the state switches
-When the state switches the sound `jumpFlip` is played. The sound is played even when a player is inside a block and safe switching is delaying the actual switch. Requires a platform to be on the screen. (visible or not does not matter)
+When the state switches the sound `jumpFlip` is played. The sound is played when the actual switch happens and can be delayed should a player be inside the block at the start of the jump. Requires a platform to be on the screen. (visible or not does not matter)
 
 # Save
 The state and animation progress are saved to have them persist across sessions. This file is created automatically and should not be included in your steam upload.
