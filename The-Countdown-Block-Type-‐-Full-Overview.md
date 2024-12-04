@@ -134,7 +134,7 @@ The block can convey information by playing a sound when a certain event occurs.
 ### File Location
 `<YOUR_MAP>/switchBlocksMod/audio`
 ### Audio played when the state switches
-When the state switches the sound `countdownFlip` is played. The sound is played even when a player is inside a block and safe switching is delaying the actual switch. Requires a platform to be on the screen. (visible or not does not matter)
+When the state switches the sound `countdownFlip` is played. The sound is played when the actual switch happens and can be delayed should a player be inside the block at the start of the countdown running out. Requires a platform to be on the screen. (visible or not does not matter)
 
 When a warning is supposed to occur the sound `countdownWarn` is played. Requires a platform to be on the screen. (visible or not does not matter)
 
