@@ -63,7 +63,7 @@ Levers are created by making a file called `levers1.xml`, the number in the file
 </Levers>
 ```
 ### Lever texture
-As mentioned, a normal prop does not interact with the state in an way. To convey information about the state the lever texture contains both the ON and OFF state in its texture. The texture does this by rendering the left half of the texture should the state be ON and the right half should the state be off.
+As mentioned, a normal prop does not interact with the state in any way. To convey information about the state the lever texture contains both the ON and OFF state in its texture. The texture does this by rendering the left half of the texture should the state be ON and the right half should the state be off.
 ## Platforms
 ### File Locations
 `<YOUR_MAP>/switchBlocksMod/platforms/sand`
