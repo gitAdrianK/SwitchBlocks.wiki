@@ -71,7 +71,7 @@ The tag contains a comma separated list of sides the platform is supposed to be 
 </Blocks>
 ```
 ## DisableOnLeaving
-Normally the only way to disable a platform is to touch the next one or have a specified duration pass, if however it is wanted that the platform disables itself if left regardless of the next platform being touched the tag `DisableOnLeaving` can be used. Does NOT work if a duration has been specified
+Normally the only way to disable a platform is to touch the next one or have a specified duration pass, if however it is wanted that the platform disables itself if left regardless of the next platform being touched the tag `DisableOnLeaving` can be used. Does NOT work if a duration has been specified!
 ### Making a platform disable itself if left with a `DisableOnLeaving` tag
 ```
 <?xml version="1.0"?>
