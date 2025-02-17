@@ -81,7 +81,7 @@ As a normal prop does not interact with states custom rendering is required. The
 `<YOUR_MAP>/switchBlocksMod/platforms/group/textures`
 
 ## Creating platforms
-Platforms are created by making a file called `platforms1.xml`, the number in the filename responds to the screen the platforms are supposed to appear on. As such a file for platforms that were to appear on screen 8 should be called `platforms8.xml`. Inside this file are the single platforms defined. To define a platforms the information required are `Texture` and `Position`. The `Texture` has the name of an .xnb file inside the textures folder. The `Position` has the `X` and `Y` of where the platform is supposed to be rendered, both values can be floats and are not required to line up with the position of a lever inside the level's hitbox containing file. Should the position of the platform line up with a hitbox position it will be linked to the group, however as mentioned it is not required for the position of a platform to line up with the hitbox file position, in this case the platform will not know to what group it belongs, a `Link` tag is required containing hitbox position of a group block. The `Link` has the `X`, `Y` and `Screen` of where the platform is supposed to be linked to in screen coordinates (This is the hitbox position times 8). Optionally platforms may define the `Animation` and `AnimationOut` tags. If `Animation` has been defined but `AnimationOut` has not, `Animation` will be used for both. This tag can contain `Style` and `Curve` used for the platforms animation. Styles are `fade`, `top`, `bottom`, `left`, and `right`. By default the fade will be used fading the platform in and out. `top` has the platform grow to its full size from the top, `bottom` from the bottom, etc.
+Platforms are created by making a file called `platforms1.xml`, the number in the filename responds to the screen the platforms are supposed to appear on. As such a file for platforms that were to appear on screen 8 should be called `platforms8.xml`. Inside this file are the single platforms defined. To define a platforms the information required are `Texture` and `Position`. The `Texture` has the name of an .xnb file inside the textures folder. The `Position` has the `X` and `Y` of where the platform is supposed to be rendered, both values can be floats and are not required to line up with the position of a lever inside the level's hitbox containing file. Should the position of the platform line up with a hitbox position it will be linked to the group, however as mentioned it is not required for the position of a platform to line up with the hitbox file position, in this case the platform will not know to what group it belongs, a `Link` tag is required containing hitbox position of a group block. The `Link` has the `X`, `Y` and `Screen` of where the platform is supposed to be linked to in hitbox coordinates (This is the screen position divided by 8). Optionally platforms may define the `Animation` and `AnimationOut` tags. If `Animation` has been defined but `AnimationOut` has not, `Animation` will be used for both. This tag can contain `Style` and `Curve` used for the platforms animation. Styles are `fade`, `top`, `bottom`, `left`, and `right`. By default the fade will be used fading the platform in and out. `top` has the platform grow to its full size from the top, `bottom` from the bottom, etc.
 Curves are `linear`, `easeIn`, `easeOut`, and `easeInOut`. By default the linear will be used. Please look up animation curves for more information, as they will not be described here. 
 ### Creating a platform
 ```
@@ -94,9 +94,9 @@ Curves are `linear`, `easeIn`, `easeOut`, and `easeInOut`. By default the linear
             <Y>180</Y>
         </Position>
         <Link>
-            <Screen>4</Screen>
-            <X>240</X>
-            <Y>96</Y>
+            <Screen>9</Screen>
+            <X>19</X>
+            <Y>25</Y>
         </Link>
         <Animation>
             <Style>bottom</Style>
