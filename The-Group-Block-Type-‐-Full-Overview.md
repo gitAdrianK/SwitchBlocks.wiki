@@ -127,3 +127,30 @@ The groups, each with its own state, animation progress, and tick activated as w
 To have consistent groups across sessions a file is created containing hitbox position and the associated group number. While this file, like the save, is created automatically, it should be included in your steam upload. The file gets created in the [OnLevelStart] step. Modifying this file allows for various effects like setting multiple groups to use the same group number syncing them up despite not being neighbours or even of the same colour. However do not use the 0 as a group number as this is used internally as "is not part of a group". Despite its `.sav` file ending it can be opened like any text/`.xml` file. Position stored in a single integer. `X` and `Y` can never be a three digit number. `Screen` can never be a four digit number. As such the integers form is `0...00SSSXXYY`. While it might be awkward compared to using a more coherent representation like a Vector3, this is an optimization that significantly improves load times (~80% speedup). Counting begins from 0.
 ### File Location
 `<YOUR_MAP>/switchBlocksMod/saves/cache_group.sav`
+
+# Resets
+To limit which groups get reset a file is created containing hitbox position and the group numbers the lever can reset. While this file, like the save, is created automatically, it should be included in your steam upload. The file gets created in the [OnLevelStart] step. It uses the same coordinate format as the cache/seed. The `<ArrayOfInt>` lists all group ids this reset block can reset, however `0` once again is used to indicate that there is no restriction and all groups will be reset. Adding more `<int>X</int>` limits the reset to those groups, therefore `<int>8</int>` would reset only group 8.
+### Example for multiple ids
+```
+<?xml version="1.0" encoding="utf-8"?>
+<ResetsGroup xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <_seed>
+    <item>
+      <key>
+        <int>191013</int>
+      </key>
+      <value>
+        <ArrayOfInt>
+          <int>1</int>
+          <int>4</int>
+          <int>5</int>
+          <int>6</int>
+        </ArrayOfInt>
+      </value>
+    </item>
+  </_seed>
+</ResetsGroup>
+
+```
+### File Location
+`<YOUR_MAP>/switchBlocksMod/saves/resets_group.sav`
