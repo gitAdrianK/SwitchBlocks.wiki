@@ -150,7 +150,6 @@ To limit which groups get reset a file is created containing hitbox position and
     </item>
   </_seed>
 </ResetsGroup>
-
 ```
 ### File Location
 `<YOUR_MAP>/switchBlocksMod/saves/resets_group.sav`
