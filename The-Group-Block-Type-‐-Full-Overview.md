@@ -129,7 +129,7 @@ To have consistent groups across sessions a file is created containing hitbox po
 `<YOUR_MAP>/switchBlocksMod/saves/cache_group.sav`
 
 # Resets
-To limit which groups get reset a file is created containing hitbox position and the group numbers the lever can reset. While this file, like the save, is created automatically, it should be included in your steam upload. The file gets created in the [OnLevelStart] step. It uses the same coordinate format as the cache/seed. The `<ArrayOfInt>` lists all group ids this reset block can reset, however `0` once again is used to indicate that there is no restriction and all groups will be reset. Adding more `<int>X</int>` limits the reset to those groups, therefore `<int>8</int>` would reset only group 8.
+To limit which groups a lever is able to reset a file is created containing hitbox position and the group numbers the lever can reset. While this file, like the save, is created automatically, it should be included in your steam upload. The file gets created in the [OnLevelStart] step. It uses the same coordinate format as the cache/seed. The `<ArrayOfInt>` lists all group ids this reset block can reset, however `0` once again is used to indicate that there is no restriction and all groups will be reset. Adding more `<int>X</int>` limits the reset to those groups, therefore `<int>8</int>` would reset only group 8.
 ### Example for multiple ids
 ```
 <?xml version="1.0" encoding="utf-8"?>
