@@ -1,16 +1,19 @@
 The countdown block type is a timed gimmick. They automatically switch from solid to non-solid and vice versa when a certain amount of time has passed. However unlike the auto type block this timer is not constantly going, it only begins after a lever has been touched, starting from when it has been left.
 
 # Colours
-| Type        | Red  | Green | Blue | Description                                  |
-| :---------: | :--: | :---: | :--: |  :-----------------------------------------: |    
-| On          | 238  | 124   | 30   | BASIC version, solid when the state is ON    |
-| On Ice      | 238  | 124   | 31   | ICE version, solid when the state is ON      |
-| On Snow     | 238  | 124   | 32   | SNOW version, solid when the state is ON     |
-| Off         | 30   | 124   | 238  | BASIC version, solid when the state is OFF   |
-| Off Ice     | 31   | 124   | 238  | ICE version, solid when the state is OFF     |
-| Off Snow    | 32   | 124   | 238  | SNOW version, solid when the state is OFF    |
-| Lever       | 238  | 31    | 124  | Switches the state from OFF to ON, not solid |
-| Lever Solid | 238  | 34    | 124  | Switches the state from OFF to ON, solid     |
+| Type        | Red  | Green | Blue | Description                                        |
+| :---------: | :--: | :---: | :--: |  :-----------------------------------------------: |    
+| On          | 238  | 124   | 30   | BASIC version, solid when the state is ON          |
+| On Ice      | 238  | 124   | 31   | ICE version, solid when the state is ON            |
+| On Snow     | 238  | 124   | 32   | SNOW version, solid when the state is ON           |
+| Off         | 30   | 124   | 238  | BASIC version, solid when the state is OFF         |
+| Off Ice     | 31   | 124   | 238  | ICE version, solid when the state is OFF           |
+| Off Snow    | 32   | 124   | 238  | SNOW version, solid when the state is OFF          |
+| Lever       | 238  | 31    | 124  | Switches the state from OFF to ON, not solid       |
+| Lever Solid | 238  | 34    | 124  | Switches the state from OFF to ON, solid           |
+| Wind Enable | 238  | 37    | 124  | Enables the wind direction being changed by state* |
+
+*A single block is enough, only one wind enable block per type can be on the screen. Multiple blocks of different types will not work.
 
 # Settings
 ## File Location
