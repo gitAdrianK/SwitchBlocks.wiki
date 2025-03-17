@@ -11,7 +11,7 @@ They were contributed by [Nota271828](https://github.com/Nota271828) and do not 
 | Off         | 95  | 95    | 95   | BASIC version, solid when the state is OFF         |
 | Off Ice     | 95  | 96    | 95   | ICE version, solid when the state is OFF           |
 | Off Snow    | 95  | 97    | 95   | SNOW version, solid when the state is OFF          |
-| Wind Enable | 238 | 17    | 124  | Enables the wind direction being changed by state* |
+| Wind Enable | 95  | 95    | 96   | Enables the wind direction being changed by state* |
 
 *A single block is enough, only one wind enable block per type can be on the screen. Multiple blocks of different types will not work.
 
