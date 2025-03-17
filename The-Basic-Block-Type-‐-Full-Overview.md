@@ -15,6 +15,9 @@ The basic block type is, as the name implies, the most basic type of switch bloc
 | Lever Solid     | 238  | 24    | 124  | Switches the state from ON to OFF and vice versa, solid     |
 | Lever Solid On  | 238  | 25    | 124  | Switches the state from OFF to ON, solid                    |
 | Lever Solid Off | 238  | 26    | 124  | Switches the state from ON to OFF, solid                    |
+| Wind Enable     | 238  | 27    | 124  | Enables the wind direction being changed by state*          |
+
+*A single block is enough, only one wind enable block per type can be on the screen. Multiple blocks of different types will not work.
 
 # Settings
 ## File Location
