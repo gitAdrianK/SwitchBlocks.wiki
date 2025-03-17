@@ -11,6 +11,9 @@ The auto block type is a timed gimmick. They automatically switch from solid to 
 | Off Snow             | 12   | 124   | 238  | SNOW version, solid when the state is OFF                   |
 | Reset (Time only)    | 238  | 11    | 124  | Resets the amount of time that has passed                   |
 | Reset (Time + State) | 238  | 12    | 124  | Resets the amount of time that has passed, as well as state |
+| Wind Enable          | 238  | 17    | 124  | Enables the wind direction being changed by state*          |
+
+*A single block is enough, only one wind enable block per type can be on the screen. Multiple blocks of different types will not work.
 
 # Settings
 ## File Location
