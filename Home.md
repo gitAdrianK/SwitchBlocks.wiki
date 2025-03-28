@@ -4,7 +4,7 @@ This wiki contains information for map makers on how to use this mod.
 
 # Type Overviews
 
-### The spring cleaning branch has been pushed to steam, once it has been a ~week or so I'll update the cache/seed/resets documentation as the look of the file has changed, but it's nothing you can't figure out if you need it.
+### The spring cleaning branch has been pushed to steam, once it has been a ~week or so I'll update the cache/seed/resets documentation as the look of the file has changed, but it's nothing you can't figure out if you need it. I'll also add that there is a v2 sand that solves some of the old problems like being pushed into solid blocks. But it's sand and you'll have to figure out it's oddities yourself.
 
 ### Group and Sequence block types increase the system requirements and load times significantly depending on amount of use.
 
