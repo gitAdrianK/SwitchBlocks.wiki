@@ -4,7 +4,7 @@ This wiki contains information for map makers on how to use this mod.
 
 # Type Overviews
 
-### Activating block types is now automatic!
+### The spring cleaning branch has been pushed to steam, once it has been a ~week or so I'll update the cache/seed/resets documentation as the look of the file has changed, but it's nothing you can't figure out if you need it.
 
 ### Group and Sequence block types increase the system requirements and load times significantly depending on amount of use.
 
