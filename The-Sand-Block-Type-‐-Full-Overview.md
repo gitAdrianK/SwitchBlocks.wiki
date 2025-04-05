@@ -1,5 +1,8 @@
 The sand block type is a block behaving like the vanilla sand block, however the direction of movement can be toggled. They are not timed or have any function besides being either vanilla or reverse vanilla.
 
+There are two versions to this block, using the first one changes the kings position but the velocity does not get influenced. If this version is used it should be taken precaution that the player can not touch solid blocks from below as it is possible to glitch into those solid blocks.
+As such it is preferred to use the second version by adding `<v2 />` to the `blocks.xml`, this version does not allow the player to enter solid blocks. However as the velocity is now influenced and the game handles moving up while in sand differently the king may behave slightly unexpected when moving upwards. Also because of the bump sfx it should still be avoided to touch blocks from below unless it is wanted to drown the player in a cacophony of sound spam.
+
 # Colours
 | Type            | Red  | Green | Blue | Description                                                 |
 | :-------------: | :--: | :---: | :--: |  :--------------------------------------------------------: |    
