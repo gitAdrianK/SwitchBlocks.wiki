@@ -129,9 +129,9 @@ To have consistent groups across sessions a file is created containing hitbox po
 `<YOUR_MAP>/switchBlocksMod/saves/seeds_group.sav`
 ### Example of the groups being created
 Note that the groups are:
-On screen 9, X 19, Y 25 (91925)
-On screen 9, X 25, Y 25 (92525)
-On screen 9, X 31, Y 25 (93125)
+- On screen 9, X 19, Y 25 (91925)
+- On screen 9, X 25, Y 25 (92525)
+- On screen 9, X 31, Y 25 (93125)
 ```
 <?xml version="1.0" encoding="utf-8"?>
 <SeedsGroup>
