@@ -14,10 +14,10 @@ This wiki contains information for map makers on how to use this mod.
 ## [Sand](https://github.com/gitAdrianK/SwitchBlocks/wiki/The-Sand-Block-Type-%E2%80%90-Full-Overview)
 ## [Sequence](https://github.com/gitAdrianK/SwitchBlocks/wiki/The-Sequence-Block-Type-%E2%80%90-Full-Overview)
 
-### Experimental
+## Experimental
 An experimental feature might not make it and will be removed as soon as someone reports a problem
 
-## Animated platforms
+### Animated platforms
 Platforms become animated should you add this inside the `<Platform>` tag.
 If you cant make sense of the tags you should be using it :), I'll write proper documentation when its no longer experimental.
 `<ResetWithLever>` is only available for the countdown type, using it with other types will mess with them. `Frames` will overwrite `FPS`, its just like the vanilla prop.
