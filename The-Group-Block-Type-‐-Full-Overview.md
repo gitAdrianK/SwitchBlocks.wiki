@@ -123,33 +123,52 @@ The groups, each with its own state, animation progress, and tick activated as w
 ### File Location
 `<YOUR_MAP>/switchBlocksMod/saves/save_group.sav`
 
-# Cache/Seed
+# Seed
 To have consistent groups across sessions a file is created containing hitbox position and the associated group number. While this file, like the save, is created automatically, it should be included in your steam upload. The file gets created in the [OnLevelStart] step. Modifying this file allows for various effects like setting multiple groups to use the same group number syncing them up despite not being neighbours or even of the same colour. However do not use the 0 as a group number as this is used internally as "is not part of a group". Despite its `.sav` file ending it can be opened like any text/`.xml` file. Position stored in a single integer. `X` and `Y` can never be a three digit number. `Screen` can never be a four digit number. As such the integers form is `0...00SSSXXYY`. While it might be awkward compared to using a more coherent representation like a Vector3, this is an optimization that significantly improves load times (~80% speedup). Counting begins from 0.
 ### File Location
-`<YOUR_MAP>/switchBlocksMod/saves/cache_group.sav`
-
-# Resets
-To limit which groups a lever is able to reset a file is created containing hitbox position and the group numbers the lever can reset. While this file, like the save, is created automatically, it should be included in your steam upload. The file gets created in the [OnLevelStart] step. It uses the same coordinate format as the cache/seed. The `<ArrayOfInt>` lists all group ids this reset block can reset, however `0` once again is used to indicate that there is no restriction and all groups will be reset. Adding more `<int>X</int>` limits the reset to those groups, therefore `<int>8</int>` would reset only group 8.
-### Example for multiple ids
+`<YOUR_MAP>/switchBlocksMod/saves/seeds_group.sav`
+### Example of the groups being created
+Note that the groups are:
+On screen 9, X 19, Y 25 (91925)
+On screen 9, X 25, Y 25 (92525)
+On screen 9, X 31, Y 25 (93125)
 ```
 <?xml version="1.0" encoding="utf-8"?>
-<ResetsGroup xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
-  <_seed>
-    <item>
-      <key>
-        <int>191013</int>
-      </key>
-      <value>
-        <ArrayOfInt>
-          <int>1</int>
-          <int>4</int>
-          <int>5</int>
-          <int>6</int>
-        </ArrayOfInt>
-      </value>
-    </item>
-  </_seed>
+<SeedsGroup>
+  <_seeds>
+    <_seed>
+      <_position>91925</_position>
+      <_id>1</_id>
+    </_seed>
+    <_seed>
+      <_position>92525</_position>
+      <_id>2</_id>
+    </_seed>
+    <_seed>
+      <_position>93125</_position>
+      <_id>3</_id>
+    </_seed>
+    <_seed>
+  </_seeds>
+</SeedsGroup>
+```
+# Resets
+To limit which groups a lever is able to reset a file is created containing hitbox position and the group numbers the lever can reset. While this file, like the save, is created automatically, it should be included in your steam upload. The file gets created in the [OnLevelStart] step. It uses the same coordinate format as the seed. The `<_id>` lists all group ids this reset block can reset, however `0` once again is used to indicate that there is no restriction and all groups will be reset. Adding more `<_id>X</_id>` (where X is the group id) limits the reset to those groups, therefore `<_id>8</_id>` would reset only group 8.
+### Example for multiple ids
+Note that the reset:
+On screen 19, X 10, Y 13 (191013) can reset groups with the id 8 and 9
+```
+<ResetsGroup>
+  <_resets>
+    <_reset>
+      <_position>191013</_position>
+      <_id>8</_id>
+      <_id>9</_id>
+    </_reset>
+  </_resets>
 </ResetsGroup>
 ```
 ### File Location
 `<YOUR_MAP>/switchBlocksMod/saves/resets_group.sav`
+# Legacy files
+Cache is the old legacy file that held group information, when the Mod moved away from using an XmlSerializer in favour of LINQ the files created changed name and structure, but remained more or less the same in terms of how information is conveyed, while the mod can handle these legacy files it is recommended to use the new system as it creates smaller files with an easier to read structure.
