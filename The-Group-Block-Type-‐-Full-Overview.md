@@ -157,7 +157,7 @@ Note that the groups are:
 To limit which groups a lever is able to reset a file is created containing hitbox position and the group numbers the lever can reset. While this file, like the save, is created automatically, it should be included in your steam upload. The file gets created in the [OnLevelStart] step. It uses the same coordinate format as the seed. The `<_id>` lists all group ids this reset block can reset, however `0` once again is used to indicate that there is no restriction and all groups will be reset. Adding more `<_id>X</_id>` (where X is the group id) limits the reset to those groups, therefore `<_id>8</_id>` would reset only group 8.
 ### Example for multiple ids
 Note that the reset:
-On screen 19, X 10, Y 13 (191013) can reset groups with the id 8 and 9
+- On screen 19, X 10, Y 13 (191013) can reset groups with the id 8 and 9
 ```
 <ResetsGroup>
   <_resets>
