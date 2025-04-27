@@ -156,26 +156,20 @@ Single use levers use a group id system. To have consistent ids across sessions 
 `<YOUR_MAP>/switchBlocksMod/saves/seeds_group.sav`
 ### Example of the groups being created
 Note that the groups are:
-- On screen 9, X 19, Y 25 (91925)
-- On screen 9, X 25, Y 25 (92525)
-- On screen 9, X 31, Y 25 (93125)
+- On screen 16, X 42, Y 13 (164213)
+- On screen 16, X 48, Y 13 (164813)
 ```
 <?xml version="1.0" encoding="utf-8"?>
-<SeedsGroup>
+<SeedsCountdown>
   <_seeds>
     <_seed>
-      <_position>91925</_position>
+      <_position>164213</_position>
       <_id>1</_id>
     </_seed>
     <_seed>
-      <_position>92525</_position>
+      <_position>164813</_position>
       <_id>2</_id>
     </_seed>
-    <_seed>
-      <_position>93125</_position>
-      <_id>3</_id>
-    </_seed>
-    <_seed>
   </_seeds>
-</SeedsGroup>
+</SeedsCountdown>
 ```
