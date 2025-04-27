@@ -149,3 +149,33 @@ When a warning is supposed to occur the sound `countdownWarn` is played. Require
 The state, whether a lever has been touched, whether a switch can occur safely, should a switch occur as soon as it is safe to do so, animation progress, the amount a warning has played, and the last tick a lever block has been touched are saved to have them persist across sessions. This file is created automatically and should not be included in your steam upload.
 ### File Location
 `<YOUR_MAP>/switchBlocksMod/saves/save_countdown.sav`
+
+# Seed
+Single use levers use an id system. To have consistent ids across sessions a file is created containing hitbox position and the associated id. While this file, like the save, is created automatically, it should be included in your steam upload. The file gets created in the [OnLevelStart] step. Modifying this file allows for various effects like setting multiple groups of single use blocks to use the same id syncing them up, making them share their "single-useness". However do not use the 0 as an id as this is used internally as "is not part of a group". Despite its `.sav` file ending it can be opened like any text/`.xml` file. Position is stored in a single integer. `X` and `Y` can never be a three digit number. `Screen` can never be a four digit number. As such the integers form is `0...00SSSXXYY`. While it might be awkward compared to using a more coherent representation like a Vector3, this is an optimization that significantly improves load times (~80% speedup).
+### File Location
+`<YOUR_MAP>/switchBlocksMod/saves/seeds_group.sav`
+### Example of the groups being created
+Note that the groups are:
+- On screen 9, X 19, Y 25 (91925)
+- On screen 9, X 25, Y 25 (92525)
+- On screen 9, X 31, Y 25 (93125)
+```
+<?xml version="1.0" encoding="utf-8"?>
+<SeedsGroup>
+  <_seeds>
+    <_seed>
+      <_position>91925</_position>
+      <_id>1</_id>
+    </_seed>
+    <_seed>
+      <_position>92525</_position>
+      <_id>2</_id>
+    </_seed>
+    <_seed>
+      <_position>93125</_position>
+      <_id>3</_id>
+    </_seed>
+    <_seed>
+  </_seeds>
+</SeedsGroup>
+```
