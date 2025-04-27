@@ -1,17 +1,19 @@
 The countdown block type is a timed gimmick. They automatically switch from solid to non-solid and vice versa when a certain amount of time has passed. However unlike the auto type block this timer is not constantly going, it only begins after a lever has been touched, starting from when it has been left.
 
 # Colours
-| Type        | Red  | Green | Blue | Description                                        |
-| :---------: | :--: | :---: | :--: |  :-----------------------------------------------: |    
-| On          | 238  | 124   | 30   | BASIC version, solid when the state is ON          |
-| On Ice      | 238  | 124   | 31   | ICE version, solid when the state is ON            |
-| On Snow     | 238  | 124   | 32   | SNOW version, solid when the state is ON           |
-| Off         | 30   | 124   | 238  | BASIC version, solid when the state is OFF         |
-| Off Ice     | 31   | 124   | 238  | ICE version, solid when the state is OFF           |
-| Off Snow    | 32   | 124   | 238  | SNOW version, solid when the state is OFF          |
-| Lever       | 238  | 31    | 124  | Switches the state from OFF to ON, not solid       |
-| Lever Solid | 238  | 34    | 124  | Switches the state from OFF to ON, solid           |
-| Wind Enable | 238  | 37    | 124  | Enables the wind direction being changed by state* |
+| Type             | Red  | Green | Blue | Description                                              |
+| :--------------: | :--: | :---: | :--: |  :-----------------------------------------------------: |    
+| On               | 238  | 124   | 30   | BASIC version, solid when the state is ON                |
+| On Ice           | 238  | 124   | 31   | ICE version, solid when the state is ON                  |
+| On Snow          | 238  | 124   | 32   | SNOW version, solid when the state is ON                 |
+| Off              | 30   | 124   | 238  | BASIC version, solid when the state is OFF               |
+| Off Ice          | 31   | 124   | 238  | ICE version, solid when the state is OFF                 |
+| Off Snow         | 32   | 124   | 238  | SNOW version, solid when the state is OFF                |
+| Lever            | 238  | 31    | 124  | Switches the state from OFF to ON, not solid             |
+| Single Use       | 238  | 32    | 124  | Single use lever, the time will start immediately        |
+| Lever Solid      | 238  | 34    | 124  | Switches the state from OFF to ON, solid                 |
+| Single Use Solid | 238  | 35    | 124  | Single use lever, the time will start immediately, solid | 
+| Wind Enable      | 238  | 37    | 124  | Enables the wind direction being changed by state*       |
 
 *A single block is enough, only one wind enable block per type can be on the screen. Multiple blocks of different types will not work.
 
@@ -42,7 +44,7 @@ To change how long the state is supposed to last define a `Duration` tag contain
 </Blocks>
 ```
 ## Warn
-To provide feedback and a warning of an incoming switch before it happens a warn sound can be played. The amount of times this sound is played as well as the duration between warnings can be modified using the `Count` and `Duration` tags placed inside a `Warn` Tag. The specified duration is the time between warnings, therefore should the duration be 1 second and the amount 4 times the warnings sounds will play the first time 5 seconds before the switch, and then 3 more times 1 second apart from each other so that the fourth warning will be played 1 second before the switch. The count is an integer number but the duration can be an integer or float. The default amount is 2 and the default duration is 1 second.
+To provide feedback and a warning of an incoming switch before it happens a warn sound can be played. The amount of times this sound is played as well as the duration between warnings can be modified using the `Count` and `Duration` tags placed inside a `Warn` tag. The specified duration is the time between warnings, therefore should the duration be 1 second and the amount 4 times the warnings sounds will play the first time 5 seconds before the switch, and then 3 more times 1 second apart from each other so that the fourth warning will be played 1 second before the switch. The count is an integer number but the duration can be an integer or float. The default amount is 2 and the default duration is 1 second.
 ### Changing the warning to occur once 1.5 seconds before the switch
 ```
 <?xml version="1.0"?>
@@ -63,6 +65,17 @@ Under normal circumstances it is never wanted for the player to be inside a bloc
 <Blocks xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
     <Countdown>
         <ForceStateSwitch />
+    </Countdown>
+</Blocks>
+```
+## SingleUseReset
+To change single use levers to be able to be used more than once add the `SingleUseReset` tag. This will effectively turn them into normal levers but with one important difference, the timer will not wait until the player has left the lever block, it will start from the moment touched and only when the timer has passed a new one can be started.
+### Turning single use levers into multi use
+```
+<?xml version="1.0"?>
+<Blocks xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <Countdown>
+        <SingleUseReset />
     </Countdown>
 </Blocks>
 ```
