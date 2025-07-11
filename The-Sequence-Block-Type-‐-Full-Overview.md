@@ -81,6 +81,18 @@ Normally the only way to disable a platform is to touch the next one or have a s
     </Sequence>
 </Blocks>
 ```
+## DefaultActive
+These block groups will be the default active ones on new game start, as well as the state a reset without any specific group ids will reset to.
+The default if not specified is resetting to group 1.
+### Settings default active groups to be 1 and 5 with a `DefaultActive` tag
+```
+<?xml version="1.0"?>
+<Blocks xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <Sequence>
+        <DefaultActive>1, 5</DefaultActive>
+    </Sequence>
+</Blocks>
+```
 # Rendering
 As a normal prop does not interact with states custom rendering is required. The switch blocks mod provides its own way to render platforms and levers. 
 ## Platforms
