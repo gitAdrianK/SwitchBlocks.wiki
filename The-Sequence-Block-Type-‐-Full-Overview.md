@@ -169,5 +169,25 @@ Note that the groups are:
 </SeedsGroup>
 ```
 
+# Resets
+To limit which groups a lever is able to reset a file is created containing hitbox position and the group numbers the lever can reset. While this file, like the save, is created automatically, it should be included in your steam upload. The file gets created in the [OnLevelStart] step. It uses the same coordinate format as the seed. The `<_id>` lists all group ids this reset block can reset, however `0` once again is used to indicate that there is no restriction and all groups will be reset to the default 1 or groups specified in a `DefaultActive` tag. Adding more `<_id>X</_id>` (where X is the group id) limits the reset to those groups, therefore `<_id>8</_id>` would reset only group 8. In the list of resets the first `<_id>X</_id>` will be activated while all other following `<_id>X</_id>` will be disabled.
+### Example for multiple ids
+Note that the reset:
+- On screen 20, X 04, Y 39 (200439) can reset groups with the id 1, 2, and 3. 1 will be activated while 2 and 3 will be deactivated
+```
+<ResetsSequence>
+  <_resets>
+    <_reset>
+      <_position>200439</_position>
+      <_id>1</_id>
+      <_id>2</_id>
+      <_id>3</_id>
+    </_reset>
+  </_resets>
+</ResetsSequence>
+```
+### File Location
+`<YOUR_MAP>/switchBlocksMod/saves/resets_sequence.sav`
+
 # Legacy files
 Cache is the old legacy file that held group information, when the Mod moved away from using an XmlSerializer in favour of LINQ the files created changed name and structure, but remained more or less the same in terms of how information is conveyed, while the mod can handle these legacy files it is recommended to use the new system as it creates smaller files with an easier to read structure.
