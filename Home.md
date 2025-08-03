@@ -15,7 +15,8 @@ This wiki contains information for map makers on how to use this mod.
 ## [Sequence](https://github.com/gitAdrianK/SwitchBlocks/wiki/The-Sequence-Block-Type-%E2%80%90-Full-Overview)
 
 ## Experimental
-An experimental feature might not make it and will be removed as soon as someone reports a problem
+An experimental feature might not make it and may be removed.
+Should the feature be used without hitches it will be added to the documentation. 
 
 ### Animated platforms
 Platforms become animated should you add this inside the `<Platform>` tag.
