@@ -37,15 +37,3 @@ If you cant make sense of the tags you should be using it :), I'll write proper 
    <ResetWithLever>true</ResetWithLever>
 </Sprites>
 ```
-
-### [Deprecated] Content
-[Animations](https://github.com/gitAdrianK/SwitchBlocksMod/wiki/Animations)
-[Audio](https://github.com/gitAdrianK/SwitchBlocksMod/wiki/Audio)
-[Block settings](https://github.com/gitAdrianK/SwitchBlocksMod/wiki/Block-Settings)
-[Blocks](https://github.com/gitAdrianK/SwitchBlocksMod/wiki/Blocks)
-[Errors](https://github.com/gitAdrianK/SwitchBlocksMod/wiki/Errors)
-[File Structure](https://github.com/gitAdrianK/SwitchBlocksMod/wiki/File-Structure)
-[Levers](https://github.com/gitAdrianK/SwitchBlocksMod/wiki/Levers)
-[Platforms](https://github.com/gitAdrianK/SwitchBlocksMod/wiki/Platforms)
-[Saves](https://github.com/gitAdrianK/SwitchBlocksMod/wiki/Saves)
-[Textures](https://github.com/gitAdrianK/SwitchBlocksMod/wiki/Textures)
