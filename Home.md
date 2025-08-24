@@ -21,7 +21,7 @@ Should the feature be used without hitches it will be added to the documentation
 ### Animated platforms
 Platforms become animated should you add this inside the `<Platform>` tag.
 If you cant make sense of the tags you should be using it :), I'll write proper documentation when its no longer experimental.
-`<ResetWithLever>` is only available for the countdown type, using it with other types will mess with them. `Frames` will overwrite `FPS`, its just like the vanilla prop.
+`Frames` will overwrite `FPS`, its just like the vanilla prop.
 ```
 <Sprites>
   <Cells>
