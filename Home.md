@@ -30,8 +30,8 @@ If you cant make sense of the tags you should be using it :), I'll write proper 
    </Cells>
    <FPS>3</FPS>
    <Frames>
-     <float>1.5</frames>
-     <float>0.5</frames>
+     <float>1.5</float>
+     <float>0.5</float>
    </Frames>
    <RandomOffset>true</RandomOffset>
    <ResetWithLever>true</ResetWithLever>
