@@ -21,8 +21,9 @@ Should the feature be used without hitches it will be added to the documentation
 ### Start state always
 To ignore state and instead always draw.
 ```
-<Curve>always</Curve>
+<StartState>always</StartState>
 ```
+btw, case is ignored for enum values, so "always" and "Always" work the same.
 
 ### Animated platforms
 Platforms become animated should you add this inside the `<Platform>` tag.
