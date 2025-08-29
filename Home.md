@@ -18,12 +18,10 @@ This wiki contains information for map makers on how to use this mod.
 An experimental feature might not make it and may be removed.
 Should the feature be used without hitches it will be added to the documentation. 
 
-### Curve None
-Curve `None` for the platform to ignore progress and instead always draw.
+### Start state always
+To ignore state and instead always draw.
 ```
-<Animation>
-  <Curve>None</Curve>
-</Animation>
+<Curve>always</Curve>
 ```
 
 ### Animated platforms
