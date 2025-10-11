@@ -6,9 +6,11 @@ The basic block type is, as the name implies, the most basic type of switch bloc
 | On              | 238  | 124   | 20   | BASIC version, solid when the state is ON                   |
 | On Ice          | 238  | 124   | 21   | ICE version, solid when the state is ON                     |
 | On Snow         | 238  | 124   | 22   | SNOW version, solid when the state is ON                    |
+| On Move Up      | 238  | 125   | 21   | MOVE UP version, functional when state is ON                |
 | Off             | 20   | 124   | 238  | BASIC version, solid when the state is OFF                  |
 | Off Ice         | 21   | 124   | 238  | ICE version, solid when the state is OFF                    |
 | Off Snow        | 22   | 124   | 238  | SNOW version, solid when the state is OFF                   |
+| Off Move Up     | 21   | 125   | 238  | MOVE UP version, functional when state is OFF               |
 | Lever           | 238  | 21    | 124  | Switches the state from ON to OFF and vice versa, not solid |
 | Lever On        | 238  | 22    | 124  | Switches the state from OFF to ON, not solid                |
 | Lever Off       | 238  | 23    | 124  | Switches the state from ON to OFF, not solid                |
