@@ -6,9 +6,11 @@ The auto block type is a timed gimmick. They automatically switch from solid to 
 | On                   | 238  | 124   | 10   | BASIC version, solid when the state is ON                   |
 | On Ice               | 238  | 124   | 11   | ICE version, solid when the state is ON                     |
 | On Snow              | 238  | 124   | 12   | SNOW version, solid when the state is ON                    |
+| On Water             | 238  | 124   | 13   | WATER version, functional when the state is ON              |
 | Off                  | 10   | 124   | 238  | BASIC version, solid when the state is OFF                  |
 | Off Ice              | 11   | 124   | 238  | ICE version, solid when the state is OFF                    |
 | Off Snow             | 12   | 124   | 238  | SNOW version, solid when the state is OFF                   |
+| Off Water            | 13   | 124   | 238  | WATER version, functional when the state is OFF             |
 | Reset (Time only)    | 238  | 11    | 124  | Resets the amount of time that has passed                   |
 | Reset (Time + State) | 238  | 12    | 124  | Resets the amount of time that has passed, as well as state |
 | Wind Enable          | 238  | 17    | 124  | Enables the wind direction being changed by state*          |
@@ -93,6 +95,7 @@ As a normal prop does not interact with states custom rendering is required. The
 ## Creating platforms
 Platforms are created by making a file called `platforms1.xml`, the number in the filename responds to the screen the platforms are supposed to appear on. As such a file for platforms that were to appear on screen 8 should be called `platforms8.xml`. Inside this file are the single platforms defined. To define a platforms the information required are `Texture`, `Position`, and `StartState`. The `Texture` has the name of an .xnb file inside the textures folder. The `Position` has the `X` and `Y` of where the platform is supposed to be rendered, both values can be floats and are not required to line up with the position of a lever inside the level's hitbox containing file. The `StartState` is either `on`, `off` or `always`, this will ensure the platform renders should the state of the block type be equal to the start state (as the default state is "off" a platform that is visible would use "on", a little confusing, sorry 'bout that). Optionally platforms may define the `Animation` and `AnimationOut` tags. If `Animation` has been defined but `AnimationOut` has not, `Animation` will be used for both. These tags can contain `Style` and `Curve` used for the platforms animation. Styles are `fade`, `top`, `bottom`, `left`, and `right`. By default the fade will be used fading the platform in and out. `top` has the platform grow to its full size from the top, `bottom` from the bottom, etc.
 Curves are `none`, `linear`, `easeIn`, `easeOut`, `easeInOut` and `stepped`. `none` will always draw fully. By default the linear will be used. Please look up animation curves for more information, as they will not be described here.
+Platforms by default render behind the player, to move them in front add the `IsForeground` tag.
 ### Creating a platform
 ```
 <?xml version="1.0"?>
@@ -111,6 +114,7 @@ Curves are `none`, `linear`, `easeIn`, `easeOut`, `easeInOut` and `stepped`. `no
         <AnimationOut>
             <Style>left</Style>
         </AnimationOut>
+        <IsForeground />
     </Platform>
 </Platforms>
 ```
