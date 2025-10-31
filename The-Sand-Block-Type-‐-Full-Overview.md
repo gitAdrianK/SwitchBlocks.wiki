@@ -76,6 +76,7 @@ As mentioned, a normal prop does not interact with the state in any way. To conv
 ## Creating platforms
 Platforms are created by making a file called `platforms1.xml`, the number in the filename responds to the screen the platforms are supposed to appear on. As such a file for platforms that were to appear on screen 8 should be called `platforms8.xml`. Inside this file are the single platforms defined. To define a platforms the information required are `Background` or `Foreground` (at least one), `Position`, and `StartState`. The `Background`/`Foreground` has the name of an .xnb file inside the textures folder. The `Position` has the `X` and `Y` of where the platform is supposed to be rendered, both values can be floats and are not required to line up with the position of a lever inside the level's hitbox containing file. The `StartState` is either `on`,  or `off`, this will ensure the platform renders should the state of the block type be equal to the start state (as the default state is "off" a platform that is visible would use "on", a little confusing, sorry 'bout that).
 Optionally platforms may define the `Scrolling` tag. This is an additional texture containing the sand like animated texture.
+Platforms by default render behind the player, to move them in front add the `IsForeground` tag.
 ### Creating a platform
 ```
 <?xml version="1.0"?>
@@ -88,6 +89,7 @@ Optionally platforms may define the `Scrolling` tag. This is an additional textu
             <Y>104</Y>
         </Position>
         <StartState>on</StartState>
+        <IsForeground />
     </Platform>
 </Platforms>
 ```
