@@ -3,17 +3,19 @@ The jump block type is a mechanic tied gimmick. They automatically switch from s
 # Colours
 
 They were contributed by [Nota271828](https://github.com/Nota271828) and do not follow the usual pattern found in the other block colours!
-| Type        | Red | Green | Blue | Description                                        |
-| :---------: | :-: | :---: | :--: |  :-----------------------------------------------: |    
-| On          | 31  | 31    | 31   | BASIC version, solid when the state is ON          |
-| On Ice      | 31  | 32    | 31   | ICE version, solid when the state is ON            |
-| On Snow     | 31  | 33    | 31   | SNOW version, solid when the state is ON           |
-| On Water    | 31  | 34    | 31   | WATER version, functional when the state is ON     |
-| Off         | 95  | 95    | 95   | BASIC version, solid when the state is OFF         |
-| Off Ice     | 95  | 96    | 95   | ICE version, solid when the state is OFF           |
-| Off Snow    | 95  | 97    | 95   | SNOW version, solid when the state is OFF          |
-| Off Water   | 95  | 98    | 95   | WATER version, functional when the state is OFF    |
-| Wind Enable | 95  | 95    | 96   | Enables the wind direction being changed by state* |
+| Type              | Red | Green | Blue | Description                                             |
+| :---------------: | :-: | :---: | :--: |  :----------------------------------------------------: |    
+| On                | 31  | 31    | 31   | BASIC version, solid when the state is ON               |
+| On Ice            | 31  | 32    | 31   | ICE version, solid when the state is ON                 |
+| On Snow           | 31  | 33    | 31   | SNOW version, solid when the state is ON                |
+| On Water          | 31  | 34    | 31   | WATER version, functional when the state is ON          |
+| On Infinity Jump  | 32  | 31    | 31   | INFINITY JUMP version, functional when the state is ON  |
+| Off               | 95  | 95    | 95   | BASIC version, solid when the state is OFF              |
+| Off Ice           | 95  | 96    | 95   | ICE version, solid when the state is OFF                |
+| Off Snow          | 95  | 97    | 95   | SNOW version, solid when the state is OFF               |
+| Off Water         | 95  | 98    | 95   | WATER version, functional when the state is OFF         |
+| Off Infinity Jump | 96  | 95    | 95   | INFINITY JUMP version, functional when the state is OFF |
+| Wind Enable       | 95  | 95    | 96   | Enables the wind direction being changed by state*      |
 
 *A single block is enough, only one wind enable block per type can be on the screen. Multiple blocks of different types will not work.
 
