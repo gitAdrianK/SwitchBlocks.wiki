@@ -149,7 +149,15 @@ The groups, each with its own state, animation progress, and tick activated as w
 # Seed
 To have consistent groups across sessions a file is created containing hitbox position and the associated group number. While this file, like the save, is created automatically, it should be included in your steam upload. The file gets created in the [OnLevelStart] step. Modifying this file allows for various effects like setting multiple groups to use the same group number syncing them up despite not being neighbours or even of the same colour. However do not use the 0 as a group number as this is used internally as "is not part of a group". Despite its `.sav` file ending it can be opened like any text/`.xml` file. Position stored in a single integer. `X` and `Y` can never be a three digit number. `Screen` can never be a four digit number. As such the integers form is `0...00SSSXXYY`. While it might be awkward compared to using a more coherent representation like a Vector3, this is an optimization that significantly improves load times (~80% speedup).  Counting begins from 0. Unlike the cache_group the sequence you, the map maker, want the blocks to appear in does not appear out of thin air, you will need to modify this file and set group numbers manually. You should also make sure that the group numbers are sequential as, e.g. touching the group 8 will activate group 9 and deactivate group 7, should there be no group 9 and it only continues at group 10 you will be left without a way to activate it ending the sequence early, leaving the rest unreachable.
 ### File Location
+The automatically created file is located inside: (assuming standart WS folder structure)
+
+`<YOUR_MAP>/bin/switchBlocksMod/saves/seeds_sequence.sav`
+
+and should be moved/copied to:
+
 `<YOUR_MAP>/switchBlocksMod/saves/seeds_sequence.sav`
+
+to include it with the upload.
 ### Example of the groups being created
 Note that the groups are:
 - On screen 20, X 4, Y 26 (200426)
@@ -189,7 +197,14 @@ Note that the reset:
 </ResetsSequence>
 ```
 ### File Location
+The automatically created file is located inside: (assuming standart WS folder structure)
+
+`<YOUR_MAP>/bin/switchBlocksMod/saves/resets_sequence.sav`
+
+and should be moved/copied to:
+
 `<YOUR_MAP>/switchBlocksMod/saves/resets_sequence.sav`
 
+to include it with the upload.
 # Legacy files
 Cache is the old legacy file that held group information, when the Mod moved away from using an XmlSerializer in favour of LINQ the files created changed name and structure, but remained more or less the same in terms of how information is conveyed, while the mod can handle these legacy files it is recommended to use the new system as it creates smaller files with an easier to read structure.
