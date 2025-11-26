@@ -132,7 +132,7 @@ The automatically created file is located inside: (assuming standart WS folder s
 
 `<YOUR_MAP>/bin/switchBlocksMod/saves/seeds_group.sav`
 
-and should be moved/copied to:
+as well as:
 
 `<YOUR_MAP>/switchBlocksMod/saves/seeds_group.sav`
 
