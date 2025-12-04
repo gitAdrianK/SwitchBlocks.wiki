@@ -121,6 +121,29 @@ Platforms by default render behind the player, to move them in front add the `Is
 ### Platform texture
 As mentioned, a normal prop does not interact with the state in any way. To convey information about the state the platform texture will only be rendered should its start state match the current state. It should be noted that the state of the blocks switches instantly and as such the animation "lags" behind. This should be considered when the animation is slowed down using the `Multiplier` setting, as slowing the animation down could lead to unpleasant gameplay.
 
+### Animated platforms
+Animated platforms follow the vanilla animated prop, the main difference is that tags are written using a capitalized first letter.
+To change a platform from a static texture image to an animated one add the ´Sprites´ tag to the platform, once it is added the `Cells` tag is required and contains the info as to how the texture is to be split up making it the "frames" of the animation. `FPS` will be overwritten by `Frames`, just like vanilla props.
+
+Different to he vanilla prop is the ability to reset the animation using `ResetWithLever`, which will, as the name implies, reset the animation to the first sprite should a lever be touched.
+Animations will pause once the platform is no longer active, should that not be wanted one may add `IgnoreState`.
+### Example of `Sprites` usage
+```
+<Sprites>
+    <Cells>
+        <X>2</X>
+        <Y>2</Y>
+    </Cells>
+    <FPS>3</FPS>
+    <Frames>
+        <float>1.5</float>
+        <float>0.5</float>
+    </Frames>
+    <RandomOffset>true</RandomOffset>
+    <ResetWithLever>true</ResetWithLever>
+    <IgnoreState>true</IgnoreState>
+</Sprites>
+```
 # Audio
 The block can convey information by playing a sound when a certain event occurs. It is optional to provide such an audio file.
 ### File Location
