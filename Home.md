@@ -18,27 +18,4 @@ This wiki contains information for map makers on how to use this mod.
 An experimental feature might not make it and may be removed.
 Should the feature be used without hitches it will be added to the documentation. 
 
-### Water blocks
-^
-
-### Animated platforms
-(i am sure it can be "stabilized" soon)
-Platforms become animated should you add this inside the `<Platform>` tag.
-If you cant make sense of the tags you should be using it :), I'll write proper documentation when its no longer experimental.
-`Frames` will overwrite `FPS`, its just like the vanilla prop. `ResetWithLever` for the animation to reset when a lever is activated. `ÌgnoreState` for the animation to not pause should the platform be off
-```
-<Sprites>
-  <Cells>
-    <X>2</X>
-    <Y>2</Y>
-   </Cells>
-   <FPS>3</FPS>
-   <Frames>
-     <float>1.5</float>
-     <float>0.5</float>
-   </Frames>
-   <RandomOffset>true</RandomOffset>
-   <ResetWithLever>true</ResetWithLever>
-   <IgnoreState>true</IgnoreState>
-</Sprites>
-```
+-/-
