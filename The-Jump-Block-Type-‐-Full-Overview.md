@@ -2,6 +2,24 @@ The jump block type is a mechanic tied gimmick. They automatically switch from s
 
 # Colours
 
+| Type              | Red | Green | Blue | Description                                             |
+| :---------------: | :-: | :---: | :--: |  :----------------------------------------------------: |    
+| On                | 238 | 124   | 70   | BASIC version, solid when the state is ON               |
+| On Ice            | 238 | 124   | 71   | ICE version, solid when the state is ON                 |
+| On Snow           | 238 | 124   | 72   | SNOW version, solid when the state is ON                |
+| On Water          | 238 | 124   | 73   | WATER version, functional when the state is ON          |
+| On Infinity Jump  | 238 | 125   | 71   | INFINITY JUMP version, functional when the state is ON  |
+| Off               | 70  | 124   | 238  | BASIC version, solid when the state is OFF              |
+| Off Ice           | 71  | 124   | 238  | ICE version, solid when the state is OFF                |
+| Off Snow          | 72  | 124   | 238  | SNOW version, solid when the state is OFF               |
+| Off Water         | 73  | 124   | 238  | WATER version, functional when the state is OFF         |
+| Off Infinity Jump | 71  | 125   | 238  | INFINITY JUMP version, functional when the state is OFF |
+| Wind Enable       | 238 | 77    | 124  | Enables the wind direction being changed by state*      |
+
+*A single block is enough, only one wind enable block per type can be on the screen. Multiple blocks of different types will not work.
+
+# Legacy Colours
+
 They were contributed by [Nota271828](https://github.com/Nota271828) and do not follow the usual pattern found in the other block colours!
 | Type              | Red | Green | Blue | Description                                             |
 | :---------------: | :-: | :---: | :--: |  :----------------------------------------------------: |    
