@@ -7,10 +7,14 @@ The countdown block type is a timed gimmick. They automatically switch from soli
 | On Ice           | 238  | 124   | 31   | ICE version, solid when the state is ON                  |
 | On Snow          | 238  | 124   | 32   | SNOW version, solid when the state is ON                 |
 | On Water         | 238  | 124   | 33   | WATER version, functional when the state is ON           |
+| On Sand          | 238  | 124   | 34   | SAND version, solid when the state is ON                 |
+| On Slope         | 238  | 124   | 35   | SLOPE version, functional when the state is ON           |
 | Off              | 30   | 124   | 238  | BASIC version, solid when the state is OFF               |
 | Off Ice          | 31   | 124   | 238  | ICE version, solid when the state is OFF                 |
 | Off Snow         | 32   | 124   | 238  | SNOW version, solid when the state is OFF                |
 | Off Water        | 33   | 124   | 238  | WATER version, functional when the state is OFF          |
+| Off Sand         | 34   | 124   | 238  | SAND version, solid when the state is OFF                |
+| Off Slope        | 35   | 124   | 238  | SLOPE version, functional when the state is OFF          |
 | Lever            | 238  | 31    | 124  | Switches the state from OFF to ON, not solid             |
 | Single Use       | 238  | 32    | 124  | Single use lever, the time will start immediately        |
 | Lever Solid      | 238  | 34    | 124  | Switches the state from OFF to ON, solid                 |
