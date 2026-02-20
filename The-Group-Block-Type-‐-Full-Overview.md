@@ -9,15 +9,19 @@ The mod provides four different colours that create a group if placed next to ea
 | A               | 238 | 124   | 50   | BASIC version, groups with all neighbouring A type blocks |
 | A Ice           | 238 | 124   | 51   | ICE version, groups with all neighbouring A type blocks   |
 | A Snow          | 238 | 124   | 52   | SNOW version, groups with all neighbouring A type blocks  |
+| A Slope         | 238 | 124   | 55   | SLOPE version, groups with all neighbouring A type blocks |
 | B               | 50  | 124   | 238  | BASIC version, groups with all neighbouring B type blocks |
 | B Ice           | 51  | 124   | 238  | ICE version, groups with all neighbouring B type blocks   |
 | B Snow          | 52  | 124   | 238  | SNOW version, groups with all neighbouring B type blocks  |
+| B Slope         | 55  | 124   | 238  | SLOPE version, groups with all neighbouring B type blocks |
 | C               | 124 | 238   | 50   | BASIC version, groups with all neighbouring C type blocks |
 | C Ice           | 124 | 238   | 51   | ICE version, groups with all neighbouring C type blocks   |
 | C Snow          | 124 | 238   | 52   | SNOW version, groups with all neighbouring C type blocks  |
+| C Slope         | 124 | 238   | 55   | SLOPE version, groups with all neighbouring C type blocks |
 | D               | 50  | 238   | 124  | BASIC version, groups with all neighbouring D type blocks |
 | D Ice           | 51  | 238   | 124  | ICE version, groups with all neighbouring D type blocks   |
 | D Snow          | 52  | 238   | 124  | SNOW version, groups with all neighbouring D type blocks  |
+| D Slope         | 55  | 238   | 124  | SLOPE version, groups with all neighbouring D type blocks |
 | Reset           | 238 | 51    | 124  | Resets all groups to be solid, not solid                  |
 | Reset Solid     | 238 | 54    | 124  | Resets all groups to be solid, solid                      |
 
