@@ -7,12 +7,16 @@ The basic block type is, as the name implies, the most basic type of switch bloc
 | On Ice            | 238  | 124   | 21   | ICE version, solid when the state is ON                     |
 | On Snow           | 238  | 124   | 22   | SNOW version, solid when the state is ON                    |
 | On Water          | 238  | 124   | 23   | WATER version, functional when the state is ON              |
+| On Sand           | 238  | 124   | 24   | SAND version, solid when the state is ON                    |
+| On Slope          | 238  | 124   | 25   | SLOPE version, functional when the state is ON              |
 | On Move Up        | 238  | 125   | 21   | MOVE UP version, functional when state is ON                |
 | On Infinity Jump  | 238  | 125   | 22   | INFINITY JUMP version, functional when state is ON          |
 | Off               | 20   | 124   | 238  | BASIC version, solid when the state is OFF                  |
 | Off Ice           | 21   | 124   | 238  | ICE version, solid when the state is OFF                    |
 | Off Snow          | 22   | 124   | 238  | SNOW version, solid when the state is OFF                   |
 | Off Water         | 23   | 124   | 238  | WATER version, functional when the state is OFF             |
+| Off Sand          | 24   | 124   | 238  | SAND version, solid when the state is OFF                   |
+| Off Slope         | 25   | 124   | 238  | SLOPE version, functional when the state is OFF             |
 | Off Move Up       | 21   | 125   | 238  | MOVE UP version, functional when state is OFF               |
 | Off Infinity Jump | 22   | 125   | 238  | INFINITY JUMP version, functional when state is OFF         |
 | Lever             | 238  | 21    | 124  | Switches the state from ON to OFF and vice versa, not solid |
