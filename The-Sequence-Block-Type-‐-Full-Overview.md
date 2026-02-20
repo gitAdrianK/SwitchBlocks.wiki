@@ -3,22 +3,28 @@
 The sequence block type is an advanced block that creates a group depending on same colour neighbours inside the hitbox file. Unlike the group type only one group will be active until this one is touched activating the next one and deactivating the previous one, unless a duration is specified in which case it will only activate the next one as the others will disable after the duration has passed.
 # Colours
 The mod provides four different colours that create a group if placed next to each other on the hitbox file. This is according to the [four colour theorem](https://en.wikipedia.org/wiki/Four_color_theorem) and allows for any combination of groups. If you however find an example that requires five you may report your findings to the nearest academy.
-| Type            | Red | Green | Blue | Description                                                          |
-| :-------------: | :-: | :---: | :--: |  :-----------------------------------------------------------------: |    
-| A               | 238 | 124   | 60   | BASIC version, groups with all neighbouring A type blocks            |
-| A Ice           | 238 | 124   | 61   | ICE version, groups with all neighbouring A type blocks              |
-| A Snow          | 238 | 124   | 62   | SNOW version, groups with all neighbouring A type blocks             |
-| B               | 60  | 124   | 238  | BASIC version, groups with all neighbouring B type blocks            |
-| B Ice           | 61  | 124   | 238  | ICE version, groups with all neighbouring B type blocks              |
-| B Snow          | 62  | 124   | 238  | SNOW version, groups with all neighbouring B type blocks             |
-| C               | 124 | 238   | 60   | BASIC version, groups with all neighbouring C type blocks            |
-| C Ice           | 124 | 238   | 61   | ICE version, groups with all neighbouring C type blocks              |
-| C Snow          | 124 | 238   | 62   | SNOW version, groups with all neighbouring C type blocks             |
-| D               | 60  | 238   | 124  | BASIC version, groups with all neighbouring D type blocks            |
-| D Ice           | 61  | 238   | 124  | ICE version, groups with all neighbouring D type blocks              |
-| D Snow          | 62  | 238   | 124  | SNOW version, groups with all neighbouring D type blocks             |
-| Reset           | 238 | 61    | 124  | Resets group 1 to be solid and all others to be non-solid, non solid |
-| Reset Solid     | 238 | 64    | 124  | Resets group 1 to be solid and all others to be non-solid, solid     |
+| Type            | Red | Green | Blue | Description                                                           |
+| :-------------: | :-: | :---: | :--: |  :------------------------------------------------------------------: |    
+| A               | 238 | 124   | 60   | BASIC version, groups with all neighbouring A type blocks             |
+| A Ice           | 238 | 124   | 61   | ICE version, groups with all neighbouring A type blocks               |
+| A Snow          | 238 | 124   | 62   | SNOW version, groups with all neighbouring A type blocks              |
+| A Slope         | 238 | 124   | 65   | SLOPE version, groups with all neighbouring A type blocks             |
+| B               | 60  | 124   | 238  | BASIC version, groups with all neighbouring B type blocks             |
+| B Ice           | 61  | 124   | 238  | ICE version, groups with all neighbouring B type blocks               |
+| B Snow          | 62  | 124   | 238  | SNOW version, groups with all neighbouring B type blocks              |
+| B Slope         | 65  | 124   | 238  | SLOPE version, groups with all neighbouring B type blocks             |
+| C               | 124 | 238   | 60   | BASIC version, groups with all neighbouring C type blocks             |
+| C Ice           | 124 | 238   | 61   | ICE version, groups with all neighbouring C type blocks               |
+| C Snow          | 124 | 238   | 62   | SNOW version, groups with all neighbouring C type blocks              |
+| C Slope         | 124 | 238   | 65   | SLOPE version, groups with all neighbouring C type blocks             |
+| D               | 60  | 238   | 124  | BASIC version, groups with all neighbouring D type blocks             |
+| D Ice           | 61  | 238   | 124  | ICE version, groups with all neighbouring D type blocks               |
+| D Snow          | 62  | 238   | 124  | SNOW version, groups with all neighbouring D type blocks              |
+| D Slope         | 65  | 238   | 124  | SLOPE version, groups with all neighbouring D type blocks             |
+| Reset           | 238 | 61    | 124  | Resets group 1* to be solid and all others to be non-solid, non solid |
+| Reset Solid     | 238 | 64    | 124  | Resets group 1* to be solid and all others to be non-solid, solid     |
+
+*The default group reset to is 1, but custom reset ids may be specified.
 
 # Settings
 ## File Location
@@ -82,7 +88,7 @@ Normally the only way to disable a platform is to touch the next one or have a s
 </Blocks>
 ```
 ## DefaultActive
-These block groups will be the default active ones on new game start, as well as the state a reset without any specific group ids will reset to.
+These block groups will be the default active ones on new game start. Reset blocks without any specific group ids will reset to these too.
 The default if not specified is resetting to group 1.
 ### Settings default active groups to be 1 and 5 with a `DefaultActive` tag
 ```
