@@ -7,10 +7,14 @@ The auto block type is a timed gimmick. They automatically switch from solid to 
 | On Ice               | 238  | 124   | 11   | ICE version, solid when the state is ON                     |
 | On Snow              | 238  | 124   | 12   | SNOW version, solid when the state is ON                    |
 | On Water             | 238  | 124   | 13   | WATER version, functional when the state is ON              |
+| On Sand              | 238  | 124   | 14   | SAND  version, functional when the state is ON              |
+| On Slope             | 238  | 124   | 15   | SLOPE version, functional when the state is ON              |
 | Off                  | 10   | 124   | 238  | BASIC version, solid when the state is OFF                  |
 | Off Ice              | 11   | 124   | 238  | ICE version, solid when the state is OFF                    |
 | Off Snow             | 12   | 124   | 238  | SNOW version, solid when the state is OFF                   |
 | Off Water            | 13   | 124   | 238  | WATER version, functional when the state is OFF             |
+| Off Sand             | 14   | 124   | 238  | SAND version, solid when the state is OFF                   |
+| Off Slope            | 15   | 124   | 238  | SLOPE version, functional when the state is OFF             |
 | Reset (Time only)    | 238  | 11    | 124  | Resets the amount of time that has passed                   |
 | Reset (Time + State) | 238  | 12    | 124  | Resets the amount of time that has passed, as well as state |
 | Wind Enable          | 238  | 17    | 124  | Enables the wind direction being changed by state*          |
