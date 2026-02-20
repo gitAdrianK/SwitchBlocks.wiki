@@ -22,8 +22,10 @@ The mod provides four different colours that create a group if placed next to ea
 | D Ice           | 51  | 238   | 124  | ICE version, groups with all neighbouring D type blocks   |
 | D Snow          | 52  | 238   | 124  | SNOW version, groups with all neighbouring D type blocks  |
 | D Slope         | 55  | 238   | 124  | SLOPE version, groups with all neighbouring D type blocks |
-| Reset           | 238 | 51    | 124  | Resets all groups to be solid, not solid                  |
-| Reset Solid     | 238 | 54    | 124  | Resets all groups to be solid, solid                      |
+| Reset           | 238 | 51    | 124  | Resets all* groups to be solid, not solid                 |
+| Reset Solid     | 238 | 54    | 124  | Resets all* groups to be solid, solid                     |
+
+*By default resets all groups, but custom reset ids may be specified.
 
 # Settings
 ## File Location
