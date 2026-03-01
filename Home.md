@@ -40,6 +40,6 @@ _ = a color from 1 to 30, 1 slowest, 30 fastest.
     </Platform>
 </Platforms>
 ```
-<Multiplier> determines the scroll speed, not influenced by the multiplier set in the blocks.xml.
+\<Multiplier> determines the scroll speed, not influenced by the multiplier set in the blocks.xml.
 ### Platform texture
 The platform requires a background or foreground texture to be set, this texture determines the size used for the platforms scrolling animation. To convey information about the state the platform texture contains both the ON and OFF state in its texture. The texture does this by rendering the left half of the texture should the state be ON and the right half should the state be off. The scrolling texture should be at least as tall as the background/foreground and half as wide (as wide as one of the states). This texture will be looped and the top and bottom will be next to each other. 
