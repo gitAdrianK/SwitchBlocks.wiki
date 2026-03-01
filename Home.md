@@ -21,6 +21,7 @@ This wiki contains information for map makers on how to use this mod.
 | :--------------: | :--: | :---: | :--: | :----------------------: |
 | On               | 238  | 130   |   _  | Going left by default    |
 | Off              |   _  | 130   | 238  | Going right by default   |
+
 _ = a color from 1 to 30, 1 slowest, 30 fastest.
 ### Countdown Conveyor Platforms
 ```
