@@ -16,16 +16,18 @@ This wiki contains information for map makers on how to use this mod.
 
 ## Experimental
 
-### Countdown Conveyor Colours
+### Conveyor Colours
 | Type             | Red  | Green | Blue |                          |
 | :--------------: | :--: | :---: | :--: | :----------------------: |
-| On               | 238  | 130   |   _  | Going left by default    |
-| Off              |   _  | 130   | 238  | Going right by default   |
+| Basic On         | 238  | 120   |   _  | Going left by default    |
+| Basic Off        |   _  | 120   | 238  | Going right by default   |
+| Countdown On     | 238  | 130   |   _  | Going left by default    |
+| Countdown Off    |   _  | 130   | 238  | Going right by default   |
 
 _ = a color from 1 to 30, 1 slowest, 30 fastest.
 ### Countdown Conveyor Platforms
 
-Path: `YOUR MAP\switchBlocksMod\conveyors\countdown`
+Path: `YOUR MAP\switchBlocksMod\conveyors\basic` or `YOUR MAP\switchBlocksMod\conveyors\countdown`
 Name same as other plaforms, `platform_.xml`, with _ being the screen.
 
 ```
