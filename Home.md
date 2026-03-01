@@ -24,6 +24,10 @@ This wiki contains information for map makers on how to use this mod.
 
 _ = a color from 1 to 30, 1 slowest, 30 fastest.
 ### Countdown Conveyor Platforms
+
+Path: `YOUR MAP\switchBlocksMod\conveyors\countdown`
+Name same as other plaforms, `platform_.xml`, with _ being the screen.
+
 ```
 <?xml version="1.0"?>
 <Platforms xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
