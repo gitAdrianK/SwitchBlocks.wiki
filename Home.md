@@ -15,7 +15,30 @@ This wiki contains information for map makers on how to use this mod.
 ## [Sequence](https://github.com/gitAdrianK/SwitchBlocks/wiki/The-Sequence-Block-Type-%E2%80%90-Full-Overview)
 
 ## Experimental
-An experimental feature might not make it and may be removed.
-Should the feature be used without hitches it will be added to the documentation. 
 
--/-
+### Countdown Conveyor Colours
+| Type             | Red  | Green | Blue |                          |
+| :--------------: | :--: | :---: | :--: | :----------------------: |
+| On               | 238  | 130   |   _  | Going left by default    |
+| Off              |   _  | 130   | 238  | Going right by default   |
+_ = a color from 1 to 30, 1 slowest, 30 fastest.
+### Countdown Conveyor Platforms
+```
+<?xml version="1.0"?>
+<Platforms xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <Platform>
+        <Background>example_background</Background>
+        <Scrolling>example_scrolling</Scrolling>
+        <Position>
+            <X>432</X>
+            <Y>104</Y>
+        </Position>
+        <StartState>on</StartState>
+        <IsForeground />
+        <Multiplier>3.5</Multiplier>
+    </Platform>
+</Platforms>
+```
+<Multiplier> determines the scroll speed, not influenced by the multiplier set in the blocks.xml.
+### Platform texture
+The platform requires a background or foreground texture to be set, this texture determines the size used for the platforms scrolling animation. To convey information about the state the platform texture contains both the ON and OFF state in its texture. The texture does this by rendering the left half of the texture should the state be ON and the right half should the state be off. The scrolling texture should be at least as tall as the background/foreground and half as wide (as wide as one of the states). This texture will be looped and the top and bottom will be next to each other. 
