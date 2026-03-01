@@ -25,7 +25,7 @@ This wiki contains information for map makers on how to use this mod.
 | Countdown Off    |   _  | 130   | 238  | Going right by default   |
 
 _ = a color from 1 to 30, 1 slowest, 30 fastest.
-### Countdown Conveyor Platforms
+### Conveyor Platforms
 
 Path: `YOUR MAP\switchBlocksMod\conveyors\basic` or `YOUR MAP\switchBlocksMod\conveyors\countdown`
 Name same as other plaforms, `platform_.xml`, with _ being the screen.
