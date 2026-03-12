@@ -1,3 +1,27 @@
+# A lot has changed, the old things still work, but are considered legacy, please wait warmly while the documentation is being updated.
+
+Quick overview:
+
+Folder structure is flatter: (the block type is now directly in the root). Textures is now a single root folder.
+
+for sand it is now sands[screen].xml, root <Sands> then <Sand>. for conveyors its <Conveyors> then <Conveyor>.
+switchBlocksMod
+⊢ auto
+   ⊢ platforms[screen].xml 
+   ⊢ conveyors[screen].xml 
+⊢ countdown
+   ⊢ platforms[screen].xml
+   ⊢ levers[screen].xml
+⊢ sand
+   ⊢ sands[screen].xml
+⊢ textures
+
+boolean elements can now be self closing <Something /> to be true, as if a statement that something should be just that, or a fully written element <Something>true</Something>.
+
+Additionally some QoL options have been added to create the blocks.xml, reload the blocks.xml as well as reload all drawables (platforms, levers, sands, conveyors). This requires the map to be open in debug as well as the WS folder structure existing. That is the xnbs in a "bin" folder and the pngs in the parent folder. This is also where the created xmls will be written to.
+
+------------------------------------------------------------
+
 # Welcome to the SwitchBlocksMod wiki!
 
 This wiki contains information for map makers on how to use this mod.
