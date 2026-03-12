@@ -47,10 +47,14 @@ This wiki contains information for map makers on how to use this mod.
 ### Conveyor Colours
 | Type             | Red  | Green | Blue |                          |
 | :--------------: | :--: | :---: | :--: | :----------------------: |
+| Auto On          | 238  | 110   |   _  | Going left by default    |
+| Auto Off         |   _  | 110   | 238  | Going right by default   |
 | Basic On         | 238  | 120   |   _  | Going left by default    |
 | Basic Off        |   _  | 120   | 238  | Going right by default   |
 | Countdown On     | 238  | 130   |   _  | Going left by default    |
 | Countdown Off    |   _  | 130   | 238  | Going right by default   |
+| Jump On          | 238  | 170   |   _  | Going left by default    |
+| Jump Off         |   _  | 170   | 238  | Going right by default   |
 
 _ = a color from 1 to 30, 1 slowest, 30 fastest.
 ### Conveyor Platforms
