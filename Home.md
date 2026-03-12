@@ -4,7 +4,7 @@ Quick overview:
 
 Folder structure is flatter: (the block type is now directly in the root). Textures is now a single root folder.
 
-for sand it is now sands[screen].xml, root <Sands> then <Sand>. for conveyors its <Conveyors> then <Conveyor>.
+for sand it is now sands[screen].xml, root \<Sands> then \<Sand>. for conveyors its \<Conveyors> then \<Conveyor>.
 
 
 switchBlocksMod <br/>
@@ -74,6 +74,6 @@ Name same as other plaforms, `platform_.xml`, with _ being the screen.
     </Platform>
 </Platforms>
 ```
-<Multiplier> determines the scroll speed, not influenced by the multiplier set in the blocks.xml.
+\<Multiplier> determines the scroll speed, not influenced by the multiplier set in the blocks.xml.
 ### Platform texture
 The platform requires a background or foreground texture to be set, this texture determines the size used for the platforms scrolling animation. To convey information about the state the platform texture contains both the ON and OFF state in its texture. The texture does this by rendering the left half of the texture should the state be ON and the right half should the state be off. The scrolling texture should be at least as wide as the background/foreground and half as tall (as tall as one of the states). This texture will be looped and the left and right will be next to each other. 
