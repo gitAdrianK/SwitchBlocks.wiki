@@ -60,6 +60,16 @@ The tag contains a comma separated list of sides the lever is supposed to be dis
     </Basic>
 </Blocks>
 ```
+## SaveCarriesOver
+To make the save not reset when a new level play is started add `SaveCarriesOver`. This will cause state to be like the previous time the map was played.
+```
+<?xml version="1.0"?>
+<Blocks xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <Basic>
+        <SaveCarriesOver />
+    </Basic>
+</Blocks>
+```
 
 # Rendering
 As a normal prop does not interact with states custom rendering is required. The switch blocks mod provides its own way to render platforms and levers. 
