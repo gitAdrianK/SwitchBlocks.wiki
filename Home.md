@@ -6,26 +6,6 @@ Folder structure is flatter: (the block type is now directly in the root). Textu
 
 for sand it is now sands[screen].xml, root \<Sands> then \<Sand>. for conveyors its \<Conveyors> then \<Conveyor>.
 
-# Still in the progress of rewriting the wiki, so heres the Threshold type colour
-(If you've paid attention to the patter you know what they should be)
-
-| Type                 | Red  | Green | Blue | Description                                                 |
-| :------------------: | :--: | :---: | :--: |  :--------------------------------------------------------: |    
-| On                   | 238  | 124   | 80   | BASIC version, solid when the state is ON                   |
-| On Ice               | 238  | 124   | 81   | ICE version, solid when the state is ON                     |
-| On Snow              | 238  | 124   | 82   | SNOW version, solid when the state is ON                    |
-| On Water             | 238  | 124   | 83   | WATER version, functional when the state is ON              |
-| On Sand              | 238  | 124   | 84   | SAND  version, functional when the state is ON              |
-| On Slope             | 238  | 124   | 85   | SLOPE version, functional when the state is ON              |
-| Off                  | 80   | 124   | 238  | BASIC version, solid when the state is OFF                  |
-| Off Ice              | 81   | 124   | 238  | ICE version, solid when the state is OFF                    |
-| Off Snow             | 82   | 124   | 238  | SNOW version, solid when the state is OFF                   |
-| Off Water            | 83   | 124   | 238  | WATER version, functional when the state is OFF             |
-| Off Sand             | 84   | 124   | 238  | SAND version, solid when the state is OFF                   |
-| Off Slope            | 85   | 124   | 238  | SLOPE version, functional when the state is OFF             |
-| Reset (Time only)    | 238  | 81    | 124  | Resets the amount of time that has passed                   |
-
-
 switchBlocksMod <br/>
 ⊢ auto <br/>
 ⊢ ⊢ platforms[screen].xml  <br/>
@@ -100,3 +80,22 @@ Name same as other plaforms, `platform_.xml`, with _ being the screen.
 \<Multiplier> determines the scroll speed, not influenced by the multiplier set in the blocks.xml.
 ### Platform texture
 The platform requires a background or foreground texture to be set, this texture determines the size used for the platforms scrolling animation. To convey information about the state the platform texture contains both the ON and OFF state in its texture. The texture does this by rendering the left half of the texture should the state be ON and the right half should the state be off. The scrolling texture should be at least as wide as the background/foreground and half as tall (as tall as one of the states). This texture will be looped and the left and right will be next to each other. 
+
+# Still in the progress of rewriting the wiki, so heres the Threshold type colours
+(If you've paid attention to the patter you know what they should be)
+
+| Type                 | Red  | Green | Blue | Description                                                 |
+| :------------------: | :--: | :---: | :--: |  :--------------------------------------------------------: |    
+| On                   | 238  | 124   | 80   | BASIC version, solid when the state is ON                   |
+| On Ice               | 238  | 124   | 81   | ICE version, solid when the state is ON                     |
+| On Snow              | 238  | 124   | 82   | SNOW version, solid when the state is ON                    |
+| On Water             | 238  | 124   | 83   | WATER version, functional when the state is ON              |
+| On Sand              | 238  | 124   | 84   | SAND  version, functional when the state is ON              |
+| On Slope             | 238  | 124   | 85   | SLOPE version, functional when the state is ON              |
+| Off                  | 80   | 124   | 238  | BASIC version, solid when the state is OFF                  |
+| Off Ice              | 81   | 124   | 238  | ICE version, solid when the state is OFF                    |
+| Off Snow             | 82   | 124   | 238  | SNOW version, solid when the state is OFF                   |
+| Off Water            | 83   | 124   | 238  | WATER version, functional when the state is OFF             |
+| Off Sand             | 84   | 124   | 238  | SAND version, solid when the state is OFF                   |
+| Off Slope            | 85   | 124   | 238  | SLOPE version, functional when the state is OFF             |
+| Reset (Time only)    | 238  | 81    | 124  | Resets the amount of time that has passed                   |
