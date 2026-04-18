@@ -19,7 +19,7 @@ switchBlocksMod <br/>
 
 boolean elements can now be self closing <Something /> to be true, as if a statement that something should be just that, or a fully written element <Something>true</Something>.
 
-<IsBackground /> places a lever/platform in the background, behind everything else.
+\<IsBackground /> places a lever/platform in the background, behind everything else.
 
 Additionally some QoL options have been added to create the blocks.xml, reload the blocks.xml as well as reload all drawables (platforms, levers, sands, conveyors). This requires the map to be open in debug as well as the WS folder structure existing. That is the xnbs in a "bin" folder and the pngs in the parent folder. This is also where the created xmls will be written to.
 
