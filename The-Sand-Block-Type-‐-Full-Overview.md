@@ -1,6 +1,8 @@
 # Version 2
 The original attempt at this gimmick has the problem of clipping you into ceilings. This problem is solved with the `<IsV2 />` tag. You most certainly want this.
 
+***
+
 The sand block type is a block behaving like the vanilla sand block, however the direction of movement can be toggled. They are not timed or have any function besides being either vanilla or reverse vanilla.
 
 # Colours
