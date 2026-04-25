@@ -1,5 +1,6 @@
 # Version 2
 The original attempt at this gimmick has the problem of clipping you into ceilings. This problem is solved with the `<IsV2 />` tag. You most certainly want this.
+The original version persists to not influence GotIB gameplay. Should GotIB end up switching to V2 too it will becomes the default and the oriiginal version will be removed entirely.
 
 ***
 
