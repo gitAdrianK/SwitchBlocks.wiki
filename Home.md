@@ -1,4 +1,5 @@
 # A lot has changed, the old things still work, but are considered legacy, please wait warmly while the documentation is being updated.
+And I cant be moved to write documentation, so this will take some time.
 
 Quick overview:
 
