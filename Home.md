@@ -101,4 +101,4 @@ The platform requires a background or foreground texture to be set, this texture
 | Off Water            | 83   | 124   | 238  | WATER version, functional when the state is OFF             |
 | Off Sand             | 84   | 124   | 238  | SAND version, solid when the state is OFF                   |
 | Off Slope            | 85   | 124   | 238  | SLOPE version, functional when the state is OFF             |
-| Reset (Time only)    | 238  | 81    | 124  | Resets the amount of time that has passed                   |
+| Reset                | 238  | 81    | 124  | Resets the threshold                                        |
