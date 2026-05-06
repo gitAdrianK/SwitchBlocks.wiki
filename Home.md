@@ -1,104 +1,107 @@
-# A lot has changed, the old things still work, but are considered legacy, please wait warmly while the documentation is being updated.
-And I cant be moved to write documentation, so this will take some time. Idunno, just use the debug options I added, its not THAT difficult
+# Welcome to the Switch Blocks Mod wiki
 
-Quick overview:
+This wiki contains information needed to use the mod as a map creator or just information if your are curious about the details of the block types.  
 
-Folder structure is flatter: (the block type is now directly in the root). Textures is now a single root folder.
+---
 
-for sand it is now sands[screen].xml, root \<Sands> then \<Sand>. for conveyors its \<Conveyors> then \<Conveyor>.
+## Block types
 
-switchBlocksMod <br/>
-⊢ auto <br/>
-⊢ ⊢ platforms[screen].xml  <br/>
-⊢  ⊢ conveyors[screen].xml  <br/>
-⊢ countdown <br/>
-⊢ ⊢ platforms[screen].xml <br/>
-⊢ ⊢ levers[screen].xml <br/>
-⊢ sand <br/>
-⊢ ⊢ sands[screen].xml <br/>
-⊢ textures <br/>
+The mod adds various block types that use different mechanics of the game to determine a state. This state then dictates if a block is solid or not, functioning or not, or if wind direction changes.  
 
-boolean elements can now be self closing <Something /> to be true, as if a statement that something should be just that, or a fully written element <Something>true</Something>.
+## Auto
 
-\<IsBackground /> places a lever/platform in the background, behind everything else.
+The auto block type uses the in-game time and a specified duration to define its state automatically switching back and forth.  
+This block type supports safe switching.  
+As the state is tied to in-game time preventing the switch from happening using safe switching will not pause the duration. The block type will continue cycling as normal.
 
-Additionally some QoL options have been added to create the blocks.xml, reload the blocks.xml as well as reload all drawables (platforms, levers, sands, conveyors). This requires the map to be open in debug as well as the WS folder structure existing. That is the xnbs in a "bin" folder and the pngs in the parent folder. This is also where the created xmls will be written to.
+### Big Brian's Guide To Syncing
+
+For music to be in sync with the auto block type follow these steps.  
+This guide will be based on using Audacity v3.4 or higher. Any sound editing software will work, but it's convenient if you can snap to beats.
+1. Select music that has one solid tempo throughout.
+2. Determine the exact tempo(bpm) of the song. (There are online tools that can help with this)
+3. Create an empty audacity project. Under View -> Toolbars enable Time Signature and Snapping. Set the tempo to the song's bpm. Adjust the time signature if needed. Right click on the timeline and switch to "Beats and Measures".
+4. Drag the song into Audacity. MAKE SURE YOU DO THIS ONLY AFTER STEP 3 BECAUSE AUDACITY IS STUPID.
+5. Remove any dead space before the song. Then enable Snap, set it to 1/4 and make a cut at the end of the loop. To test if the loop is good, enable looping (L) and then set the looping region to be the entire song.
+6. Determine the amount of switches you want to happen during the loop. For doing one switch per bar, simply take the number on the timeline at the end of the song AND SUBTRACT ONE.  
+
+Now we'll do some simple math. The values we need are the number of switches, and song length. As an example I'll go with 80 switches and a song of length 166.956 seconds.  
+
+1. Divide Song Length by the Amount of Switches. example: 166.956 / 80 = 2.08695
+2. Divide by 0.017s and round to the closest integer. 2.08695 / 0.017 = 122.76176, so it rounds up to 123.
+3. Multiply that number (example: 123) by 0.017s. example: 123 * 0.017 = 2.091
+4. Set this value for the duration of auto blocks in blocks.xml
+5. Multiply this value by Amount of Switches to get a target length. example: 2.091 * 80 = 167.28. This should be fairly close to the original song length.
+6. Back in Audacity, use Effect -> Pitch and Tempo -> Change Speed and Pitch to set the song to the target length.
+7. Export audio as a .wav
+8. Add the song to the map. Make sure in values.xml restart is set to true. Use a Reset lever timed with a screen transition to start the sync.
 
 
-***
+[Try his map!](https://steamcommunity.com/sharedfiles/filedetails/?id=3260377126)
 
+## Basic
 
-# Welcome to the SwitchBlocksMod wiki!
+The basic block type uses levers to switch state keeping the state until a lever is touched again.
 
-This wiki contains information for map makers on how to use this mod.
+## Countdown
 
-# Type Overviews
+The countdown block type uses levers to switch state the in-game time and a specified duration to define how long a state switch lasts.  
+This block type supports safe switching.  
+Preventing the switch from happening using safe switching will delay the switch until it is safe to do so.
 
-### Group and Sequence block types increase the system requirements and load times significantly depending on amount of use.
+## Group
 
-## [Auto](https://github.com/gitAdrianK/SwitchBlocks/wiki/The-Auto-Block-Type-%E2%80%90-Full-Overview)
-## [Basic](https://github.com/gitAdrianK/SwitchBlocks/wiki/The-Basic-Block-Type-%E2%80%90-Full-Overview)
-## [Countdown](https://github.com/gitAdrianK/SwitchBlocks/wiki/The-Countdown-Block-Type-%E2%80%90-Full-Overview)
-## [Group](https://github.com/gitAdrianK/SwitchBlocks/wiki/The-Group-Block-Type-%E2%80%90-Full-Overview)
-## [Jump](https://github.com/gitAdrianK/SwitchBlocks/wiki/The-Jump-Block-Type-%E2%80%90-Full-Overview)
-## [Sand](https://github.com/gitAdrianK/SwitchBlocks/wiki/The-Sand-Block-Type-%E2%80%90-Full-Overview)
-## [Sequence](https://github.com/gitAdrianK/SwitchBlocks/wiki/The-Sequence-Block-Type-%E2%80%90-Full-Overview)
+The group block type creates multiple groups that act independently from each other using an id system.  
+This is an advanced block. It may strongly affect load times as well as performance.
 
-## Experimental
+## Jump
 
-### Conveyor Colours
-| Type             | Red  | Green | Blue |                          |
-| :--------------: | :--: | :---: | :--: | :----------------------: |
-| Auto On          | 238  | 110   |   _  | Going left by default    |
-| Auto Off         |   _  | 110   | 238  | Going right by default   |
-| Basic On         | 238  | 120   |   _  | Going left by default    |
-| Basic Off        |   _  | 120   | 238  | Going right by default   |
-| Countdown On     | 238  | 130   |   _  | Going left by default    |
-| Countdown Off    |   _  | 130   | 238  | Going right by default   |
-| Jump On          | 238  | 170   |   _  | Going left by default    |
-| Jump Off         |   _  | 170   | 238  | Going right by default   |
+The jump block type uses the players jump to switch state.
+This block type supports safe switching.  
+Preventing the switch from happening using safe switching will delay the switch until it is safe to do so. Should it never be safe to switch during a jump the planned switch will be cancelled as soon as the player lands.
 
-_ = a color from 1 to 30, 1 slowest, 30 fastest.
-### Conveyor Platforms
+## Sand
 
-Path: `YOUR MAP\switchBlocksMod\conveyors\basic` or `YOUR MAP\switchBlocksMod\conveyors\countdown`
-Name same as other plaforms, `platform_.xml`, with _ being the screen.
+The sand block type functions similar to the basic block type.  
+However where the basic sand block is either active or not, based on state, the sand provided by this block type switches between the sand block carrying the player down or up.
+
+## Sequence
+
+The sequence block type creates multiple groups that, like a sequence, are dependent on the interaction of the player with the group of the previous id.  
+This is an advanced block. It may strongly affect load times as well as performance.
+
+## Threshold
+
+The threshold block type switches state based on a stat threshold.  
+This block type supports safe switching.  
+Preventing the switch from happening using safe switching will delay the switch until it is safe to do so.
+
+---
+
+## Folder structure
+
+All files required for the mod are placed inside a `switchBlocksMod` folder.
+
 
 ```
-<?xml version="1.0"?>
-<Platforms xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
-    <Platform>
-        <Background>example_background</Background>
-        <Scrolling>example_scrolling</Scrolling>
-        <Position>
-            <X>432</X>
-            <Y>104</Y>
-        </Position>
-        <StartState>on</StartState>
-        <IsForeground />
-        <Multiplier>3.5</Multiplier>
-    </Platform>
-</Platforms>
+switchBlocksMod
+├───audio
+├───auto
+├───basic
+├───countdown
+├───group
+├───jump
+├───sand
+├───saves
+├───sequence
+├───templates
+├───textures
+└───threshold
 ```
-\<Multiplier> determines the scroll speed, not influenced by the multiplier set in the blocks.xml.
-### Platform texture
-The platform requires a background or foreground texture to be set, this texture determines the size used for the platforms scrolling animation. To convey information about the state the platform texture contains both the ON and OFF state in its texture. The texture does this by rendering the left half of the texture should the state be ON and the right half should the state be off. The scrolling texture should be at least as wide as the background/foreground and half as tall (as tall as one of the states). This texture will be looped and the left and right will be next to each other. 
 
-# Still in the progress of rewriting the wiki, so heres the Threshold type colours
-(If you've paid attention to the patter you know what they should be)
+When starting the game in debug mode switch blocks provide a pause menu item that lets you generate the folder structure automatically, assuming it can find the Worldsmith folder structure.  
+The generated folders will consist only of folders that are used inside the map.
 
-| Type                 | Red  | Green | Blue | Description                                                 |
-| :------------------: | :--: | :---: | :--: |  :--------------------------------------------------------: |    
-| On                   | 238  | 124   | 80   | BASIC version, solid when the state is ON                   |
-| On Ice               | 238  | 124   | 81   | ICE version, solid when the state is ON                     |
-| On Snow              | 238  | 124   | 82   | SNOW version, solid when the state is ON                    |
-| On Water             | 238  | 124   | 83   | WATER version, functional when the state is ON              |
-| On Sand              | 238  | 124   | 84   | SAND  version, functional when the state is ON              |
-| On Slope             | 238  | 124   | 85   | SLOPE version, functional when the state is ON              |
-| Off                  | 80   | 124   | 238  | BASIC version, solid when the state is OFF                  |
-| Off Ice              | 81   | 124   | 238  | ICE version, solid when the state is OFF                    |
-| Off Snow             | 82   | 124   | 238  | SNOW version, solid when the state is OFF                   |
-| Off Water            | 83   | 124   | 238  | WATER version, functional when the state is OFF             |
-| Off Sand             | 84   | 124   | 238  | SAND version, solid when the state is OFF                   |
-| Off Slope            | 85   | 124   | 238  | SLOPE version, functional when the state is OFF             |
-| Reset                | 238  | 81    | 124  | Resets the threshold                                        |
+## Legacy files
+
+These files can be removed safely and are no longer read like the legacy `save` file, an extension-less file from the very beginnings of the mod, or the `cache` files from the beginnings of the `group` and `sequence` block types.
