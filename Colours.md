@@ -1,5 +1,3 @@
-# Colours
-
 These are the colours used in the mod.  
 That is colours inside the `level.png` or `visual_level.png`.
 
