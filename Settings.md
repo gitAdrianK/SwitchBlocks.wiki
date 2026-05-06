@@ -117,8 +117,9 @@ The default value is `Falls`.
 ## Count
 
 The count setting specifies the stat threshold.  
-The default value for `Falls`, `Jumps`, and `Session` is `0`.  
+The default value for `Falls`, `Jumps`, and `Session` is `1`.  
 Should the stat be `Time` the default value becomes `60` seconds.  
+The stat is exclusive, as such setting a threshold of 3 jumps will switch the state on the third jump. 
 
 ## Warn - Count
 
