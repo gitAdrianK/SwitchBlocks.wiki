@@ -18,25 +18,25 @@ It should be noted that changes are made in the blocks.xml that contains your un
 
 ## Overview
 
-|                    | Auto | Basic | Countdown | Group | Jump | Sand | Sequence | Threshold |
-|-------------------:|-----:|------:|----------:|------:|-----:|-----:|---------:|----------:|
-|           Duration |    ✓ |       |         ✓ |     ✓ |      |      |        ✓ |           |
-|        DurationOff |    ✓ |       |           |       |      |      |          |           |
-|         Multiplier |    ✓ |     ✓ |         ✓ |     ✓ |    ✓ |    ✓ |        ✓ |         ✓ |
-|    LeverDirections |      |     ✓ |         ✓ |     ✓ |      |    ✓ |        ✓ |           |
-| PlatformDirections |      |       |           |     ✓ |      |      |        ✓ |           |
-|        ForceSwitch |    ✓ |       |         ✓ |       |    ✓ |      |          |         ✓ |
-|    SaveCarriesOver |      |     ✓ |           |       |      |      |          |           |
-|     SingleUseReset |      |       |         ✓ |       |      |      |          |           |
-|               IsV2 |      |       |           |       |      |    ✓ |          |           |
-|   DisableOnLeaving |      |       |           |       |      |      |        ✓ |           |
-|      DefaultActive |      |       |           |       |      |      |        ✓ |           |
-|               Stat |      |       |           |       |      |      |          |         ✓ |
-|              Count |      |       |           |       |      |      |          |         ✓ |
-|       Warn - Count |    ✓ |       |         ✓ |       |      |      |          |           |
-|    Warn - Duration |    ✓ |       |         ✓ |       |      |      |          |           |
-|   Warn - DisableOn |    ✓ |       |           |       |      |      |          |           |
-|  Warn - DisableOff |    ✓ |       |           |       |      |      |          |           |
+|                     | Auto | Basic | Countdown | Group | Jump | Sand | Sequence | Threshold |
+|--------------------:|-----:|------:|----------:|------:|-----:|-----:|---------:|----------:|
+|            Duration |    ✓ |       |         ✓ |    ✓ |      |      |        ✓ |           |
+|         DurationOff |    ✓ |       |           |       |      |      |          |           |
+|          Multiplier |    ✓ |     ✓ |         ✓ |    ✓ |   ✓ |    ✓ |        ✓ |        ✓ |
+|    LeverSideDisable |      |     ✓ |         ✓ |    ✓ |      |    ✓ |       ✓ |           |
+| PlatformSideDisable |      |       |           |     ✓ |      |      |       ✓ |           |
+|         ForceSwitch |    ✓ |       |         ✓ |       |   ✓ |      |          |         ✓ |
+|     SaveCarriesOver |      |     ✓ |           |       |      |      |          |           |
+|      SingleUseReset |      |       |         ✓ |       |      |      |          |           |
+|                IsV2 |      |       |           |       |      |    ✓ |          |           |
+|    DisableOnLeaving |      |       |           |       |      |      |        ✓ |           |
+|       DefaultActive |      |       |           |       |      |      |        ✓ |           |
+|                Stat |      |       |           |       |      |      |          |         ✓ |
+|               Count |      |       |           |       |      |      |          |         ✓ |
+|        Warn - Count |    ✓ |       |         ✓ |       |      |      |          |           |
+|     Warn - Duration |    ✓ |       |         ✓ |       |      |      |          |           |
+|    Warn - DisableOn |    ✓ |       |           |       |      |      |          |           |
+|   Warn - DisableOff |    ✓ |       |           |       |      |      |          |           |
 
 ---
 
@@ -61,16 +61,16 @@ The default multiplier is `1`. This results in the animation taking quarter a se
 As the animation starts playing only after the state has switched it is **not** recommended to set this value lower than the default `1`.  
 This setting is effectively deprecated as the animation curve `Stepped` exists for cases where the animation should be instant as well as the `Multiplier` element for drawables to control the speed of scrolling.
 
-## LeverDirections
+## LeverSideDisable
 
-The lever directions setting specifies from which side a lever can be activated from.
+The lever side disable setting specifies from which side a lever cannot be activated from.
 The settings supports the values `Up`, `Down`, `Left`, and `Right`.  
 The values are separated by comma.  
 The default value is `Up, Down, Left, Right` (all sides allowed).  
 
-## PlatformDirections
+## PlatformSideDisable
 
-The platform directions setting specifies from which side a platform can be activated from.
+The platform sde disable setting specifies from which side a platform cannot be activated from.
 The settings supports the values `Up`, `Down`, `Left`, and `Right`.  
 The values are separated by comma.  
 The default value is `Up, Down, Left, Right` (all sides allowed).  
