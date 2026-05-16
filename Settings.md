@@ -57,7 +57,7 @@ The default duration of the off state is based on the overall duration.
 
 The multiplier setting changes how fast the animation of drawables on state switch plays.  
 The setting supports decimal numbers.  
-The default multiplier is `1`. This results in the animation taking half a second to finish.  
+The default multiplier is `1`. This results in the animation taking quarter a second to finish.  
 As the animation starts playing only after the state has switched it is **not** recommended to set this value lower than the default `1`.  
 This setting is effectively deprecated as the animation curve `Stepped` exists for cases where the animation should be instant as well as the `Multiplier` element for drawables to control the speed of scrolling.
 
