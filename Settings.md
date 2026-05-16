@@ -70,7 +70,7 @@ The default value is `Up, Down, Left, Right` (all sides allowed).
 
 ## PlatformSideDisable
 
-The platform sde disable setting specifies from which side a platform cannot be activated from.
+The platform side disable setting specifies from which side a platform cannot be activated from.
 The settings supports the values `Up`, `Down`, `Left`, and `Right`.  
 The values are separated by comma.  
 The default value is `Up, Down, Left, Right` (all sides allowed).  
