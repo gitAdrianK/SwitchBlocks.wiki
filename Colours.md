@@ -205,6 +205,6 @@ The mod provides four different colours that create a group if placed next to ea
 
 ---
 
-<sup id="f1">1</sup> Speed of the conveyor is determined by the used colour of the possible range value, 1 slowest, 30 fastest.  
-<sup id="f2">2</sup> A single block is enough, only one wind enable block per type can be on the screen. Multiple blocks of different types will not work.  
-<sup id="f3">3</sup> By default resets all groups, but custom reset ids may be specified.
+> <sup id="f1">1</sup> Speed of the conveyor is determined by the used colour of the possible range value, 1 slowest, 30 fastest.  
+> <sup id="f2">2</sup> A single block is enough, only one wind enable block per type can be on the screen. Multiple blocks of different types will not work.  
+> <sup id="f3">3</sup> By default resets all groups, but custom reset ids may be specified.
