@@ -2,6 +2,9 @@
 
 This wiki contains information needed to use the mod as a map creator or just information if your are curious about the details of the block types.  
 
+[Mod on steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3188962826)  
+[Example map on steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3175561853)
+
 ---
 
 ## Block types
