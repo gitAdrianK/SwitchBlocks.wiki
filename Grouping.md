@@ -99,7 +99,7 @@ However to allow for drawables to be placed anywhere while still being associate
 
 ## Non-ID grouping
 
-Blocks like the `auto change duration` as well as the `countdown custom duration` use the same propagation to distribute some data to neighboring blocks.  However unlike the ID they propagate a duration. This carries no special changes to the system with it and can be used just like the ID system.
+Blocks like the `auto change duration` block as well as the `countdown custom duration` block use the same propagation to distribute some data to neighboring blocks.  However unlike the ID they propagate a duration. This carries no special changes to the system with it and can be used just like the ID system.
 
 
 ## Legacy files
