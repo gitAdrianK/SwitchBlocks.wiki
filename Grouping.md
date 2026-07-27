@@ -1,6 +1,6 @@
 Block grouping is an advanced mechanic by which blocks of the same group will propagate the same ID or IDs from a seed to each other.  
 Grouping is cross screens, as such a block on the top edge of a screen will group with a block at the bottom of the next screen.  
-This feature is mainly used in the `group` and `sequence` block types, but will also find use in single use levers of the `countdown` type.  
+This feature is mainly used in the `group` and `sequence` block types, but will also find use in block types. (Namely `auto` and `countdown`)
 After starting the game in debug mode you will find `seeds` and `resets` .xml files inside the `saves` folder.
 
 
@@ -96,6 +96,11 @@ However to allow for drawables to be placed anywhere while still being associate
     </Platform>
 </Platforms>
 ```
+
+## Non-ID grouping
+
+Blocks like the `auto change duration` as well as the `countdown custom duration` use the same propagation to distribute some data to neighboring blocks.  However unlike the ID they propagate a duration. This carries no special changes to the system with it and can be used just like the ID system.
+
 
 ## Legacy files
 
