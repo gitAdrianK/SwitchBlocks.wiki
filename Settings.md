@@ -111,7 +111,8 @@ The default value is `1`.
 ## Stat
 
 The stat setting specifies the stat the threshold type uses.  
-The settings supports the values `Falls`, `Jumps`, `Time`, and `Session`.  
+The settings supports the values `Falls`, `Jumps`, `Time`, `Session` and `Victory`. 
+Should the stat be `Victory` `Count` will be ignored. 
 The default value is `Falls`.  
 
 ## Count
