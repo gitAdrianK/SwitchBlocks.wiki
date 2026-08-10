@@ -33,7 +33,8 @@ To create templates for drawables in a templates folder.
 
 ## ModLoadLog
 
-This file contains information about the loading process of mods and should be looked at first should something go wrong.  
+This file contains information about the loading process of mods and should be looked at first should something go wrong.
+
 You can find this file at the path your Jump King is installed at.  
 E.g. `D:\SteamLibrary\steamapps\common\Jump King\ModLoadLog.txt`.  
 
@@ -41,7 +42,11 @@ Should an error occur with the mod as well as how it failed will be listed here.
 
 ## Crash log
 
-Like the mod load log this is an important file to debug the mod. Crashes will be listed here should any occur. Unlike the ModLoadLog this file will not be created new every time and every crash will be listed here.  
-Unfortunately Worldsmith will also write messages into the crash log should the ending data not be correct, and as of writing this, Worldsmith does not create ending data correctly creating a lot of entries regarding incorrect ending data.  
+Like the mod load log this is an important file to debug the mod.  
+Crashes will be listed here should any occur.
+
+Unlike the ModLoadLog this file will not be created new every time and every crash will be listed here.  
+Unfortunately Worldsmith will also write messages into the crash log should the ending data not be correct, and as of writing this, Worldsmith does not create ending data correctly creating a lot of entries regarding incorrect ending data.
+
 You can find this file at the path your Jump King is installed at.  
 E.g. `D:\SteamLibrary\steamapps\common\Jump King\crashlog.log`.
