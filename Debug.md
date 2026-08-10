@@ -15,6 +15,10 @@ To reload changes made to the settings.
 
 To reload changes made to any drawable.
 
+### Reload seeds
+
+To reload changes made to any seed file. (`seeds_`, `resets_`, `deactivates_`, `durations_`)
+
 ### Create mod folders
 
 To create the required file structure for the mod.
@@ -32,11 +36,8 @@ To create templates for drawables in a templates folder.
 This file contains information about the loading process of mods and should be looked at first should something go wrong.  
 You can find this file at the path your Jump King is installed at.  
 E.g. `D:\SteamLibrary\steamapps\common\Jump King\ModLoadLog.txt`.  
-The mod will add various messages to the mod load log, showing the start and end of setups for the block types present in the map as well as the various steps in the setup like reading the save files, creating logic entities, creating drawables etc.  
-General messages are marked with [INFO] where as potential issues are marked with [WARNING].  
-Outright errors will create a stacktrace.
 
-Should an error occur with the mod when the setup failed as well as how it failed will be listed here.
+Should an error occur with the mod as well as how it failed will be listed here.
 
 ## Crash log
 
