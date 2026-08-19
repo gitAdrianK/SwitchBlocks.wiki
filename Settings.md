@@ -225,7 +225,7 @@ The values inside the setting may not reflect the default are only an example.
     <!-- <DefaultActive>1, 3, 5</DefaultActive> -->
   </Sequence>
   <Threshold>
-    <!-- Stats to check for are: Jumps, Falls, Time, Session -->
+    <!-- Stats to check for are: Jumps, Falls, Time, Session, and Victory -->
     <!-- <Stat>Time</Stat> -->
     <!-- <Count>300</Count> -->
     <!-- <Multiplier>1.0</Multiplier> -->
