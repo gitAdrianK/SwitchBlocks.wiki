@@ -192,7 +192,7 @@ The values inside the setting may not reflect the default are only an example.
   </Basic>
   <Countdown>
     <!-- <Duration>3.0</Duration> -->
-    <!-- <Multiplier>1</Multiplier> -->
+    <!-- <Multiplier>1.0</Multiplier> -->
     <!-- <LeverSideDisable>Up, Down, Left, Right</LeverSideDisable> -->
     <!-- <ForceStateSwitch /> -->
     <!-- <SingleUseReset /> -->
@@ -202,7 +202,7 @@ The values inside the setting may not reflect the default are only an example.
     </Warn>
   </Countdown>
   <Group>
-    <!-- <Duration>0</Duration> -->
+    <!-- <Duration>0.0</Duration> -->
     <!-- <Multiplier>1.0</Multiplier> -->
     <!-- <LeverSideDisable>Up, Down, Left, Right</LeverSideDisable> -->
     <!-- <PlatformSideDisable>Up, Down, Left, Right</PlatformSideDisable> -->
@@ -212,7 +212,7 @@ The values inside the setting may not reflect the default are only an example.
     <!-- <ForceStateSwitch /> -->
   </Jump>
   <Sand>
-    <!-- <IsV2 /> -->
+    <IsV2 />
     <!-- <Multiplier>1.0</Multiplier> -->
     <!-- <LeverSideDisable>Up, Down, Left, Right</LeverSideDisable> -->
   </Sand>
