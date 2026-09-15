@@ -28,29 +28,37 @@ That is colours inside the `level.png` or `visual_level.png`.
 
 ## Basic
 
-|            Type |  Red | Green | Blue |                                                                    Description |
-|----------------:|-----:|------:|-----:|-------------------------------------------------------------------------------:|
-|              On |  238 |   124 |   20 |                                      BASIC version, solid when the state is ON |
-|          On Ice |  238 |   124 |   21 |                                        ICE version, solid when the state is ON |
-|         On Snow |  238 |   124 |   22 |                                       SNOW version, solid when the state is ON |
-|        On Water |  238 |   124 |   23 |                                 WATER version, functional when the state is ON |
-|         On Sand |  238 |   124 |   24 |                                       SAND version, solid when the state is ON |
-|        On Slope |  238 |   124 |   25 |                                 SLOPE version, functional when the state is ON |
-|     On Conveyor |  238 |   120 | 1-30 |  CONVEYOR version, moving the player right when state is ON<sup>[1](#f1)</sup> |
-|             Off |   20 |   124 |  238 |                                     BASIC version, solid when the state is OFF |
-|         Off Ice |   21 |   124 |  238 |                                       ICE version, solid when the state is OFF |
-|        Off Snow |   22 |   124 |  238 |                                      SNOW version, solid when the state is OFF |
-|       Off Water |   23 |   124 |  238 |                                WATER version, functional when the state is OFF |
-|        Off Sand |   24 |   124 |  238 |                                      SAND version, solid when the state is OFF |
-|       Off Slope |   25 |   124 |  238 |                                SLOPE version, functional when the state is OFF |
-|    Off Conveyor | 1-30 |   120 |  238 | CONVEYOR version, moving the player right when state is OFF<sup>[1](#f1)</sup> |
-|           Lever |  238 |    21 |  124 |                    Switches the state from ON to OFF and vice versa, not solid |
-|        Lever On |  238 |    22 |  124 |                                   Switches the state from OFF to ON, not solid |
-|       Lever Off |  238 |    23 |  124 |                                   Switches the state from ON to OFF, not solid |
-|     Lever Solid |  238 |    24 |  124 |                        Switches the state from ON to OFF and vice versa, solid |
-|  Lever Solid On |  238 |    25 |  124 |                                       Switches the state from OFF to ON, solid |
-| Lever Solid Off |  238 |    26 |  124 |                                       Switches the state from ON to OFF, solid |
-|     Wind Enable |  238 |    27 |  124 |           Enables the wind direction being changed by state<sup>[2](#f2)</sup> |
+|                 Type |  Red | Green | Blue |                                                                    Description |
+|---------------------:|-----:|------:|-----:|-------------------------------------------------------------------------------:|
+|                   On |  238 |   124 |   20 |                                      BASIC version, solid when the state is ON |
+|               On Ice |  238 |   124 |   21 |                                        ICE version, solid when the state is ON |
+|              On Snow |  238 |   124 |   22 |                                       SNOW version, solid when the state is ON |
+|             On Water |  238 |   124 |   23 |                                 WATER version, functional when the state is ON |
+|              On Sand |  238 |   124 |   24 |                                       SAND version, solid when the state is ON |
+|             On Slope |  238 |   124 |   25 |                                 SLOPE version, functional when the state is ON |
+|          On Conveyor |  238 |   120 | 1-30 |  CONVEYOR version, moving the player right when state is ON<sup>[1](#f1)</sup> |
+|                  Off |   20 |   124 |  238 |                                     BASIC version, solid when the state is OFF |
+|              Off Ice |   21 |   124 |  238 |                                       ICE version, solid when the state is OFF |
+|             Off Snow |   22 |   124 |  238 |                                      SNOW version, solid when the state is OFF |
+|            Off Water |   23 |   124 |  238 |                                WATER version, functional when the state is OFF |
+|             Off Sand |   24 |   124 |  238 |                                      SAND version, solid when the state is OFF |
+|            Off Slope |   25 |   124 |  238 |                                SLOPE version, functional when the state is OFF |
+|         Off Conveyor | 1-30 |   120 |  238 | CONVEYOR version, moving the player right when state is OFF<sup>[1](#f1)</sup> |
+|                Lever |  238 |    21 |  124 |                    Switches the state from ON to OFF and vice versa, not solid |
+|             Lever On |  238 |    22 |  124 |                                   Switches the state from OFF to ON, not solid |
+|            Lever Off |  238 |    23 |  124 |                                   Switches the state from ON to OFF, not solid |
+|          Lever Solid |  238 |    24 |  124 |                        Switches the state from ON to OFF and vice versa, solid |
+|       Lever Solid On |  238 |    25 |  124 |                                       Switches the state from OFF to ON, solid |
+|      Lever Solid Off |  238 |    26 |  124 |                                       Switches the state from ON to OFF, solid |
+|           Single Use |  238 |    21 |  125 |        Switches the state from ON to OFF and vice versa, not solid, single use |
+|        Single Use On |  238 |    22 |  125 |                       Switches the state from OFF to ON, not solid, single use |
+|       Single Use Off |  238 |    23 |  125 |                       Switches the state from ON to OFF, not solid, single use |
+|     Single Use Solid |  238 |    24 |  125 |            Switches the state from ON to OFF and vice versa, solid, single use |
+|  Single Use Solid On |  238 |    25 |  125 |                           Switches the state from OFF to ON, solid, single use |
+| Single Use Solid Off |  238 |    26 |  125 |                           Switches the state from ON to OFF, solid, single use |
+|                Reset |  238 |    27 |  125 |                   Resets all<sup>[3](#f3)</sup> single use levers to be active |
+|          Reset Solid |  238 |    28 |  125 |            Resets all<sup>[3](#f3)</sup> single use levers to be active, solid |
+|          Wind Enable |  238 |    27 |  124 |           Enables the wind direction being changed by state<sup>[2](#f2)</sup> |
 
 Requested gimmicks from other mods
 |              Type | Red | Green | Blue |                                         Description |
