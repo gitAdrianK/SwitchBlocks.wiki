@@ -93,6 +93,8 @@ Requested gimmicks from other mods
 |      Single Use Solid |  238 |    35 |  124 |                          Single use lever, the time will start immediately, solid |
 | Custom Duration Solid |  238 |    36 |  124 | Switches the state from OFF to ON for a custom duration, solid<sup>[5](#f5)</sup> |
 |           Wind Enable |  238 |    37 |  124 |              Enables the wind direction being changed by state<sup>[2](#f2)</sup> |
+|                 Reset |  238 |    38 |  124 |                      Resets all<sup>[3](#f3)</sup> single use levers to be active |
+|           Reset Solid |  238 |    39 |  124 |               Resets all<sup>[3](#f3)</sup> single use levers to be active, solid |
 
 ## Group
 
