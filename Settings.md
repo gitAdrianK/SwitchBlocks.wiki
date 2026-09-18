@@ -25,8 +25,9 @@ It should be noted that changes are made in the blocks.xml that contains your un
 |          Multiplier |    ✓ |     ✓ |         ✓ |    ✓ |   ✓ |    ✓ |        ✓ |        ✓ |
 |    LeverSideDisable |      |     ✓ |         ✓ |    ✓ |      |    ✓ |       ✓ |           |
 | PlatformSideDisable |      |       |           |     ✓ |      |      |       ✓ |           |
-|         ForceSwitch |    ✓ |       |         ✓ |       |   ✓ |      |          |         ✓ |
+|         ForceSwitch |    ✓ |    ✓ |         ✓ |       |   ✓ |      |          |         ✓ |
 |     SaveCarriesOver |      |     ✓ |           |       |      |      |          |           |
+|    CanSwitchOnPress |      |     ✓ |           |       |      |      |          |           |
 |      SingleUseReset |      |       |         ✓ |       |      |      |          |           |
 |                IsV2 |      |       |           |       |      |    ✓ |          |           |
 |    DisableOnLeaving |      |       |           |       |      |      |        ✓ |           |
@@ -66,14 +67,14 @@ This setting is effectively deprecated as the animation curve `Stepped` exists f
 The lever side disable setting specifies from which side a lever cannot be activated from.
 The settings supports the values `Up`, `Down`, `Left`, and `Right`.  
 The values are separated by comma.  
-The default value is `Up, Down, Left, Right` (all sides allowed).  
+The default value is all sides allowed.  
 
 ## PlatformSideDisable
 
 The platform side disable setting specifies from which side a platform cannot be activated from.
 The settings supports the values `Up`, `Down`, `Left`, and `Right`.  
 The values are separated by comma.  
-The default value is `Up, Down, Left, Right` (all sides allowed).  
+The default value is all sides allowed.  
 
 ## ForceSwitch
 
@@ -84,7 +85,13 @@ The default value is `false`.
 ## SaveCarriesOver
 
 The save carries over setting allows a save to carry over from a previous playthrough.  
-The default value is `false`.  
+The default value is `false`.
+
+## CanSwitchOnPress
+
+If the state can be switched using the key set in the mods menu or pause options.
+The default key is left control.  
+The default value is `false`.
 
 ## SingleUseReset
 
