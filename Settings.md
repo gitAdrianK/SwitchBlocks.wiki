@@ -118,8 +118,8 @@ The default value is `1`.
 ## Stat
 
 The stat setting specifies the stat the threshold type uses.  
-The settings supports the values `Falls`, `Jumps`, `Time`, `Session`, `Victory`, `Boots`, `Ring` and `BootsRing`.   
-Should the stat be `Victory`, `Boots`, `Ring` or `BootsRing` `Count` will be ignored. 
+The settings supports the values `Falls`, `Jumps`, `Time`, `Session`, `Victory`, `Boots`, `Ring` and `BootsRing`.  
+Should the stat be `Victory`, `Boots`, `Ring` or `BootsRing` `Count` will be ignored.  
 The default value is `Falls`.  
 
 ## Count
@@ -232,8 +232,9 @@ The values inside the setting may not reflect the default are only an example.
     <!-- <DefaultActive>1, 3, 5</DefaultActive> -->
   </Sequence>
   <Threshold>
-    <!-- Stats to check for are: Jumps, Falls, Time, Session, and Victory -->
+    <!-- Stats to check for are: Jumps, Falls, Time, Session, Victory, Boots, Ring, BootsRing -->
     <!-- <Stat>Time</Stat> -->
+    <!-- Count is ignored for Victory, Boots, Ring and BootsRing -->
     <!-- <Count>300</Count> -->
     <!-- <Multiplier>1.0</Multiplier> -->
     <!-- <ForceStateSwitch /> -->
