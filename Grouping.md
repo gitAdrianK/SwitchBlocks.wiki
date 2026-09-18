@@ -4,7 +4,7 @@ This feature is mainly used in the `group` and `sequence` block types, but will 
 After starting the game in debug mode you will find `seeds` and `resets` .xml files inside the `saves` folder.
 
 
-It is recommended to keep the ids tightly packed avoiding large gaps.
+It is recommended to keep the IDs tightly packed avoiding large gaps.
 
 ## Groups
 
