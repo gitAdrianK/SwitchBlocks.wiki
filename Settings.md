@@ -103,7 +103,7 @@ The default value is `false`.
 The IsV2 settings fixes the sand type being able to push the player through ceilings.  
 As functionality had to be moved around and the GotIB map was already using the flawed version this tag exists to cause no changes in gameplay. Should the map end up using this tag it will be removed and the v2 sand will become the default.  
 It is **highly** recommended to use this feature.      
-The default value is `false`.  
+The default value is `true`.  
 
 ## DisableOnLeaving
 
