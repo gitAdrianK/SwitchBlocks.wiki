@@ -13,7 +13,8 @@ To reload changes made to the settings.
 
 ### Reload drawables
 
-To reload changes made to any drawable.
+To reload changes made to any drawable.  
+Does not support the legacy folder structure.
 
 ### Reload seeds
 
