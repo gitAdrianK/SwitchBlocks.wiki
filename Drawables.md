@@ -4,7 +4,15 @@ It is not needed to use drawables should you not require them or determine that 
 
 ---
 
-They are defined inside various xml files named `levers<SCREEN NR>.xml`, `platforms<SCREEN NR>.xml`, `conveyors<SCREEN NR>.xml`, and `sands<SCREEN NR>.xml` replacing the \<SCREEN NR> with the screen you want the drawable to appear on.  
+They are defined inside various xml files named:
+
+- `levers<SCREEN NR>.xml`
+- `singleUses<SCREEN NR>.xml`
+- `platforms<SCREEN NR>.xml`
+- `conveyors<SCREEN NR>.xml`
+- `sands<SCREEN NR>.xml`  
+
+replacing the \<SCREEN NR> with the screen you want the drawable to appear on.  
 E.g. `platforms3.xml` to create platforms that appear on screen 3.  
 These files are then placed inside the folder of the block type you want to create drawables for.  
 E.g. `<YOUR MAP>\switchBlocksMod\basic\platforms3.xml` to create platforms for the `basic` block type.
