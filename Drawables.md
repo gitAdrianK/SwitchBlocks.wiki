@@ -31,6 +31,10 @@ Textures for drawables are placed inside the folder `<YOUR MAP>\switchBlocksMod\
 
 Textures for levers are separated into a left and right half. Which half is shown is determined by the state of block type, the left half when the state is off and the right when the state is on.
 
+### Single Use
+
+Just like levers but the left and right half are not dictated by the state but if the single use lever is able to switch the state or has already done so.
+
 ### Platforms
 
 Textures for platforms have no special state dependant rendering.
