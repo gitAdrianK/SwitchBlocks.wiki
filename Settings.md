@@ -23,7 +23,7 @@ It should be noted that changes are made in the blocks.xml that contains your un
 |            Duration |    ✓ |       |         ✓ |    ✓ |      |      |        ✓ |           |
 |         DurationOff |    ✓ |       |           |       |      |      |          |           |
 |          Multiplier |    ✓ |     ✓ |         ✓ |    ✓ |   ✓ |    ✓ |        ✓ |        ✓ |
-|    LeverSideDisable |      |     ✓ |         ✓ |    ✓ |      |    ✓ |       ✓ |           |
+|    LeverSideDisable |      |     ✓ |         ✓ |    ✓ |   ✓  |    ✓ |       ✓ |           |
 | PlatformSideDisable |      |       |           |     ✓ |      |      |       ✓ |           |
 |         ForceSwitch |    ✓ |    ✓ |         ✓ |       |   ✓ |      |          |         ✓ |
 |     SaveCarriesOver |      |     ✓ |           |       |      |      |          |           |
@@ -64,7 +64,8 @@ This setting is effectively deprecated as the animation curve `Stepped` exists f
 
 ## LeverSideDisable
 
-The lever side disable setting specifies from which side a lever cannot be activated from.
+The lever side disable setting specifies from which side a solid lever cannot be activated from.  
+This setting also applies to resets.
 The settings supports the values `Up`, `Down`, `Left`, and `Right`.  
 The values are separated by comma.  
 The default value is all sides allowed.  
