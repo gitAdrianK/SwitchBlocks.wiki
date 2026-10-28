@@ -143,6 +143,8 @@ Requested gimmicks from other mods
 |          Off Sand |   74 |   124 |  238 |                                      SAND version, solid when the state is OFF |
 |         Off Slope |   75 |   124 |  238 |                                SLOPE version, functional when the state is OFF |
 |      Off Conveyor | 1-30 |   170 |  238 | CONVEYOR version, moving the player right when state is OFF<sup>[1](#f1)</sup> |
+|             Reset |  238 |    71 |  124 |                                                        Resets the state to OFF |
+|       Reset Solid |  238 |    74 |  124 |                                                 Resets the state to OFF, solid |
 |       Wind Enable |  238 |    77 |  124 |           Enables the wind direction being changed by state<sup>[2](#f2)</sup> |
 
 Requested gimmicks from other mods
