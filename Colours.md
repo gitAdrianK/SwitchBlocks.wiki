@@ -3,28 +3,30 @@ That is colours inside the `level.png` or `visual_level.png`.
 
 ## Auto
 
-|                 Type |  Red | Green | Blue |                                                                    Description |
-|---------------------:|-----:|------:|-----:|-------------------------------------------------------------------------------:|
-|                   On |  238 |   124 |   10 |                                      BASIC version, solid when the state is ON |
-|               On Ice |  238 |   124 |   11 |                                        ICE version, solid when the state is ON |
-|              On Snow |  238 |   124 |   12 |                                       SNOW version, solid when the state is ON |
-|             On Water |  238 |   124 |   13 |                                 WATER version, functional when the state is ON |
-|              On Sand |  238 |   124 |   14 |                                 SAND  version, functional when the state is ON |
-|             On Slope |  238 |   124 |   15 |                                 SLOPE version, functional when the state is ON |
-|          On Conveyor |  238 |   110 | 1-30 |  CONVEYOR version, moving the player right when state is ON<sup>[1](#f1)</sup> |
-|                  Off |   10 |   124 |  238 |                                     BASIC version, solid when the state is OFF |
-|              Off Ice |   11 |   124 |  238 |                                       ICE version, solid when the state is OFF |
-|             Off Snow |   12 |   124 |  238 |                                      SNOW version, solid when the state is OFF |
-|            Off Water |   13 |   124 |  238 |                                WATER version, functional when the state is OFF |
-|             Off Sand |   14 |   124 |  238 |                                      SAND version, solid when the state is OFF |
-|            Off Slope |   15 |   124 |  238 |                                SLOPE version, functional when the state is OFF |
-|         Off Conveyor | 1-30 |   110 |  238 | CONVEYOR version, moving the player right when state is OFF<sup>[1](#f1)</sup> |
-|    Reset (Time only) |  238 |    11 |  124 |                                      Resets the amount of time that has passed |
-| Reset (Time + State) |  238 |    12 |  124 |                    Resets the amount of time that has passed, as well as state |
-|               Change |  238 |    13 |  124 |                Changes the duration of the ON and OFF state<sup>[5](#f5)</sup> |
-|            Change On |  238 |    14 |  124 |                        Changes the duration of the ON state<sup>[5](#f5)</sup> |
-|           Change Off |  238 |    15 |  124 |                       Changes the duration of the OFF state<sup>[5](#f5)</sup> |
-|          Wind Enable |  238 |    17 |  124 |           Enables the wind direction being changed by state<sup>[2](#f2)</sup> |
+|                       Type |  Red | Green | Blue |                                                                    Description |
+|---------------------------:|-----:|------:|-----:|-------------------------------------------------------------------------------:|
+|                         On |  238 |   124 |   10 |                                      BASIC version, solid when the state is ON |
+|                     On Ice |  238 |   124 |   11 |                                        ICE version, solid when the state is ON |
+|                    On Snow |  238 |   124 |   12 |                                       SNOW version, solid when the state is ON |
+|                   On Water |  238 |   124 |   13 |                                 WATER version, functional when the state is ON |
+|                    On Sand |  238 |   124 |   14 |                                 SAND  version, functional when the state is ON |
+|                   On Slope |  238 |   124 |   15 |                                 SLOPE version, functional when the state is ON |
+|                On Conveyor |  238 |   110 | 1-30 |  CONVEYOR version, moving the player right when state is ON<sup>[1](#f1)</sup> |
+|                        Off |   10 |   124 |  238 |                                     BASIC version, solid when the state is OFF |
+|                    Off Ice |   11 |   124 |  238 |                                       ICE version, solid when the state is OFF |
+|                   Off Snow |   12 |   124 |  238 |                                      SNOW version, solid when the state is OFF |
+|                  Off Water |   13 |   124 |  238 |                                WATER version, functional when the state is OFF |
+|                   Off Sand |   14 |   124 |  238 |                                      SAND version, solid when the state is OFF |
+|                  Off Slope |   15 |   124 |  238 |                                SLOPE version, functional when the state is OFF |
+|               Off Conveyor | 1-30 |   110 |  238 | CONVEYOR version, moving the player right when state is OFF<sup>[1](#f1)</sup> |
+|          Reset (Time only) |  238 |    11 |  124 |                                      Resets the amount of time that has passed |
+|       Reset (Time + State) |  238 |    12 |  124 |                    Resets the amount of time that has passed, as well as state |
+|    Reset (Time only) Solid |  238 |    11 |  125 |                               Resets the amount of time that has passed, solid |
+| Reset (Time + State) Solid |  238 |    12 |  125 |             Resets the amount of time that has passed, as well as state, solid |
+|                     Change |  238 |    13 |  124 |                Changes the duration of the ON and OFF state<sup>[5](#f5)</sup> |
+|                  Change On |  238 |    14 |  124 |                        Changes the duration of the ON state<sup>[5](#f5)</sup> |
+|                 Change Off |  238 |    15 |  124 |                       Changes the duration of the OFF state<sup>[5](#f5)</sup> |
+|                Wind Enable |  238 |    17 |  124 |           Enables the wind direction being changed by state<sup>[2](#f2)</sup> |
 
 ## Basic
 
