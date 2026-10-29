@@ -23,7 +23,7 @@ It should be noted that changes are made in the blocks.xml that contains your un
 |            Duration |    ✓ |       |         ✓ |    ✓ |      |      |        ✓ |           |
 |         DurationOff |    ✓ |       |           |       |      |      |          |           |
 |          Multiplier |    ✓ |     ✓ |         ✓ |    ✓ |   ✓ |    ✓ |        ✓ |        ✓ |
-|    LeverSideDisable |      |     ✓ |         ✓ |    ✓ |   ✓  |    ✓ |       ✓ |        ✓  |
+|    LeverSideDisable |    ✓ |     ✓ |         ✓ |    ✓ |   ✓  |    ✓ |       ✓ |        ✓  |
 | PlatformSideDisable |      |       |           |     ✓ |      |      |       ✓ |           |
 |         ForceSwitch |    ✓ |    ✓ |         ✓ |       |   ✓ |      |          |         ✓ |
 |     SaveCarriesOver |      |     ✓ |           |       |      |      |          |           |
