@@ -206,21 +206,22 @@ Legacy Colours
 
 ## Threshold
 
-|      Type | Red | Green | Blue |                                     Description |
-|----------:|----:|------:|-----:|------------------------------------------------:|
-|        On | 238 |   124 |   80 |       BASIC version, solid when the state is ON |
-|    On Ice | 238 |   124 |   81 |         ICE version, solid when the state is ON |
-|   On Snow | 238 |   124 |   82 |        SNOW version, solid when the state is ON |
-|  On Water | 238 |   124 |   83 |  WATER version, functional when the state is ON |
-|   On Sand | 238 |   124 |   84 |   SAND version, functional when the state is ON |
-|  On Slope | 238 |   124 |   85 |  SLOPE version, functional when the state is ON |
-|       Off |  80 |   124 |  238 |      BASIC version, solid when the state is OFF |
-|   Off Ice |  81 |   124 |  238 |        ICE version, solid when the state is OFF |
-|  Off Snow |  82 |   124 |  238 |       SNOW version, solid when the state is OFF |
-| Off Water |  83 |   124 |  238 | WATER version, functional when the state is OFF |
-|  Off Sand |  84 |   124 |  238 |       SAND version, solid when the state is OFF |
-| Off Slope |  85 |   124 |  238 | SLOPE version, functional when the state is OFF |
-|     Reset | 238 |    81 |  124 |                            Resets the threshold |
+|        Type | Red | Green | Blue |                                     Description |
+|------------:|----:|------:|-----:|------------------------------------------------:|
+|          On | 238 |   124 |   80 |       BASIC version, solid when the state is ON |
+|      On Ice | 238 |   124 |   81 |         ICE version, solid when the state is ON |
+|     On Snow | 238 |   124 |   82 |        SNOW version, solid when the state is ON |
+|    On Water | 238 |   124 |   83 |  WATER version, functional when the state is ON |
+|     On Sand | 238 |   124 |   84 |   SAND version, functional when the state is ON |
+|    On Slope | 238 |   124 |   85 |  SLOPE version, functional when the state is ON |
+|         Off |  80 |   124 |  238 |      BASIC version, solid when the state is OFF |
+|     Off Ice |  81 |   124 |  238 |        ICE version, solid when the state is OFF |
+|    Off Snow |  82 |   124 |  238 |       SNOW version, solid when the state is OFF |
+|   Off Water |  83 |   124 |  238 | WATER version, functional when the state is OFF |
+|    Off Sand |  84 |   124 |  238 |       SAND version, solid when the state is OFF |
+|   Off Slope |  85 |   124 |  238 | SLOPE version, functional when the state is OFF |
+|       Reset | 238 |    81 |  124 |                            Resets the threshold |
+| Reset Solid | 238 |    84 |  124 |                     Resets the threshold, solid |
 
 ## Grouping
 
