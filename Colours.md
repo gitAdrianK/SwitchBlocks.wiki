@@ -62,14 +62,6 @@ That is colours inside the `level.png` or `visual_level.png`.
 |          Reset Solid |  238 |    28 |  125 |            Resets all<sup>[3](#f3)</sup> single use levers to be active, solid |
 |          Wind Enable |  238 |    27 |  124 |           Enables the wind direction being changed by state<sup>[2](#f2)</sup> |
 
-Requested gimmicks from other mods
-|              Type | Red | Green | Blue |                                         Description |
-|------------------:|----:|------:|-----:|----------------------------------------------------:|
-|        On Move Up | 238 |   125 |   21 |        MOVE UP version, functional when state is ON |
-|  On Infinity Jump | 238 |   125 |   22 |  INFINITY JUMP version, functional when state is ON |
-|       Off Move Up |  21 |   125 |  238 |       MOVE UP version, functional when state is OFF |
-| Off Infinity Jump |  22 |   125 |  238 | INFINITY JUMP version, functional when state is OFF |
-
 ## Countdown
 
 |                  Type |  Red | Green | Blue |                                                                       Description |
