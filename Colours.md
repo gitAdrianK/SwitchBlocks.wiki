@@ -141,12 +141,6 @@ That is colours inside the `level.png` or `visual_level.png`.
 |       Reset Solid |  238 |    74 |  124 |                                                 Resets the state to OFF, solid |
 |       Wind Enable |  238 |    77 |  124 |           Enables the wind direction being changed by state<sup>[2](#f2)</sup> |
 
-Requested gimmicks from other mods
-|              Type | Red | Green | Blue |                                             Description |
-|------------------:|----:|------:|-----:|--------------------------------------------------------:|
-| On Infinity Jump  | 238 |   125 |   71 |  INFINITY JUMP version, functional when the state is ON |
-| Off Infinity Jump |  71 |   125 |  238 | INFINITY JUMP version, functional when the state is OFF |
-
 Legacy Colours
 |              Type | Red | Green | Blue |                                                            Description |
 |------------------:|----:|------:|-----:|-----------------------------------------------------------------------:|
