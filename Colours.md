@@ -28,6 +28,12 @@ That is colours inside the `level.png` or `visual_level.png`.
 |                 Change Off |  238 |    15 |  124 |                       Changes the duration of the OFF state<sup>[5](#f5)</sup> |
 |                Wind Enable |  238 |    17 |  124 |           Enables the wind direction being changed by state<sup>[2](#f2)</sup> |
 
+Requested gimmicks from other mods
+|     Type | Red | Green | Blue |                                               Description |
+|---------:|----:|------:|-----:|----------------------------------------------------------:|
+| Warp On  | 238 |   125 |   10 |  WARP, functional when the state is ON<sup>[5](#f5)</sup> |
+| Warp Off |  10 |   125 |  238 | WARP, functional when the state is OFF<sup>[5](#f5)</sup> |
+
 ## Basic
 
 |                 Type |  Red | Green | Blue |                                                                    Description |
