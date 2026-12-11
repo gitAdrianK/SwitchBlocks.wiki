@@ -31,8 +31,8 @@ That is colours inside the `level.png` or `visual_level.png`.
 Requested gimmicks from other mods
 |     Type | Red | Green | Blue |                                               Description |
 |---------:|----:|------:|-----:|----------------------------------------------------------:|
-| Warp On  | 238 |   125 |   10 |  WARP, functional when the state is ON<sup>[5](#f5)</sup> |
-| Warp Off |  10 |   125 |  238 | WARP, functional when the state is OFF<sup>[5](#f5)</sup> |
+|  On Warp | 238 |   125 |   10 |  WARP, functional when the state is ON<sup>[5](#f5)</sup> |
+| Off Warp |  10 |   125 |  238 | WARP, functional when the state is OFF<sup>[5](#f5)</sup> |
 
 ## Basic
 
