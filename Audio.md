@@ -2,9 +2,9 @@ There are sounds that may be added to play when a switch event occurs or is to h
 These sounds are the switch sound itself as well as a warn sound.  
 Not all block types support a warn sound, it is generally restricted to timed block types.  
 
-Sounds only play on screens that contain a platform render.
+Sounds only play on screens that contain a platform render.  A lever render will not cause a sound to play.
 
-It seems to be preferable to use `.wav` audio files as `.mp3` or other formats can cause problems.
+It seems to be preferable to use `.wav`.  `.mp3` audio files or other formats can cause problems.
 
 
 Sounds are placed in the `audio` folder.  
